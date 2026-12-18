@@ -34,6 +34,8 @@ Compare the rendered directions side by side. Consider type, colour relationship
 
 Open presentations include sources, rationale, tradeoffs and a recommendation. Use the [experiment template](../assets/experiment.md) for recorded studies. Save source mappings before presentation.
 
+For a consequential interaction opportunity, flag it briefly if relevant. Load [Motion](motion.md) only for an explicit motion review or comparison. No extra research by default.
+
 ## Blind presentation
 
 Before showing a blind comparison, create a new dated, versioned rationale from the experiment template in the private experiment folder. Verify it exists and contains the label mapping, predictions and failure criteria. Freeze it. Keep it out of the preview, source comments and downloadable bundle. If unable to save, disclose the limitation before presenting. Never claim a later reconstruction was recorded beforehand.

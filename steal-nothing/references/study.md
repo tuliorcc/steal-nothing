@@ -10,6 +10,8 @@ For an independent first impression, keep notes and earlier reactions out of the
 
 A still cannot establish motion. Find the relevant section in a recording or on the live page. Observe at rest, during a safe trigger and on exit. Sample a full cycle where practical. Record trigger, moving and fixed elements, pauses, return, timestamps and repeat behavior. Compare underlying playback with surface effects. A return to the initial appearance does not prove reverse playback. Mark estimates, distinguish requested adaptations from observed behavior, and preserve a dated clip locally only when useful and permitted.
 
+When saving a motion reference, include searchable purpose, original playback link, section or timestamps, and verified behavior under AI observation. Keep personal reactions in the private record. Use [Motion](motion.md) for proposing new interactions.
+
 ## Interpretation
 
 Use only the depth needed. Separate visible facts, AI interpretation, explicit designer reaction and untested usability hypotheses. Explain what works or fails, the mechanism, where it transfers, what to leave behind and one way to test a risk. For explicit new feedback follow Review.

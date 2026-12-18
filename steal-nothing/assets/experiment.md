@@ -22,3 +22,13 @@ Repeat for each neutral label. Keep this file separate from the preview.
 - For independent controls, record findings separately after generation. Preserve the original outputs.
 
 Freeze before presentation. Record feedback and subsequent decisions in a separate results file linked to this version.
+
+## Optional motion comparison
+
+- Event, existing behavior, still alternative, variants and private assignment
+- If testing variation, state the property, range, fixed control and shared constraints
+- Functional clarity, interruption, next input availability and reduced motion
+- First impression and emotional fit
+- Repeat sequence, pace and count, then changes in polish, predictability or fatigue
+
+Keep predictions separate from feedback. Mark untested effects explicitly.
