@@ -17,3 +17,9 @@ Copy the [steal-nothing](steal-nothing/) directory into `~/.codex/skills/`. Star
 Use supplied references directly or put the absolute path of a separate local collection in `~/.codex/steal-nothing-library.txt` on one line. The collection contains Markdown in `records/`, matching images in `previews/`, and a `build.py` viewer generator. Follow the collection README for its record format. Moodmark is an optional shortlist.
 
 Keep personal notes, screenshots, experiment results and credentials outside this repository. The [experiment template](steal-nothing/assets/experiment.md) is blank. Complete it in a private project.
+
+## Discovery and critique
+
+For fresh references, the skill can search an optional sources.jsonl in the local collection. Each line holds a category, title, url and notes describing what to study. It works with supplied links or targeted web search if the directory is absent.
+
+Try “Find an unexpected influence for this portfolio” or “Give me a short design critique exercise.” The [discovery guide](steal-nothing/references/discover.md) sets the research budget. The [practice guide](steal-nothing/references/practice.md) separates feedback from teaching and keeps reactions private.

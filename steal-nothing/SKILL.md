@@ -1,6 +1,6 @@
 ---
 name: steal-nothing
-description: Use when studying, collecting or comparing design references, deciding what to borrow from a reference, exploring visual directions or brand identities, using Moodmark or personal design preferences, or responding to feedback on an active exploration. Applies even to short text-only reference requests. Skip routine UI fixes, general audits and unrelated project work.
+description: Use when studying, collecting or comparing design references, deciding what to borrow from a reference, exploring visual directions or brand identities, finding inspiration, practicing design critique, using Moodmark or personal design preferences, or responding to feedback on an active exploration. Applies even to short text-only reference requests. Skip routine UI fixes, general audits and unrelated project work.
 ---
 
 # Steal Nothing
@@ -11,6 +11,8 @@ Help the designer identify what matters in a reference and transform it into an 
 
 Read only the linked guidance required for this turn. A follow-up may change workflow.
 
+- [Practice](references/practice.md) for critique exercises and replies to them.
+- [Discover](references/discover.md) for external inspiration requests, a specific gap in local evidence or alternatives that keep converging. Skip for routine tasks, sufficient local evidence and feedback alone. Respect source restrictions.
 - [Study](references/study.md) for collecting or understanding a specific reference, including motion.
 - [Explore](references/explore.md) for creative alternatives, synthesis, moodboards, blind comparisons and prototypes. Use Study only if detailed investigation or saving is needed.
 - [Review](references/review.md) for reactions to prior work, preference updates and revealing a blind comparison. A short reaction in context counts even without naming this skill.

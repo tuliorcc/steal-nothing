@@ -6,6 +6,8 @@ Reuse project guidance, PRODUCT.md and DESIGN.md when present. Identify audience
 
 ## Choose evidence by task
 
+When novelty is requested or a concrete gap remains, use [Discover](discover.md) within the same shortlist. For relevant critique history, search only matching entries in the private library’s practice/feedback.md if present.
+
 For visual directions, inspect actual images by default before designing. Start with supplied material. For library work, search the selected source by task and transferable quality (local Markdown by default, search_library for Moodmark), then shortlist roughly three to five sources total, including a useful outside field. View only the relevant screenshots, crops or frames. Reuse them across variants. A URL, note or palette cannot establish visible detail. Check that the image actually shows the target state. Follow Study for missing sections or motion. If blocked, use available evidence, name the gap and qualify claims. Respect library-only boundaries.
 
 For text ideation, lean research or a text-only control, stay with supplied text unless asked for more. In a controlled experiment keep assigned evidence fixed. Never silently augment a condition or leak one variant into another.
