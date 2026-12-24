@@ -50,7 +50,7 @@ With a local agent, ask **“Use Steal Nothing to set up my private reference li
 python3 steal-nothing/scripts/setup.py
 ```
 
-The script creates a new folder at `~/Steal Nothing Library` and two local path files under `~/.steal-nothing`. Use `--library "/absolute/path/to/new folder"` for a different private location. It leaves existing libraries and settings intact. Open the generated `index.html` to search, or choose **Discover** to browse 26 external sources. [Library format and removal instructions](steal-nothing/assets/starter-library/README.md).
+The script creates a new folder at `~/Steal Nothing Library` and two local path files under `~/.steal-nothing`. Use `--library "/absolute/path/to/new folder"` for a different private location. It leaves existing libraries and settings intact. Open the generated `index.html` to search, or choose **Discover** to browse 28 external sources. [Library format and removal instructions](steal-nothing/assets/starter-library/README.md).
 
 Try “Save this page for its product photography. I like how the hand gives the object scale.” Reopen the viewer and search for the title. A URL and a short note are enough when an image is unavailable.
 

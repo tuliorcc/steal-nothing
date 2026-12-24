@@ -40,7 +40,7 @@ class FirstUse(unittest.TestCase):
             pointer = self.config / f"{key}.txt"
             self.assertEqual(pointer.read_text().strip(), str(target))
         sources = [json.loads(line) for line in (root / "sources.jsonl").read_text().splitlines()]
-        self.assertEqual(len({item["url"] for item in sources}), 26)
+        self.assertEqual(len({item["url"] for item in sources}), 28)
         self.assertEqual(list((root / "records").iterdir()), [])
         self.assertEqual(list((root / "previews").iterdir()), [])
         for name in ("preferences.md", "practice/feedback.md", "experiments/key.md"):
