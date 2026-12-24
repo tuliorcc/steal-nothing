@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="470" viewBox="0 0 1120 470" role="img" aria-labelledby="title desc">
+<title id="title">Three ways to browse a fictional reading room</title>
+<desc id="desc">The same three books arranged as a shelf, a featured recommendation and a list by reading time.</desc>
+<rect width="1120" height="470" fill="#f1eee6"/>
+<g font-family="Arial, sans-serif" fill="#202222">
+<g font-size="17" letter-spacing="1.5">
+<text x="42" y="48">01 / BY COVER</text><text x="400" y="48">02 / STAFF PICK</text><text x="758" y="48">03 / TIME TO READ</text></g>
+<g fill="#fff"><rect x="42" y="74" width="320" height="350"/><rect x="400" y="74" width="320" height="350"/><rect x="758" y="74" width="320" height="350"/></g>
+<g font-family="Georgia,serif" font-size="33"><text x="63" y="124">Reading Room</text><text x="421" y="124">Reading Room</text><text x="779" y="124">Reading Room</text></g>
+<g stroke="#202222"><path d="M63 145h278M421 145h278M779 145h278M779 237h278M779 318h278"/></g>
+<defs>
+<g id="cover"><rect width="126" height="170" fill="#173ed3"/><g fill="#b3e3fa"><circle cx="63" cy="108" r="47"/><circle cx="63" cy="108" r="31" fill="#173ed3"/><circle cx="63" cy="108" r="15"/></g><text x="9" y="27" font-size="21" fill="#fff">Low Tide</text></g>
+<g id="walk"><rect width="126" height="170" fill="#ff5b29"/><path d="M11 46h104L11 97h104L11 149h104" fill="none" stroke="#401a0a" stroke-width="12"/><text x="9" y="27" font-size="21">Hill Walk</text></g>
+<g id="leaf"><rect width="126" height="170" fill="#d9ed73"/><path d="M19 49Q113 49 107 153Q15 157 19 49" fill="#175041"/><text x="9" y="27" font-size="21">Fieldwork</text></g>
+</defs>
+<use href="#cover" x="63" y="186"/><use href="#walk" transform="translate(198 213) scale(.84)"/><use href="#leaf" transform="translate(313 237) scale(.7)"/>
+<rect x="362" y="226" width="40" height="143" fill="#f1eee6"/>
+<use href="#cover" x="421" y="174"/>
+<g font-size="17"><text x="63" y="395">On the shelf</text><text x="317" y="395">→</text>
+<text x="562" y="196" font-size="13">ESSAY / 12 MIN</text>
+<text x="562" y="236" font-family="Georgia,serif" font-size="22"><tspan>A walk along</tspan><tspan x="562" dy="26">the shore at</tspan><tspan x="562" dy="26">first light.</tspan></text>
+<text x="421" y="395">Read Low Tide →</text>
+<use href="#walk" transform="translate(779 165) scale(.33)"/><use href="#cover" transform="translate(779 250) scale(.33)"/><use href="#leaf" transform="translate(779 333) scale(.33)"/>
+<text x="836" y="199">Hill Walk</text><text x="836" y="284">Low Tide</text><text x="836" y="367">Fieldwork</text>
+<g text-anchor="end"><text x="1056" y="199">5 min</text><text x="1056" y="284">12 min</text><text x="1056" y="367">25 min</text></g></g></g></svg>

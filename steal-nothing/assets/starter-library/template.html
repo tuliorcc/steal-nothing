@@ -1,0 +1,201 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Steal Nothing</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0 auto;width:min(92%,1760px);background:white;color:#090909;font:16px/1.4 "Helvetica Neue",Helvetica,Arial,sans-serif}
+::selection{background:black;color:white}
+button,select,input{background:white;color:inherit;border:0;border-radius:0;font:inherit;padding:0;cursor:pointer;min-width:0}
+a{color:inherit;text-underline-offset:4px}
+:focus-visible{outline:2px solid;outline-offset:4px}
+[hidden]{display:none!important}
+
+/* Keep the controls on the same baseline as the masthead. */
+header,form,.links,footer{display:flex;align-items:center;gap:24px}
+header{justify-content:space-between;align-items:flex-end;margin:clamp(32px,4vw,80px) 0 0}
+h1{margin:0;font-size:clamp(48px,5.5vw,96px);line-height:.94;letter-spacing:-.058em;white-space:nowrap}
+output{font-size:16px;font-weight:500;letter-spacing:-.03em;vertical-align:top;line-height:1.6;margin-left:10px;font-variant-numeric:tabular-nums}
+form{flex-wrap:wrap;justify-content:flex-end;gap:0 24px;letter-spacing:-.025em}
+label{display:flex;align-items:center;gap:10px;min-height:42px}
+.query{width:clamp(160px,15vw,300px);border-bottom:2px solid}
+input{width:100%;cursor:text}
+input::placeholder{color:#555;opacity:1}
+svg{flex:none;stroke:currentColor;stroke-width:2;fill:none}
+select{appearance:none;field-sizing:content;max-width:220px;padding:0 20px 0 0;height:42px;text-overflow:ellipsis;letter-spacing:inherit}
+label:not(.query) svg{pointer-events:none;margin-left:-24px}
+.clear,.close,select:hover{text-decoration:underline;text-underline-offset:4px}
+.clear,.close{min-height:42px}
+
+/* Let the screenshots supply all the color. */
+main{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(44px,5vw,92px) 2.5vw;padding-bottom:80px}
+.card{text-align:left;align-self:start}
+.card img,.empty{display:block;width:100%;aspect-ratio:1.6;object-fit:cover;object-position:top;background:#f5f5f5}
+.empty{padding:24px}
+.caption{display:flex;gap:12px;justify-content:space-between;align-items:baseline;margin-top:12px}
+b{font-size:19px;line-height:1.15;letter-spacing:-.035em;overflow-wrap:anywhere}
+small{font-size:14px;letter-spacing:-.02em;color:#555;flex:none}
+.card:hover b{text-decoration:underline;text-underline-offset:3px}
+main>p{grid-column:1/-1}
+
+/* Reference detail */
+dialog{border:0;padding:clamp(18px,3vw,48px);background:white;color:inherit;width:min(1060px,95%);max-height:94dvh}
+dialog::backdrop{background:#000b}
+.links{justify-content:space-between;margin-bottom:24px}
+h2{font-size:clamp(26px,3vw,44px);line-height:1;letter-spacing:-.045em;margin:0;overflow-wrap:anywhere}
+dialog img{max-width:100%;max-height:55vh;display:block;margin:auto}
+p{white-space:pre-wrap;overflow-wrap:anywhere;max-width:70ch;margin:24px 0}
+footer{flex-wrap:wrap;gap:12px 24px}
+@media(max-width:1100px){
+  header{display:block;margin-bottom:36px}
+  form{justify-content:flex-start;margin-top:28px}
+  .query{flex:1;min-width:170px}
+  main{grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+@media(max-width:680px){
+  body{width:90%}
+  h1{font-size:min(12vw,64px)}
+  output{font-size:14px;margin-left:6px}
+  form{gap:8px 18px;font-size:15px}
+  .query{flex-basis:100%}
+  select{max-width:72vw}
+  header{margin-bottom:24px}
+  main{grid-template-columns:100%}
+  .caption{margin-top:10px}
+}
+/* Directory and gallery share one search strip. */
+nav{display:flex;gap:24px;margin:30px 0 44px;font-size:20px;letter-spacing:-.035em}
+nav a{text-decoration:none;color:#555;padding:6px 0}
+nav a[aria-current],nav a:hover{color:black;text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:7px}
+.directory{display:block}
+.directory section{border-top:2px solid;display:grid;grid-template-columns:24% 1fr;gap:0 2%;padding:20px 0 48px}
+.directory h2{font-size:clamp(26px,2.5vw,44px)}
+.directory a{grid-column:2;display:grid;grid-template-columns:35% 1fr auto;gap:8px 3%;align-items:baseline;text-decoration:none;padding:16px 0}
+.directory a:first-of-type{padding-top:4px}
+.directory a+a{border-top:1px solid #ddd}
+.directory a:hover b{text-decoration:underline}
+.directory b{font-size:clamp(20px,1.6vw,30px)}
+.directory span{color:#444;max-width:55ch}
+@media(max-width:800px){
+  nav{margin:14px 0 32px}
+  .directory section{display:block;padding:16px 0 28px}
+  .directory h2{margin-bottom:18px}
+  .directory a{grid-template-columns:1fr auto}
+  .directory span{grid-row:2}
+}
+</style>
+<header><h1>Steal Nothing<output aria-live="polite" aria-label="Matching references"></output></h1>
+<form role="search"><label class="query"><svg width="19" height="19" viewBox="0 0 20 20" aria-hidden="true"><circle cx="8" cy="8" r="6"/><path d="M12 12l6 6"/></svg><input type="search" aria-label="Search references" placeholder="Search"></label>
+<label><select aria-label="Category"><option value="">All categories</option></select><svg width="12" height="8" viewBox="0 0 12 8" aria-hidden="true"><path d="M1 1l5 5 5-5"/></svg></label>
+<label><select aria-label="Collection"><option value="">All collections</option></select><svg width="12" height="8" viewBox="0 0 12 8" aria-hidden="true"><path d="M1 1l5 5 5-5"/></svg></label>
+<button type="reset" class="clear" hidden>Reset</button></form></header>
+<nav aria-label="Views"><a href="#library">Library</a><a href="#discover">Discover</a></nav>
+<main></main>
+<dialog aria-labelledby="name"><div class="links"><h2 id="name"></h2><button class="close">Close</button></div><img alt=""><p></p>
+<footer><a target="_blank" rel="noopener noreferrer">Visit site ↗</a><a target="_blank" rel="noopener">Markdown record</a><a hidden target="_blank" rel="noopener">Second view ↗</a></footer></dialog>
+<script>
+const items=/*RECORDS*/
+const sources=/*SOURCES*/
+let discovering=false
+const [category,collection]=document.querySelectorAll('select')
+const form=document.querySelector('form'),search=document.querySelector('input'),main=document.querySelector('main'),panel=document.querySelector('dialog')
+const words=v=>v.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'')
+const collections=item=>(item.collection||'Local only').split(' | ')
+// Preserve each view’s filters across browser back and forward navigation.
+const filters=new Map()
+function switchView(){
+  filters.set(discovering,[search.value,category.value,collection.value])
+  discovering=location.hash==='#discover'
+  const list=discovering?sources:items
+  const view=discovering?'Discover':'Library'
+  document.title=view+' · Steal Nothing'
+  for(const link of document.querySelectorAll('nav a')){
+    if(link.textContent===view)link.setAttribute('aria-current','page')
+    else link.removeAttribute('aria-current')
+  }
+  for(const [field,values] of [[category,list.map(i=>i.category)],[collection,items.flatMap(collections)]]){
+    field.length=1
+    for(const value of [...new Set(values)].sort())field.add(new Option(value,value))
+  }
+  collection.parentElement.hidden=discovering
+  search.setAttribute('aria-label',discovering?'Search sources':'Search references')
+  const saved=filters.get(discovering)||['','','']
+  search.value=saved[0]
+  category.value=saved[1]
+  collection.value=saved[2]
+  main.classList.toggle('directory',discovering)
+  panel.close()
+  render()
+}
+function directory(matches){
+  const groups=new Map()
+  for(const source of matches){
+    if(!groups.has(source.category)){
+      const section=document.createElement('section')
+      const title=document.createElement('h2')
+      title.textContent=source.category
+      section.append(title)
+      groups.set(source.category,section)
+      main.append(section)
+    }
+    const link=document.createElement('a')
+    link.href=source.url
+    link.target='_blank'
+    link.rel='noopener noreferrer'
+    link.innerHTML='<b></b><span></span><svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><path d="M2 14L14 2M3 2H14V13"/></svg>'
+    link.querySelector('b').textContent=source.title
+    link.querySelector('span').textContent=source.notes
+    groups.get(source.category).append(link)
+  }
+}
+function inspect(item){
+  panel.querySelector('h2').textContent=item.title
+  const img=panel.querySelector('img')
+  img.hidden=!item.image
+  img.alt=item.title
+  if(item.image)img.src=item.image
+  panel.querySelector('p').textContent=[item.category,item.tags].filter(Boolean).join(' · ')+'\n\n'+item.notes
+  const links=panel.querySelectorAll('a')
+  links[0].href=item.url
+  links[1].href=item.file
+  links[2].hidden=!item.second
+  if(item.second)links[2].href=item.second
+  else links[2].removeAttribute('href')
+  panel.showModal()
+  panel.scrollTop=0
+}
+function render(){
+  const terms=words(search.value).split(/\s+/)
+  const matches=(discovering?sources:items).filter(i=>(!category.value||i.category===category.value)&&(!collection.value||collections(i).includes(collection.value))&&terms.every(t=>words(Object.values(i).join(' ')).includes(t)))
+  document.querySelector('output').textContent='('+matches.length+')'
+  form.querySelector('.clear').hidden=!(category.value||collection.value||search.value)
+  main.replaceChildren()
+  if(!discovering&&!items.length){
+    main.innerHTML='<p>Your library is empty. Ask Steal Nothing to save a reference, or <a href="#discover">explore the source directory</a>.</p>'
+    return
+  }
+  if(!matches.length)main.innerHTML='<p>No matches. Try fewer words or reset the filters.</p>'
+  if(discovering)return directory(matches)
+  for(const i of matches){
+    const card=document.createElement('button')
+    card.className='card'
+    card.innerHTML='<div class="empty">Text reference</div><span class="caption"><b></b><small></small></span>'
+    if(i.image){
+      const image=new Image()
+      image.alt=''
+      image.loading='lazy'
+      image.src=i.image
+      card.firstChild.replaceWith(image)
+    }
+    card.querySelector('b').textContent=i.title
+    card.querySelector('small').textContent=i.category
+    card.onclick=()=>inspect(i)
+    main.append(card)
+  }
+}
+panel.querySelector('button').onclick=()=>panel.close()
+form.oninput=render
+form.onsubmit=e=>e.preventDefault()
+form.onreset=()=>requestAnimationFrame(render)
+window.onhashchange=switchView
+switchView()
+</script></html>

@@ -2,3 +2,12 @@
 .env*
 __pycache__/
 *.pyc
+
+# Personal material belongs outside the distributable package.
+records/
+previews/
+practice/
+experiments/
+index.html
+index.tmp
+steal-nothing-*.txt

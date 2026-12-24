@@ -22,11 +22,11 @@ Vary at least two meaningful decisions such as hierarchy, composition, metaphor 
 
 ## Deliver and verify
 
-Match the ask. Give concise concepts for ideation, comparable rendered screens for visual alternatives, and an interactive prototype for behavioral questions. For build work, pass the selected direction and exclusions to Impeccable or the project owner without reopening settled decisions. Review rendered results at target sizes. For charts reconcile the displayed values, units, signs, labels and legend against the data. Inspect the denominator at zero, surplus and shortfall. Check reduced motion and contrast where relevant.
+Match the ask. Give concise concepts for ideation, comparable rendered screens for visual alternatives, and an interactive prototype for behavioral questions. For build work, carry the selected direction and exclusions into the project’s design workflow without reopening settled decisions. Review rendered results at target sizes. For charts reconcile the displayed values, units, signs, labels and legend against the data. Inspect the denominator at zero, surplus and shortfall. Check reduced motion and contrast where relevant.
 
 ### Check hierarchy
 
-Walk the main task from entry through the likely mistake using Turtleneck’s task-first approach. Identify what should be noticed first, what comes next and which group each item belongs to. Trace a realistic crowded state at desktop and phone widths when applicable. Check order across wraps, boundaries between groups, primary information below the fold and competing emphasis. Compare what the screen actually shows with the intended reading order. Distinguish observed layout from predicted user difficulty. For concepts, specify a check instead of claiming verification. Fix and recheck material failures within build scope. For a frozen experiment preserve the builds and record failures separately.
+Walk the main task from entry through the likely mistake. Identify what should be noticed first, what comes next and which group each item belongs to. Trace a realistic crowded state at desktop and phone widths when applicable. Check order across wraps, boundaries between groups, primary information below the fold and competing emphasis. Compare what the screen actually shows with the intended reading order. Distinguish observed layout from predicted user difficulty. For concepts, specify a check instead of claiming verification. Fix and recheck material failures within build scope. For a frozen experiment preserve the builds and record failures separately.
 
 ### Check diversity only when multiple creative alternatives are requested
 
@@ -38,6 +38,6 @@ For a consequential interaction opportunity, flag it briefly if relevant. Load [
 
 ## Blind presentation
 
-Before showing a blind comparison, create a new dated, versioned rationale from the experiment template in the private experiment folder. Verify it exists and contains the label mapping, predictions and failure criteria. Freeze it. Keep it out of the preview, source comments and downloadable bundle. If unable to save, disclose the limitation before presenting. Never claim a later reconstruction was recorded beforehand.
+Before showing a blind comparison, create a new dated, versioned rationale from the experiment template in the designated private experiment folder or experiments/ in the configured private library. Use a new file and never place the key inside a shared project. Verify it exists and contains the label mapping, predictions and failure criteria. Freeze it. Keep it out of the preview, source comments and downloadable bundle. If unable to save, disclose the limitation before presenting. Never claim a later reconstruction was recorded beforehand.
 
 Use neutral labels, filenames and equally prominent views. Keep accessible descriptions of visible content. Withhold sources, revealing progress updates, rationales, rankings and recommendations until feedback. Invite unaided first impressions before discussing fit. After feedback use Review. Blind presentation to the designer is different from an independent analysis by an agent with no previous exposure.

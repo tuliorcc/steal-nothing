@@ -20,6 +20,6 @@ When curating, identify the detail worth finding later. Choose a useful role suc
 
 ## Local collection
 
-Search by URL and section before saving. Follow the local library README format. Add or update one Markdown record with a specific reason, attach an inspected preview if useful, and rebuild with python3 build.py in the library directory. Verify search and record count. Text-only entries are valid. Do not overwrite unrelated changes. Keep inferred preferences out. If unable to write, report it rather than silently redirect to a service.
+Search by URL and section before saving. Follow the local library README format. Add or update one Markdown record with a specific reason, attach an inspected preview if useful, and rebuild with the trusted python3 build.py in the library directory. Verify search and record count. Text-only entries are valid. Do not overwrite unrelated changes. Keep inferred preferences out. If unable to write, report it rather than silently redirect to a service.
 
 For several approved candidates, follow the [board save checklist](boards.md#save-a-batch). When an existing record points to another view, inspect it only if the state change matters.
