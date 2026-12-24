@@ -4,6 +4,12 @@
 
 Reuse project guidance, PRODUCT.md and DESIGN.md when present. Identify audience, task, emotional goal, constraints, deliverable and review scope. Ask only for material gaps. State assumptions. Keep content, task state, viewport and fidelity consistent across variants.
 
+## Apply feedback without repeating a style
+
+Before ideation, connect each relevant confirmed preference to its original reason and scope. Carry the reason into the new brief through different design decisions. For example, a desire to compare many options might lead to a dense visual index, a comparison table or a full collection with one item expanded in place. Keep the task fixed. When useful include a direction that tests the limits of the preference. Treat explicit project feedback as local to that project. If there is no preference record, start with the brief.
+
+In an open review, show which choice came from the designer, what you changed and what remains a hypothesis. In blind reviews keep those links in the private rationale until feedback. Without a renderer, describe the alternatives and their tradeoffs in text.
+
 ## Choose evidence by task
 
 When novelty is requested or a concrete gap remains, use [Discover](discover.md) within the same shortlist. For relevant critique history, search only matching entries in the private library’s practice/feedback.md if present.

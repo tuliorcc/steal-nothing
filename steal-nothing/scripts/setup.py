@@ -14,11 +14,20 @@ FILES = ("README.md", "build.py", "sources.jsonl", "template.html", "preferences
 
 def setup(destination):
     root = destination.expanduser().resolve()
-    config = Path.home() / ".codex"
+    config = Path.home() / ".steal-nothing"
     pointers = {
-        config / "steal-nothing-library.txt": root,
-        config / "steal-nothing-preferences.txt": root / "preferences.md",
+        config / "library.txt": root,
+        config / "preferences.txt": root / "preferences.md",
     }
+    # Never shadow an older installation with a second, empty library.
+    legacy = Path.home() / ".codex"
+    if not any(path.exists() or path.is_symlink() for path in pointers):
+        for name in ("steal-nothing-library.txt", "steal-nothing-preferences.txt"):
+            previous = legacy / name
+            if previous.exists() or previous.is_symlink():
+                raise ValueError("Existing legacy setup detected. See references/setup.md to reuse it.")
+    if root == config or config in root.parents:
+        raise ValueError("Keep the library outside its configuration directory.")
     if root == SKILL or SKILL in root.parents or any(c in str(root) for c in "\r\n"):
         raise ValueError("Choose a single-line path outside the skill.")
     for parent in (root, *root.parents):

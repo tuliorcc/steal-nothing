@@ -1,7 +1,7 @@
 interface:
   display_name: "Steal Nothing"
-  short_description: "Study design references and explore visual directions"
-  default_prompt: "Use $steal-nothing to explore three visual directions using my references."
+  short_description: "Explore original directions from your design feedback"
+  default_prompt: "Use $steal-nothing to explore three visual directions using my brief and relevant confirmed preferences."
 
 policy:
   allow_implicit_invocation: true

@@ -1,6 +1,6 @@
 # Your private library
 
-Open **index.html** in a browser. Search locally or choose Discover for a directory of external links. Ask Codex to save a reference using Steal Nothing, or add it by hand.
+Open **index.html** in a browser. Search locally or choose Discover for a directory of external links. Ask your assistant to save a reference using Steal Nothing, or add it by hand.
 
 ## First record
 
@@ -27,4 +27,4 @@ Run `python3 build.py` here, refresh the page and search by title. To remove an 
 - The viewer reads records, previews and sources.jsonl. Each directory entry has category, title, url and notes. Use an HTTPS link.
 - preferences.md holds confirmed, reusable preferences. practice/feedback.md holds your reactions. experiments/ holds private mappings and results. These stay outside the viewer.
 - The supplied .gitignore excludes the entire library. It cannot protect against sync services, attachments or uploads. Avoid shared folders. Back up this folder privately.
-- The setup script writes two path files under ~/.codex. To move this library, update the absolute paths in steal-nothing-library.txt and steal-nothing-preferences.txt. To disconnect it, remove only the pointers you created. Updating the skill leaves the library and its copy of the viewer unchanged.
+- The setup script writes two path files under ~/.steal-nothing. To move this library, update the absolute paths in library.txt and preferences.txt. To disconnect it, remove only the pointers you created. Updating the skill leaves the library and its copy of the viewer unchanged.

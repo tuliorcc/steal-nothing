@@ -6,7 +6,7 @@ A fictional brief for a neighborhood library. A visitor has a few minutes before
 
 ## Try the exercise
 
-Attach the illustration to a Codex conversation and ask:
+Attach the illustration to a conversation with an assistant that can inspect images and ask:
 
 > Use Steal Nothing with this illustration only. What decision does each layout make easy? What could go wrong on a small screen? Suggest one different layout for a visitor who wants a surprise.
 

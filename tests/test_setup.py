@@ -17,10 +17,10 @@ class FirstUse(unittest.TestCase):
         temp = tempfile.TemporaryDirectory()
         self.addCleanup(temp.cleanup)
         self.home = Path(temp.name).resolve()
-        self.skill = self.home / ".agents/skills/steal-nothing"
+        self.skill = self.home / "tools/skills/steal-nothing"
         shutil.copytree(ROOT / "steal-nothing", self.skill)
         self.library = self.home / "Steal Nothing Library"
-        self.config = self.home / ".codex"
+        self.config = self.home / ".steal-nothing"
 
     def execute(self, script, *args, success=True):
         result = subprocess.run(
@@ -37,7 +37,7 @@ class FirstUse(unittest.TestCase):
         self.setup_library()
         root = self.library
         for key, target in (("library", root), ("preferences", root / "preferences.md")):
-            pointer = self.config / f"steal-nothing-{key}.txt"
+            pointer = self.config / f"{key}.txt"
             self.assertEqual(pointer.read_text().strip(), str(target))
         sources = [json.loads(line) for line in (root / "sources.jsonl").read_text().splitlines()]
         self.assertEqual(len({item["url"] for item in sources}), 26)
@@ -62,6 +62,21 @@ class FirstUse(unittest.TestCase):
         self.execute(root / "build.py", success=False)
         self.assertEqual((root / "index.html").read_text(encoding="utf-8"), output)
 
+    def test_fresh_home_without_agent_settings(self):
+        self.setup_library()
+        self.assertFalse((self.home / ".codex").exists())
+        self.assertTrue((self.config / "preferences.txt").exists())
+
+    def test_legacy_library_is_preserved(self):
+        legacy = self.home / ".codex"
+        legacy.mkdir()
+        pointer = legacy / "steal-nothing-library.txt"
+        pointer.write_text("original")
+        self.setup_library(success=False)
+        self.assertEqual(pointer.read_text(), "original")
+        self.assertFalse(self.config.exists())
+        self.assertFalse(self.library.exists())
+
     def test_nonempty_destination(self):
         self.library.mkdir()
         note = self.library / "precious.md"
@@ -72,7 +87,7 @@ class FirstUse(unittest.TestCase):
 
     def test_existing_preferences(self):
         self.config.mkdir()
-        pointer = self.config / "steal-nothing-preferences.txt"
+        pointer = self.config / "preferences.txt"
         pointer.write_text("previous")
         self.setup_library(success=False)
         self.assertEqual(pointer.read_text(), "previous")
