@@ -31,3 +31,7 @@ Once a web interaction is chosen, [FGLibs](https://fglibs.com/) can help find a 
 Try “We chose a draggable gallery with momentum across layout changes. Check FGLibs for a vanilla JS option and compare it with native browser APIs.”
 
 The [lookup guide](steal-nothing/references/fglibs.md) limits what leaves the project and how many results to inspect. Routine UI work and creative exploration skip the catalog.
+
+## Reference boards
+
+Try “Expand this shopping study with different ways of browsing and let me compare pairs.” Then “Save the selected references to my local library.” The [board guide](steal-nothing/references/boards.md) covers evidence, comparison controls and batch saves. An explicit save can cover the whole study. The collection stays separate from this package.

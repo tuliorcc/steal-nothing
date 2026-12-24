@@ -22,6 +22,8 @@ When curating, identify the detail worth finding later. Choose a useful role suc
 
 Search by URL and section before saving. For a local save, follow the local library README format. Add or update one Markdown record with a specific reason, attach an inspected preview if useful, and rebuild with python3 build.py in the library directory. Verify search and record count. Text-only entries are valid. Do not overwrite unrelated changes. Keep inferred preferences out. If unable to write, report it rather than silently redirect to a service.
 
+For several approved candidates, follow the [board save checklist](boards.md#save-a-batch). When an existing record points to another view, inspect it only if the state change matters.
+
 ## Moodmark shortlist
 
 Save only on request. Verify live candidates, check existing URLs including meaningful subpaths, reuse tags from list_tags when useful and add a concise reason with its source. Distinguish agent-selected observations from designer comments. Never infer endorsement. Use URL plus section or state as portable identity. No secrets, private feedback or unnecessary tagging. Use save_websites in small batches of two or three, preserving distinct pages. For existing entries add only requested missing metadata. update_bookmarks is additive. Keep corrections local when appending would mislead.
