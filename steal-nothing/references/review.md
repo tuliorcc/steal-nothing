@@ -6,7 +6,7 @@ For explicit design feedback, automatically update the relevant private local re
 
 Preserve date, source, subject, scope, original meaning, uncertainty and exceptions. Check for duplicates before writing. Repeating a reaction needs no new entry. Date corrections and mark older advice superseded without erasing history. Keep critical remarks as well as praise. A comment on one chart does not establish a general rule. An inferred preference stays out of every file and decision until confirmed. Ask only when confirmation would be useful.
 
-Normally use one local update. No new search, screenshot, Moodmark write, design change or specialist review on a feedback-only turn. Verify the saved text and report where it lives.
+Normally use one local update. No new search, screenshot, design change or specialist review on a feedback-only turn. Verify the saved text and report where it lives.
 
 ## Compare
 
