@@ -1,0 +1,87 @@
+{
+  "id": "mourier",
+  "name": "Mourier",
+  "designer": "Eric Mourier, revival by Sébastien Hayez",
+  "foundry": "Velvetyne",
+  "source": "Velvetyne",
+  "discovery": "https://github.com/velvetyne/Mourier",
+  "website": "https://github.com/velvetyne/Mourier",
+  "repository": "https://github.com/velvetyne/Mourier",
+  "download": "https://raw.githubusercontent.com/velvetyne/Mourier/344849db8495978f01d28cc9230f82a1628da7fe/fonts/Mourier.otf",
+  "verified": "2026-12-27",
+  "license": {
+    "name": "OFL-1.1",
+    "status": "verified",
+    "url": "https://raw.githubusercontent.com/velvetyne/Mourier/344849db8495978f01d28cc9230f82a1628da7fe/LICENSE.txt",
+    "sha256": "ee63cdef0af5eb1899d67b5662534cfbce5712536e9bddd9ae6b2619da2b332c",
+    "personal": true,
+    "commercial": true,
+    "web": true,
+    "app": true,
+    "game": true,
+    "redistribution": true,
+    "modification": true,
+    "attribution": "Retain copyright and license with copies.",
+    "restrictions": "Keep font derivatives under OFL. Respect reserved names, avoid endorsement and never sell fonts by themselves."
+  },
+  "technical": {
+    "faces": [
+      {
+        "style": "Mourier",
+        "weight": 500,
+        "italic": false,
+        "axes": {},
+        "version": "Version 001.000 ",
+        "features": [],
+        "missing": "",
+        "coverage": "20-153",
+        "url": "https://raw.githubusercontent.com/velvetyne/Mourier/344849db8495978f01d28cc9230f82a1628da7fe/fonts/Mourier.otf",
+        "sha256": "68f1bb619af94fa112097aca1880409c01bacb038344a8ff12b02287c03916b8",
+        "path": "fonts/Mourier.otf"
+      }
+    ],
+    "formats": [
+      "otf"
+    ],
+    "languages": null,
+    "ptBR": true,
+    "variable": false,
+    "italic": false,
+    "xToCap": 1.0,
+    "meanLowercaseEm": 0.8
+  },
+  "assessment": {
+    "classification": "Experimental",
+    "secondary": "geometric",
+    "personality": [
+      "playful"
+    ],
+    "aesthetic": [
+      "retro"
+    ],
+    "distinctive": "Geometric modules turn counters into a second pattern.",
+    "contrast": "low",
+    "construction": "geometric",
+    "similar": [
+      "borges"
+    ]
+  },
+  "recommendation": {
+    "roles": [
+      "display"
+    ],
+    "projects": [
+      "landing",
+      "game"
+    ],
+    "avoid": "Limit to familiar words and repeat key information in plain text.",
+    "weight": 500,
+    "scale": "48/54 title · 72/78 hero",
+    "fallback": "system-ui, sans-serif",
+    "web": "Self-host the reviewed cut and include its license.",
+    "accessibility": "Proof accents, 0/O and I/l/1 at 200% zoom. Keep critical labels in a text face.",
+    "partners": [
+      "instrumentsans"
+    ]
+  }
+}

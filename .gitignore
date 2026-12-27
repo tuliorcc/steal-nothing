@@ -11,3 +11,9 @@ experiments/
 index.html
 index.tmp
 steal-nothing-*.txt
+
+# Keep licensed source files out of the catalog.
+*.ttf
+*.otf
+*.woff
+*.woff2

@@ -88,10 +88,11 @@ nav a[aria-current],nav a:hover{color:black;text-decoration:underline;text-decor
 <label><select aria-label="Category"><option value="">All categories</option></select><svg width="12" height="8" viewBox="0 0 12 8" aria-hidden="true"><path d="M1 1l5 5 5-5"/></svg></label>
 <label><select aria-label="Collection"><option value="">All collections</option></select><svg width="12" height="8" viewBox="0 0 12 8" aria-hidden="true"><path d="M1 1l5 5 5-5"/></svg></label>
 <button type="reset" class="clear" hidden>Reset</button></form></header>
-<nav aria-label="Views"><a href="#library">Library</a><a href="#discover">Discover</a></nav>
+<nav aria-label="Views"><a href="#library">Library</a><a href="#discover">Discover</a><a href="#typography">Typography</a></nav>
 <main></main>
 <dialog aria-labelledby="name"><div class="links"><h2 id="name"></h2><button class="close">Close</button></div><img alt=""><p></p>
 <footer><a target="_blank" rel="noopener noreferrer">Visit site ↗</a><a target="_blank" rel="noopener">Markdown record</a><a hidden target="_blank" rel="noopener">Second view ↗</a></footer></dialog>
+<!--TYPE-->
 <script>
 const items=/*RECORDS*/
 const sources=/*SOURCES*/
@@ -106,7 +107,10 @@ function switchView(){
   filters.set(discovering,[search.value,category.value,collection.value])
   discovering=location.hash==='#discover'
   const list=discovering?sources:items
-  const view=discovering?'Discover':'Library'
+  const type=location.hash==='#typography'
+  document.querySelector('#type').hidden=!type
+  main.hidden=form.hidden=type
+  const view=type?'Typography':discovering?'Discover':'Library'
   document.title=view+' · Steal Nothing'
   for(const link of document.querySelectorAll('nav a')){
     if(link.textContent===view)link.setAttribute('aria-current','page')
@@ -124,6 +128,7 @@ function switchView(){
   collection.value=saved[2]
   main.classList.toggle('directory',discovering)
   panel.close()
+  if(type)return typography()
   render()
 }
 function directory(matches){

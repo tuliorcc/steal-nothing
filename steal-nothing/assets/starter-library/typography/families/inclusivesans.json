@@ -1,0 +1,138 @@
+{
+  "id": "inclusivesans",
+  "name": "Inclusive Sans",
+  "designer": "Olivia King",
+  "foundry": "Olivia King",
+  "source": "UNCUT",
+  "discovery": "https://uncut.wtf/sans-serif/inclusive-sans/",
+  "website": "https://github.com/google/fonts/tree/main/ofl/inclusivesans",
+  "repository": "https://github.com/googlefonts/Inclusive-Sans",
+  "download": "https://raw.githubusercontent.com/google/fonts/main/ofl/inclusivesans/InclusiveSans%5Bwght%5D.ttf",
+  "verified": "2026-12-27",
+  "license": {
+    "name": "OFL-1.1",
+    "status": "verified",
+    "url": "https://raw.githubusercontent.com/google/fonts/main/ofl/inclusivesans/OFL.txt",
+    "sha256": "0690e0819628a20c5ee68388a7bae621e5c3e53be57276169decd00111d8f2cf",
+    "personal": true,
+    "commercial": true,
+    "web": true,
+    "app": true,
+    "game": true,
+    "redistribution": true,
+    "modification": true,
+    "attribution": "Retain copyright and license with copies.",
+    "restrictions": "Keep font derivatives under OFL. Respect reserved names, avoid endorsement and never sell fonts by themselves."
+  },
+  "technical": {
+    "faces": [
+      {
+        "style": "InclusiveSans[wght]",
+        "weight": 400,
+        "italic": false,
+        "axes": {
+          "wght": [
+            300.0,
+            400.0,
+            700.0
+          ]
+        },
+        "version": "Version 2.004",
+        "features": [
+          "aalt",
+          "case",
+          "ccmp",
+          "kern",
+          "locl",
+          "mark",
+          "ordn",
+          "rvrn",
+          "ss01"
+        ],
+        "missing": "",
+        "coverage": "20-7e a0-a3 a5-a5 a7-ab ae-b1 b4-b4 b6-b8 ba-bb bf-137 139-148 14a-165 168-17e 186-186 18f-190 19d-19d 1a0-1a1 1af-1b0 1fc-1ff 218-21b 237-237 254-254 259-259 25b-25b 272-273 2c6-2c7 2d8-2dd 300-304 306-30c 312-312 31b-31b 323-323 326-328 331-331 e3f-e3f 1e0c-1e0f 1e20-1e21 1e36-1e37 1e3a-1e3b 1e46-1e49 1e5a-1e5b 1e5e-1e5f 1e6c-1e6f 1e80-1e85 1e9e-1e9e 1ea0-1ef9 2013-2014 2018-201a 201c-201e 2022-2022 2026-2026 2039-203a 20ac-20ac 20b9-20b9 2116-2116 2122-2122 2190-2199 2212-2212 22c5-22c5",
+        "url": "https://raw.githubusercontent.com/google/fonts/main/ofl/inclusivesans/InclusiveSans%5Bwght%5D.ttf",
+        "sha256": "52ae5fdb8eda45633f1e9817ebdb07d8075c89081d51204f16f78394608a5c4e",
+        "path": "InclusiveSans[wght].ttf"
+      },
+      {
+        "style": "InclusiveSans-Italic[wght]",
+        "weight": 400,
+        "italic": true,
+        "axes": {
+          "wght": [
+            300.0,
+            400.0,
+            700.0
+          ]
+        },
+        "version": "Version 2.004",
+        "features": [
+          "aalt",
+          "case",
+          "ccmp",
+          "kern",
+          "locl",
+          "mark",
+          "ordn",
+          "rvrn",
+          "ss01"
+        ],
+        "missing": "",
+        "coverage": "20-7e a0-a3 a5-a5 a7-ab ae-b1 b4-b4 b6-b8 ba-bb bf-137 139-148 14a-165 168-17e 186-186 18f-190 19d-19d 1a0-1a1 1af-1b0 1fc-1ff 218-21b 237-237 254-254 259-259 25b-25b 272-273 2c6-2c7 2d8-2dd 300-304 306-30c 312-312 31b-31b 323-323 326-328 331-331 e3f-e3f 1e0c-1e0f 1e20-1e21 1e36-1e37 1e3a-1e3b 1e46-1e49 1e5a-1e5b 1e5e-1e5f 1e6c-1e6f 1e80-1e85 1e9e-1e9e 1ea0-1ef9 2013-2014 2018-201a 201c-201e 2022-2022 2026-2026 2039-203a 20ac-20ac 20b9-20b9 2116-2116 2122-2122 2190-2199 2212-2212 22c5-22c5",
+        "url": "https://raw.githubusercontent.com/google/fonts/main/ofl/inclusivesans/InclusiveSans-Italic%5Bwght%5D.ttf",
+        "sha256": "1b94e7bc731a3d91e358bff9f9253ccef36012e214c0ba64661741fa44494b2e",
+        "path": "InclusiveSans-Italic[wght].ttf"
+      }
+    ],
+    "formats": [
+      "ttf"
+    ],
+    "languages": null,
+    "ptBR": true,
+    "variable": true,
+    "italic": true,
+    "xToCap": 0.71,
+    "meanLowercaseEm": 0.531
+  },
+  "assessment": {
+    "classification": "Humanist sans",
+    "secondary": "contemporary sans",
+    "personality": [
+      "approachable",
+      "calm"
+    ],
+    "aesthetic": [
+      "clean"
+    ],
+    "distinctive": "Distinct letter shapes and open apertures ease scanning of instructions.",
+    "contrast": "low",
+    "construction": "organic",
+    "similar": [
+      "absans",
+      "bevietnampro",
+      "nunito"
+    ]
+  },
+  "recommendation": {
+    "roles": [
+      "body",
+      "ui"
+    ],
+    "projects": [
+      "mobile",
+      "game",
+      "consumer"
+    ],
+    "avoid": "Test the exact small-screen weight with players.",
+    "weight": 400,
+    "scale": "16/24 body · 32/38 title",
+    "fallback": "system-ui, sans-serif",
+    "web": "Self-host the reviewed cut and include its license.",
+    "accessibility": "Proof accents, 0/O and I/l/1 at 200% zoom. Check wrapping with real localized text.",
+    "partners": [
+      "mattone",
+      "zillaslab"
+    ]
+  }
+}

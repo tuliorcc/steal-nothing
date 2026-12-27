@@ -1,0 +1,39 @@
+{
+  "skip": [
+    "a",
+    "an",
+    "for",
+    "the",
+    "with",
+    "of",
+    "and",
+    "or",
+    "in",
+    "to",
+    "from",
+    "font",
+    "fonts",
+    "typography",
+    "typeface",
+    "typefaces",
+    "support",
+    "suitable",
+    "embedding",
+    "permissions",
+    "alternatives",
+    "dense",
+    "card",
+    "product",
+    "products"
+  ],
+  "aliases": {
+    "financial": "finance",
+    "dashboards": "dashboard",
+    "games": "game",
+    "websites": "landing",
+    "creative": "portfolio",
+    "applications": "app",
+    "português": "portuguese",
+    "brazilian": "pt-br"
+  }
+}

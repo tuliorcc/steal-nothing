@@ -1,0 +1,114 @@
+{
+  "id": "victorianna",
+  "name": "VTF Victorianna",
+  "designer": "Sébastien Hayez",
+  "foundry": "Velvetyne",
+  "source": "Velvetyne",
+  "discovery": "https://github.com/velvetyne/Victorianna",
+  "website": "https://github.com/velvetyne/Victorianna",
+  "repository": "https://github.com/velvetyne/Victorianna",
+  "download": "https://raw.githubusercontent.com/velvetyne/Victorianna/4f23f75a6de0e8a6389e6d48fd642eed24c871ed/fonts/VictoriannaThin_Desktop_OTF/VTF%20victorianna%20thin.otf",
+  "verified": "2026-12-27",
+  "license": {
+    "name": "OFL-1.1",
+    "status": "verified",
+    "url": "https://raw.githubusercontent.com/velvetyne/Victorianna/4f23f75a6de0e8a6389e6d48fd642eed24c871ed/LICENSE.txt",
+    "sha256": "ee63cdef0af5eb1899d67b5662534cfbce5712536e9bddd9ae6b2619da2b332c",
+    "personal": true,
+    "commercial": true,
+    "web": true,
+    "app": true,
+    "game": true,
+    "redistribution": true,
+    "modification": true,
+    "attribution": "Retain copyright and license with copies.",
+    "restrictions": "Keep font derivatives under OFL. Respect reserved names, avoid endorsement and never sell fonts by themselves."
+  },
+  "technical": {
+    "faces": [
+      {
+        "style": "VTF victorianna thin",
+        "weight": 200,
+        "italic": false,
+        "axes": {},
+        "version": "Version 2.000",
+        "features": [
+          "dlig",
+          "liga",
+          "lnum",
+          "onum",
+          "ss01",
+          "ss02",
+          "swsh",
+          "titl"
+        ],
+        "missing": "",
+        "coverage": "20-7d 98-98 a3-a6 bf-cf d2-d6 d9-dd e0-ef f2-f6 f9-fd ff-ff 131-131 152-153 2018-2018 20ac-20ac 25fc-25fc fb00-fb03 fb06-fb06",
+        "url": "https://raw.githubusercontent.com/velvetyne/Victorianna/4f23f75a6de0e8a6389e6d48fd642eed24c871ed/fonts/VictoriannaThin_Desktop_OTF/VTF%20victorianna%20thin.otf",
+        "sha256": "99cab7834b99d8ab438cd37f0130da67f946260fb4c93eec2237eb2f9e30bfb7",
+        "path": "fonts/VictoriannaThin_Desktop_OTF/VTF victorianna thin.otf"
+      },
+      {
+        "style": "VTF victorianna thin talic",
+        "weight": 200,
+        "italic": true,
+        "axes": {},
+        "version": "Version 2.000",
+        "features": [
+          "dlig",
+          "liga",
+          "lnum",
+          "onum"
+        ],
+        "missing": "",
+        "coverage": "10-10 16-16 20-7d 98-98 bf-cf d2-d6 d9-dd e0-ef f2-f6 f9-fd ff-ff 131-131 152-153 180-180 197-197 19c-19c 2018-2018 20ac-20ac 25fc-25fc fb00-fb04 fb06-fb06",
+        "url": "https://raw.githubusercontent.com/velvetyne/Victorianna/4f23f75a6de0e8a6389e6d48fd642eed24c871ed/fonts/VictoriannaThin_Desktop_OTF/VTF%20victorianna%20thin%20talic.otf",
+        "sha256": "33eb31d67939dc5fb27acb4e826942b3d5bd6e38470ca779cb4eca28d310b4d4",
+        "path": "fonts/VictoriannaThin_Desktop_OTF/VTF victorianna thin talic.otf"
+      }
+    ],
+    "formats": [
+      "otf",
+      "ttf",
+      "woff"
+    ],
+    "languages": null,
+    "ptBR": true,
+    "variable": false,
+    "italic": true,
+    "xToCap": 0.62,
+    "meanLowercaseEm": 0.477
+  },
+  "assessment": {
+    "classification": "Decorative",
+    "secondary": "ornamental",
+    "personality": [
+      "refined"
+    ],
+    "aesthetic": [
+      "vintage"
+    ],
+    "distinctive": "Thin intricate strokes work like engraved title lettering.",
+    "contrast": "high",
+    "construction": "organic",
+    "similar": [
+      "daubenton"
+    ]
+  },
+  "recommendation": {
+    "roles": [
+      "display"
+    ],
+    "projects": [
+      "brand",
+      "editorial"
+    ],
+    "avoid": "Use large sizes on plain backgrounds.",
+    "weight": 200,
+    "scale": "48/54 title · 72/78 hero",
+    "fallback": "system-ui, sans-serif",
+    "web": "Self-host the reviewed cut and include its license.",
+    "accessibility": "Proof accents, 0/O and I/l/1 at 200% zoom. Keep critical labels in a text face.",
+    "partners": []
+  }
+}

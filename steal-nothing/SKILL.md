@@ -1,6 +1,6 @@
 ---
 name: steal-nothing
-description: Use explicit design feedback and confirmed preferences to explore distinct, original design directions. Use for design references, creative comparisons, visual identity, motion reviews, critique practice, Steal Nothing setup, FGLibs lookups and follow-up feedback. Skip routine UI fixes, general audits and unrelated work.
+description: Use explicit design feedback and confirmed preferences to explore distinct, original design directions. Use for design references, creative comparisons, visual identity, typography selection and implementation, motion reviews, critique practice, Steal Nothing setup, FGLibs lookups and follow-up feedback. Skip routine UI fixes, general audits and unrelated work.
 ---
 
 # Steal Nothing
@@ -15,6 +15,7 @@ Read only the linked guidance required for this turn. A follow-up may change wor
 - [Practice](references/practice.md) for critique exercises and replies to them.
 - [Discover](references/discover.md) for external inspiration requests, a specific gap in local evidence or alternatives that keep converging. Skip for routine tasks, sufficient local evidence and feedback alone. Respect source restrictions.
 - [Reference boards](references/boards.md) for building or expanding a comparison board and saving a reviewed batch. Keep ordinary searches in Discover and single saves in Study.
+- [Typography](references/typography.md) when type choices are open for products, sites, brands, systems, landing pages, games, redesigns or frontend builds. Query the compact index first. Skip locked typography and routine edits.
 - [Motion](references/motion.md) only when asked where motion, feedback or stillness would improve an interaction. Skip for routine work and reference analysis alone.
 - [FGLibs](references/fglibs.md) for an explicit catalog request or an unresolved implementation question after choosing a complex or unfamiliar web interaction. Without an explicit request, skip during exploration and when native or existing tools suffice.
 - [Study](references/study.md) for collecting or understanding a specific reference, including motion.

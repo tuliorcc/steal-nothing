@@ -1,0 +1,160 @@
+{
+  "id": "mattone",
+  "name": "Mattone",
+  "designer": "Nunzio Mazzaferro",
+  "foundry": "Collletttivo",
+  "source": "Collletttivo",
+  "discovery": "https://www.collletttivo.it/typefaces/mattone",
+  "website": "https://github.com/collletttivo/mattone",
+  "repository": "https://github.com/collletttivo/mattone",
+  "download": "https://raw.githubusercontent.com/collletttivo/mattone/b1dc55dc6a432708ab00329d452d8f6907c6e570/fonts/Mattone-Regular.otf",
+  "verified": "2026-12-27",
+  "license": {
+    "name": "OFL-1.1",
+    "status": "verified",
+    "url": "https://raw.githubusercontent.com/collletttivo/mattone/b1dc55dc6a432708ab00329d452d8f6907c6e570/LICENSE.txt",
+    "sha256": "c6b0b6376b9aa4290f1d4841f3fb12fae229710b3834fc9a77207d3f5ed9381a",
+    "personal": true,
+    "commercial": true,
+    "web": true,
+    "app": true,
+    "game": true,
+    "redistribution": true,
+    "modification": true,
+    "attribution": "Retain copyright and license with copies. Credit designer and foundry in published work per collective guidance.",
+    "restrictions": "Keep font derivatives under OFL. Respect reserved names, avoid endorsement and never sell fonts by themselves."
+  },
+  "technical": {
+    "faces": [
+      {
+        "style": "Mattone-Regular",
+        "weight": 400,
+        "italic": false,
+        "axes": {},
+        "version": "Version 2.000;Glyphs 3.2 (3217)",
+        "features": [
+          "aalt",
+          "case",
+          "ccmp",
+          "dlig",
+          "frac",
+          "kern",
+          "liga",
+          "locl",
+          "mark",
+          "mkmk",
+          "ordn",
+          "ss01",
+          "sups"
+        ],
+        "missing": "",
+        "coverage": "20-7e a0-ac ae-107 10a-113 116-11b 11e-123 126-12b 12e-133 136-137 139-13e 141-148 14c-14d 150-15b 15e-165 168-16b 16e-17e 18f-18f 192-192 1cd-1d4 218-21b 237-237 259-259 2c6-2c7 2d8-2dd 300-304 306-308 30a-30c 312-312 323-323 326-328 1e20-1e21 1e80-1e85 1e9e-1e9e 1ebc-1ebd 1ef2-1ef3 1ef8-1ef9 2002-2003 2009-200a 2013-2014 2018-201a 201c-201e 2020-2022 2026-2026 2030-2030 2039-203a 2044-2044 2070-2070 2074-2074 20ac-20ac 2122-2122 2212-2212 2248-2248 2260-2260 2264-2265 fb01-fb02",
+        "url": "https://raw.githubusercontent.com/collletttivo/mattone/b1dc55dc6a432708ab00329d452d8f6907c6e570/fonts/Mattone-Regular.otf",
+        "sha256": "4ae8038f93660998b29a829c366fdc9f75fadbf6df3cd47c00f0e10412eb0be3",
+        "path": "fonts/Mattone-Regular.otf"
+      },
+      {
+        "style": "Mattone-Bold",
+        "weight": 700,
+        "italic": false,
+        "axes": {},
+        "version": "Version 2.000;Glyphs 3.2 (3217)",
+        "features": [
+          "aalt",
+          "case",
+          "ccmp",
+          "dlig",
+          "frac",
+          "kern",
+          "liga",
+          "locl",
+          "mark",
+          "mkmk",
+          "ordn",
+          "ss01",
+          "sups"
+        ],
+        "missing": "",
+        "coverage": "20-7e a0-ac ae-107 10a-113 116-11b 11e-123 126-12b 12e-133 136-137 139-13e 141-148 14c-14d 150-15b 15e-165 168-16b 16e-17e 18f-18f 192-192 1cd-1d4 218-21b 237-237 259-259 2c6-2c7 2d8-2dd 300-304 306-308 30a-30c 312-312 323-323 326-328 1e20-1e21 1e80-1e85 1e9e-1e9e 1ebc-1ebd 1ef2-1ef3 1ef8-1ef9 2002-2003 2009-200a 2013-2014 2018-201a 201c-201e 2020-2022 2026-2026 2030-2030 2039-203a 2044-2044 2070-2070 2074-2074 20ac-20ac 2122-2122 2212-2212 2248-2248 2260-2260 2264-2265 fb01-fb02",
+        "url": "https://raw.githubusercontent.com/collletttivo/mattone/b1dc55dc6a432708ab00329d452d8f6907c6e570/fonts/Mattone-Bold.otf",
+        "sha256": "fe747aad5c0ec2aaf00299716e1311efa693ac3f309672b878aa926e9b552691",
+        "path": "fonts/Mattone-Bold.otf"
+      },
+      {
+        "style": "Mattone-Black",
+        "weight": 900,
+        "italic": false,
+        "axes": {},
+        "version": "Version 2.000;Glyphs 3.2 (3217)",
+        "features": [
+          "aalt",
+          "case",
+          "ccmp",
+          "dlig",
+          "frac",
+          "kern",
+          "liga",
+          "locl",
+          "mark",
+          "mkmk",
+          "ordn",
+          "ss01",
+          "sups"
+        ],
+        "missing": "",
+        "coverage": "20-7e a0-ac ae-107 10a-113 116-11b 11e-123 126-12b 12e-133 136-137 139-13e 141-148 14c-14d 150-15b 15e-165 168-16b 16e-17e 18f-18f 192-192 1cd-1d4 218-21b 237-237 259-259 2c6-2c7 2d8-2dd 300-304 306-308 30a-30c 312-312 323-323 326-328 1e20-1e21 1e80-1e85 1e9e-1e9e 1ebc-1ebd 1ef2-1ef3 1ef8-1ef9 2002-2003 2009-200a 2013-2014 2018-201a 201c-201e 2020-2022 2026-2026 2030-2030 2039-203a 2044-2044 2070-2070 2074-2074 20ac-20ac 2122-2122 2212-2212 2248-2248 2260-2260 2264-2265 fb01-fb02",
+        "url": "https://raw.githubusercontent.com/collletttivo/mattone/b1dc55dc6a432708ab00329d452d8f6907c6e570/fonts/Mattone-Black.otf",
+        "sha256": "ce74c36730c40e132c8f0be98ed4b240f24ea76e9b216f123ffb6a23b78961e6",
+        "path": "fonts/Mattone-Black.otf"
+      }
+    ],
+    "formats": [
+      "otf",
+      "ttf",
+      "woff2"
+    ],
+    "languages": null,
+    "ptBR": true,
+    "variable": false,
+    "italic": false,
+    "xToCap": 0.75,
+    "meanLowercaseEm": 0.675
+  },
+  "assessment": {
+    "classification": "Geometric sans",
+    "secondary": "brutalist",
+    "personality": [
+      "playful",
+      "confident"
+    ],
+    "aesthetic": [
+      "brutalist"
+    ],
+    "distinctive": "Wide circles and heavy straight stems make punchy card titles.",
+    "contrast": "low",
+    "construction": "geometric",
+    "similar": [
+      "apfel-grotezk"
+    ]
+  },
+  "recommendation": {
+    "roles": [
+      "heading",
+      "display"
+    ],
+    "projects": [
+      "game",
+      "mobile",
+      "landing"
+    ],
+    "avoid": "Localize before locking card widths.",
+    "weight": 400,
+    "scale": "48/54 title · 72/78 hero",
+    "fallback": "system-ui, sans-serif",
+    "web": "Self-host the reviewed cut and include its license.",
+    "accessibility": "Proof accents, 0/O and I/l/1 at 200% zoom. Keep critical labels in a text face.",
+    "partners": [
+      "inclusivesans"
+    ]
+  }
+}

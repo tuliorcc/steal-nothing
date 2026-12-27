@@ -50,9 +50,15 @@ With a local agent, ask **“Use Steal Nothing to set up my private reference li
 python3 steal-nothing/scripts/setup.py
 ```
 
-The script creates a new folder at `~/Steal Nothing Library` and two local path files under `~/.steal-nothing`. Use `--library "/absolute/path/to/new folder"` for a different private location. It leaves existing libraries and settings intact. Open the generated `index.html` to search, or choose **Discover** to browse 28 external sources. [Library format and removal instructions](steal-nothing/assets/starter-library/README.md).
+The script creates a new folder at `~/Steal Nothing Library` and two local path files under `~/.steal-nothing`. Use `--library "/absolute/path/to/new folder"` for a different private location. It leaves existing libraries and settings intact. Open the generated `index.html` to search, or choose **Discover** to browse 32 external sources. [Library format and removal instructions](steal-nothing/assets/starter-library/README.md).
 
 Try “Save this page for its product photography. I like how the hand gives the object scale.” Reopen the viewer and search for the title. A URL and a short note are enough when an image is unavailable.
+
+## Typography
+
+Choose **Typography** in the optional viewer for offline type proofs, adjustable live text and pairings. The starter includes 47 families and 16 pairings, separate from your saved work. Only a requested live cut goes online. No font binaries are included.
+
+Try “Compare three type directions for a mobile game with Portuguese labels and offline embedding.” The [agent guide](steal-nothing/references/typography.md) starts with a compact index. See [catalog and contributions](steal-nothing/assets/starter-library/typography/README.md) for setup, source credits, verification and license checks.
 
 ## What else can I do?
 

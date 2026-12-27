@@ -1,0 +1,113 @@
+{
+  "id": "youngserif",
+  "name": "Young Serif",
+  "designer": "Bastien Sozeau",
+  "foundry": "NBR — Bastien Sozeau",
+  "source": "UNCUT",
+  "discovery": "https://uncut.wtf/serif/young-serif/",
+  "website": "https://github.com/google/fonts/tree/main/ofl/youngserif",
+  "repository": "https://github.com/googlefonts/YoungSerif",
+  "download": "https://raw.githubusercontent.com/google/fonts/main/ofl/youngserif/YoungSerif-Regular.ttf",
+  "verified": "2026-12-27",
+  "license": {
+    "name": "OFL-1.1",
+    "status": "verified",
+    "url": "https://raw.githubusercontent.com/google/fonts/main/ofl/youngserif/OFL.txt",
+    "sha256": "737d8d343b674c6894f373de71a044b6782c130f2aebf180933d63ddf7a3dc19",
+    "personal": true,
+    "commercial": true,
+    "web": true,
+    "app": true,
+    "game": true,
+    "redistribution": true,
+    "modification": true,
+    "attribution": "Retain copyright and license with copies.",
+    "restrictions": "Keep font derivatives under OFL. Respect reserved names, avoid endorsement and never sell fonts by themselves."
+  },
+  "technical": {
+    "faces": [
+      {
+        "style": "YoungSerif-Regular",
+        "weight": 400,
+        "italic": false,
+        "axes": {},
+        "version": "Version 3.003; ttfautohint (v1.8.4.7-5d5b);gftools[0.9.33]",
+        "features": [
+          "aalt",
+          "calt",
+          "case",
+          "ccmp",
+          "cpsp",
+          "dlig",
+          "dnom",
+          "frac",
+          "kern",
+          "liga",
+          "lnum",
+          "locl",
+          "mark",
+          "numr",
+          "onum",
+          "ordn",
+          "pnum",
+          "sinf",
+          "subs",
+          "sups",
+          "tnum",
+          "zero"
+        ],
+        "missing": "",
+        "coverage": "d-d 20-7e a0-ac ae-17e 18f-18f 192-192 19d-19d 1e6-1e7 1ea-1eb 1fa-1ff 218-21b 232-233 237-237 259-259 272-272 2bb-2bb 2be-2bf 2c6-2c8 2ca-2cc 2d8-2dd 300-304 306-308 30a-30c 312-312 323-323 326-328 32e-32e 331-331 394-394 3a9-3a9 3bc-3bc 3c0-3c0 1e08-1e09 1e0c-1e0f 1e14-1e17 1e1c-1e1d 1e20-1e21 1e24-1e25 1e2a-1e2b 1e2e-1e2f 1e36-1e37 1e3a-1e3b 1e42-1e49 1e4c-1e53 1e5a-1e5b 1e5e-1e69 1e6c-1e6f 1e78-1e7b 1e80-1e85 1e8e-1e8f 1e92-1e93 1e97-1e97 1e9e-1e9e 1ea0-1ea1 1eb8-1eb9 1ebc-1ebd 1eca-1ecd 1ee4-1ee5 1ef2-1ef3 1ef8-1ef9 2007-200b 2010-2010 2012-2015 2018-201a 201c-201e 2020-2022 2026-2026 2030-2030 2032-2033 2039-203a 2044-2044 2070-2070 2074-2079 2080-2089 20ac-20ac 2105-2106 2113-2113 2116-2116 2122-2122 2126-2126 212e-212e 21e7-21e7 2202-2202 2205-2206 220f-220f 2211-2212 2215-2215 2219-221a 221e-221e 222b-222b 2248-2248 2260-2260 2264-2265 2317-2318 2325-2325 25a0-25a1 25b2-25b3 25b6-25b7 25bc-25bd 25c0-25c1 25c6-25c7 25ca-25cb 25cf-25cf 2b1b-2b1c 2b98-2b9f fb00-fb04",
+        "url": "https://raw.githubusercontent.com/google/fonts/main/ofl/youngserif/YoungSerif-Regular.ttf",
+        "sha256": "42bb2602364b28569fdce5eeb6ab3d81cf8090ba81b211f1229ed69f33155523",
+        "path": "YoungSerif-Regular.ttf"
+      }
+    ],
+    "formats": [
+      "ttf"
+    ],
+    "languages": null,
+    "ptBR": true,
+    "variable": false,
+    "italic": false,
+    "xToCap": 0.67,
+    "meanLowercaseEm": 0.579
+  },
+  "assessment": {
+    "classification": "Display serif",
+    "secondary": "editorial",
+    "personality": [
+      "warm",
+      "confident"
+    ],
+    "aesthetic": [
+      "retro"
+    ],
+    "distinctive": "Chunky rounded serifs give short words a dark silhouette.",
+    "contrast": "moderate",
+    "construction": "organic",
+    "similar": [
+      "coconat",
+      "fraunces",
+      "zillaslab"
+    ]
+  },
+  "recommendation": {
+    "roles": [
+      "heading",
+      "display"
+    ],
+    "projects": [
+      "packaging",
+      "consumer",
+      "editorial"
+    ],
+    "avoid": "Set generously to keep counters open.",
+    "weight": 400,
+    "scale": "48/54 title · 72/78 hero",
+    "fallback": "Georgia, serif",
+    "web": "Self-host the reviewed cut and include its license.",
+    "accessibility": "Proof accents, 0/O and I/l/1 at 200% zoom. Keep critical labels in a text face.",
+    "partners": []
+  }
+}

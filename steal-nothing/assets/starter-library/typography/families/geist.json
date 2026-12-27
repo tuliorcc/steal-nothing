@@ -1,0 +1,184 @@
+{
+  "id": "geist",
+  "name": "Geist",
+  "designer": "Andrés Briganti, Mateo Zaragoza, Guillermo Rauch, Evil Rabbit, José Rago, Facundo Santana",
+  "foundry": "Basement.studio, Vercel, Andrés Briganti, Guido Ferreyra, Mateo Zaragoza",
+  "source": "UNCUT",
+  "discovery": "https://uncut.wtf/sans-serif/geist/",
+  "website": "https://github.com/google/fonts/tree/main/ofl/geist",
+  "repository": "https://github.com/googlefonts/geist-font",
+  "download": "https://raw.githubusercontent.com/google/fonts/main/ofl/geist/Geist%5Bwght%5D.ttf",
+  "verified": "2026-12-27",
+  "license": {
+    "name": "OFL-1.1",
+    "status": "verified",
+    "url": "https://raw.githubusercontent.com/google/fonts/main/ofl/geist/OFL.txt",
+    "sha256": "1781d2806a07d91c4edf4740b88449fab7d0eadad53f7c351b94cd4d4eb8c00f",
+    "personal": true,
+    "commercial": true,
+    "web": true,
+    "app": true,
+    "game": true,
+    "redistribution": true,
+    "modification": true,
+    "attribution": "Retain copyright and license with copies.",
+    "restrictions": "Keep font derivatives under OFL. Respect reserved names, avoid endorsement and never sell fonts by themselves."
+  },
+  "technical": {
+    "faces": [
+      {
+        "style": "Geist[wght]",
+        "weight": 400,
+        "italic": false,
+        "axes": {
+          "wght": [
+            100.0,
+            400.0,
+            900.0
+          ]
+        },
+        "version": "Version 1.800",
+        "features": [
+          "aalt",
+          "case",
+          "ccmp",
+          "dlig",
+          "dnom",
+          "frac",
+          "kern",
+          "liga",
+          "locl",
+          "mark",
+          "mkmk",
+          "numr",
+          "ordn",
+          "pnum",
+          "sinf",
+          "ss01",
+          "ss02",
+          "ss03",
+          "ss04",
+          "ss05",
+          "ss06",
+          "ss07",
+          "ss08",
+          "ss09",
+          "ss10",
+          "ss11",
+          "subs",
+          "sups",
+          "tnum"
+        ],
+        "missing": "",
+        "coverage": "20-7e a0-ac ae-113 116-12b 12e-137 139-13e 141-148 14a-14d 150-17e 18f-18f 192-192 1a0-1a1 1af-1b0 1cd-1ce 1e4-1e9 218-21b 237-237 259-259 2b9-2b9 2bc-2bc 2c6-2c8 2d8-2dd 300-304 306-30c 312-312 31b-31b 323-323 326-328 335-338 39b-39b 3a9-3a9 3bb-3bc 3c0-3c0 3c9-3c9 400-45f 462-463 46a-46b 472-475 490-493 496-497 49a-49b 4a2-4a3 4ae-4b3 4b6-4b7 4ba-4bb 4c0-4c0 4cf-4cf 4d8-4d9 4e2-4e3 4e8-4e9 4ee-4ef e3f-e3f 1e20-1e21 1e80-1e85 1e9e-1e9e 1ea0-1ef9 2013-2014 2018-201a 201c-201e 2020-2022 2026-2026 2028-2029 2030-2030 2032-2033 2039-203a 2044-2044 2070-2070 2074-2079 2080-2089 20aa-20aa 20ac-20ac 20b1-20b1 20b4-20b4 20b9-20b9 20bd-20bd 2116-2117 2122-2122 2153-2155 215b-215e 2190-2199 219d-219d 21a9-21aa 21b0-21b1 21b3-21b5 21e4-21e5 21e7-21e7 2202-2202 2206-2206 220f-220f 2211-2212 221a-221a 221e-221e 222b-222b 2236-2236 2248-2248 2260-2260 2264-2265 2460-2468 24ea-24ea 24ff-24ff 25b2-25b3 25b6-25b7 25bc-25bd 25c0-25c1 25ca-25cc 25cf-25cf 2639-263a 2776-277e 3003-3003 301c-301c a78b-a78c f8ff-f8ff fb01-fb02",
+        "url": "https://raw.githubusercontent.com/google/fonts/main/ofl/geist/Geist%5Bwght%5D.ttf",
+        "sha256": "73894e0448cae90a92b6c2f8732b7bb9acb7b94c418bff559dad4a18e1de9659",
+        "path": "Geist[wght].ttf"
+      },
+      {
+        "style": "Geist-Italic[wght]",
+        "weight": 400,
+        "italic": true,
+        "axes": {
+          "wght": [
+            100.0,
+            400.0,
+            900.0
+          ]
+        },
+        "version": "Version 1.800",
+        "features": [
+          "aalt",
+          "case",
+          "ccmp",
+          "dlig",
+          "dnom",
+          "frac",
+          "kern",
+          "liga",
+          "locl",
+          "mark",
+          "mkmk",
+          "numr",
+          "ordn",
+          "pnum",
+          "sinf",
+          "ss01",
+          "ss02",
+          "ss03",
+          "ss04",
+          "ss05",
+          "ss06",
+          "ss07",
+          "ss08",
+          "ss09",
+          "ss10",
+          "ss11",
+          "subs",
+          "sups",
+          "tnum"
+        ],
+        "missing": "",
+        "coverage": "20-7e a0-ac ae-113 116-12b 12e-137 139-13e 141-148 14a-14d 150-17e 18f-18f 192-192 1a0-1a1 1af-1b0 1cd-1ce 1e4-1e9 218-21b 237-237 259-259 2b9-2b9 2bc-2bc 2c6-2c8 2d8-2dd 300-304 306-30c 312-312 31b-31b 323-323 326-328 335-338 39b-39b 3a9-3a9 3bb-3bc 3c0-3c0 3c9-3c9 400-45f 462-463 46a-46b 472-475 490-493 496-497 49a-49b 4a2-4a3 4ae-4b3 4b6-4b7 4ba-4bb 4c0-4c0 4cf-4cf 4d8-4d9 4e2-4e3 4e8-4e9 4ee-4ef e3f-e3f 1e20-1e21 1e80-1e85 1e9e-1e9e 1ea0-1ef9 2013-2014 2018-201a 201c-201e 2020-2022 2026-2026 2028-2029 2030-2030 2032-2033 2039-203a 2044-2044 2070-2070 2074-2079 2080-2089 20aa-20aa 20ac-20ac 20b1-20b1 20b4-20b4 20b9-20b9 20bd-20bd 2116-2117 2122-2122 2153-2155 215b-215e 2190-2199 219d-219d 21a9-21aa 21b0-21b1 21b3-21b5 21e4-21e5 21e7-21e7 2202-2202 2206-2206 220f-220f 2211-2212 221a-221a 221e-221e 222b-222b 2236-2236 2248-2248 2260-2260 2264-2265 2460-2468 24ea-24ea 24ff-24ff 25b2-25b3 25b6-25b7 25bc-25bd 25c0-25c1 25ca-25cc 25cf-25cf 2639-263a 2776-277e 3003-3003 301c-301c a78b-a78c f8ff-f8ff fb01-fb02",
+        "url": "https://raw.githubusercontent.com/google/fonts/main/ofl/geist/Geist-Italic%5Bwght%5D.ttf",
+        "sha256": "a464348abe41a6392f18d04c0ac2ad3c26619357ff5fdd76aff3059116f45e62",
+        "path": "Geist-Italic[wght].ttf"
+      }
+    ],
+    "formats": [
+      "ttf"
+    ],
+    "languages": null,
+    "ptBR": true,
+    "variable": true,
+    "italic": true,
+    "xToCap": 0.75,
+    "meanLowercaseEm": 0.534
+  },
+  "assessment": {
+    "classification": "Neo-grotesque",
+    "secondary": "contemporary sans",
+    "personality": [
+      "professional",
+      "trustworthy"
+    ],
+    "aesthetic": [
+      "technical",
+      "minimal"
+    ],
+    "distinctive": "Compact spacing and straight stems suit toolbars beside code.",
+    "contrast": "low",
+    "construction": "mixed",
+    "similar": [
+      "instrumentsans",
+      "publicsans",
+      "Inter"
+    ]
+  },
+  "recommendation": {
+    "roles": [
+      "body",
+      "ui"
+    ],
+    "projects": [
+      "developer",
+      "dashboard",
+      "saas",
+      "finance"
+    ],
+    "avoid": "Check spacing around tiny punctuation.",
+    "weight": 400,
+    "scale": "16/24 body · 32/38 title",
+    "fallback": "system-ui, sans-serif",
+    "web": "Self-host the reviewed cut and include its license.",
+    "accessibility": "Proof accents, 0/O and I/l/1 at 200% zoom. Check wrapping with real localized text.",
+    "partners": [
+      "apfel-grotezk",
+      "archivo",
+      "geistmono",
+      "jetbrainsmono",
+      "necto-mono",
+      "spacegrotesk"
+    ]
+  }
+}

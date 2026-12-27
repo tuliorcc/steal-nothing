@@ -28,3 +28,7 @@ Run `python3 build.py` here, refresh the page and search by title. To remove an 
 - preferences.md holds confirmed, reusable preferences. practice/feedback.md holds your reactions. experiments/ holds private mappings and results. These stay outside the viewer.
 - The supplied .gitignore excludes the entire library. It cannot protect against sync services, attachments or uploads. Avoid shared folders. Back up this folder privately.
 - The setup script writes two path files under ~/.steal-nothing. To move this library, update the absolute paths in library.txt and preferences.txt. To disconnect it, remove only the pointers you created. Updating the skill leaves the library and its copy of the viewer unchanged.
+
+## Typography
+
+Choose Typography in the viewer to browse local specimens, compare up to three families or test a pairing. [Search, licensing and contribution guide](typography/README.md). Live text requests only selected files from GitHub. Keep original fonts and notices outside this repository.

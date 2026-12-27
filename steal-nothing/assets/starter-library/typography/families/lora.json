@@ -1,0 +1,146 @@
+{
+  "id": "lora",
+  "name": "Lora",
+  "designer": "Cyreal",
+  "foundry": "Cyreal",
+  "source": "Fontshare",
+  "discovery": "https://www.fontshare.com/fonts/lora",
+  "website": "https://github.com/google/fonts/tree/main/ofl/lora",
+  "repository": "https://github.com/googlefonts/Lora-Cyrillic",
+  "download": "https://raw.githubusercontent.com/google/fonts/main/ofl/lora/Lora%5Bwght%5D.ttf",
+  "verified": "2026-12-27",
+  "license": {
+    "name": "OFL-1.1",
+    "status": "verified",
+    "url": "https://raw.githubusercontent.com/google/fonts/main/ofl/lora/OFL.txt",
+    "sha256": "1d9a970809ac804b582a6ce7f0ebc4e7fefcbfd7ff6299cad35ee656a21be716",
+    "personal": true,
+    "commercial": true,
+    "web": true,
+    "app": true,
+    "game": true,
+    "redistribution": true,
+    "modification": true,
+    "attribution": "Retain copyright and license with copies.",
+    "restrictions": "Keep font derivatives under OFL. Respect reserved names, avoid endorsement and never sell fonts by themselves."
+  },
+  "technical": {
+    "faces": [
+      {
+        "style": "Lora[wght]",
+        "weight": 400,
+        "italic": false,
+        "axes": {
+          "wght": [
+            400.0,
+            400.0,
+            700.0
+          ]
+        },
+        "version": "Version 3.008",
+        "features": [
+          "aalt",
+          "calt",
+          "case",
+          "ccmp",
+          "frac",
+          "kern",
+          "liga",
+          "locl",
+          "mark",
+          "mkmk",
+          "ordn",
+          "pnum",
+          "rvrn",
+          "sups",
+          "tnum"
+        ],
+        "missing": "",
+        "coverage": "d-d 20-7e a0-ac ae-137 139-17f 18f-18f 192-192 1a0-1a1 1af-1b0 1b7-1b7 1cd-1ce 1d3-1d4 1e4-1e9 1ee-1ef 1fe-1ff 218-21b 21e-21f 237-237 259-259 292-292 2bb-2bc 2c6-2c7 2c9-2c9 2d8-2dd 300-304 306-30c 312-312 31b-31b 323-323 326-328 335-336 393-394 3a0-3a0 3a9-3a9 3bc-3bc 3c0-3c0 400-45f 462-463 46a-46d 472-475 48a-4ff 510-513 51a-51d 524-529 52e-52f 1c81-1c81 1c85-1c85 1e80-1e85 1e9e-1e9e 1ea0-1ef9 2010-2010 2013-2014 2018-201a 201c-201e 2020-2022 2026-2026 2030-2030 2032-2033 2039-203a 2044-2044 2052-2052 2074-2074 20ac-20ac 20ae-20ae 20b4-20b4 20b8-20b8 20ba-20ba 20bd-20bd 2113-2113 2116-2116 2122-2122 2126-2126 212a-212b 212e-212e 2202-2202 2206-2206 220f-220f 2211-2212 2215-2215 2219-221a 221e-221e 222b-222b 2248-2248 2260-2260 2264-2265 25ca-25ca 27e8-27e9 effd-effd fb01-fb02",
+        "url": "https://raw.githubusercontent.com/google/fonts/main/ofl/lora/Lora%5Bwght%5D.ttf",
+        "sha256": "822a6621ccbe8d97d20ac88c1c41f5615c9c2c202eaa75f272cd452aac6475a7",
+        "path": "Lora[wght].ttf"
+      },
+      {
+        "style": "Lora-Italic[wght]",
+        "weight": 400,
+        "italic": true,
+        "axes": {
+          "wght": [
+            400.0,
+            400.0,
+            700.0
+          ]
+        },
+        "version": "Version 3.008",
+        "features": [
+          "aalt",
+          "calt",
+          "case",
+          "ccmp",
+          "frac",
+          "kern",
+          "liga",
+          "locl",
+          "mark",
+          "mkmk",
+          "ordn",
+          "pnum",
+          "rvrn",
+          "sups",
+          "tnum"
+        ],
+        "missing": "",
+        "coverage": "d-d 20-7e a0-ac ae-137 139-17f 18f-18f 192-192 1a0-1a1 1af-1b0 1b7-1b7 1cd-1ce 1d3-1d4 1e4-1e9 1ee-1ef 1fe-1ff 218-21b 21e-21f 237-237 259-259 292-292 2bb-2bc 2c6-2c7 2c9-2c9 2d8-2dd 300-304 306-30c 312-312 31b-31b 323-323 326-328 335-336 393-394 3a0-3a0 3a9-3a9 3bc-3bc 3c0-3c0 400-45f 462-463 46a-46d 472-475 48a-4ff 510-513 51a-51d 524-529 52e-52f 1c81-1c81 1c85-1c85 1e80-1e85 1e9e-1e9e 1ea0-1ef9 2010-2010 2013-2014 2018-201a 201c-201e 2020-2022 2026-2026 2030-2030 2032-2033 2039-203a 2044-2044 2052-2052 2074-2074 20ac-20ac 20ae-20ae 20b4-20b4 20b8-20b8 20ba-20ba 20bd-20bd 2113-2113 2116-2116 2122-2122 2126-2126 212a-212b 212e-212e 2202-2202 2206-2206 220f-220f 2211-2212 2215-2215 2219-221a 221e-221e 222b-222b 2248-2248 2260-2260 2264-2265 25ca-25ca 27e8-27e9 effd-effd fb01-fb02",
+        "url": "https://raw.githubusercontent.com/google/fonts/main/ofl/lora/Lora-Italic%5Bwght%5D.ttf",
+        "sha256": "22d8d8854b53807aa664ca34f2031a9ed57a1d0dea296b8b96cdd3aad937a2b3",
+        "path": "Lora-Italic[wght].ttf"
+      }
+    ],
+    "formats": [
+      "ttf"
+    ],
+    "languages": null,
+    "ptBR": true,
+    "variable": true,
+    "italic": true,
+    "xToCap": 0.71,
+    "meanLowercaseEm": 0.524
+  },
+  "assessment": {
+    "classification": "Editorial serif",
+    "secondary": "calligraphic",
+    "personality": [
+      "warm",
+      "literary"
+    ],
+    "aesthetic": [
+      "classic"
+    ],
+    "distinctive": "Sweeping feet add movement inside otherwise steady lines.",
+    "contrast": "moderate",
+    "construction": "organic",
+    "similar": [
+      "crimsonpro",
+      "hedviglettersserif",
+      "literata"
+    ]
+  },
+  "recommendation": {
+    "roles": [
+      "body",
+      "heading"
+    ],
+    "projects": [
+      "editorial",
+      "portfolio"
+    ],
+    "avoid": "Avoid tight rows where tails can collide.",
+    "weight": 400,
+    "scale": "16/24 body · 32/38 title",
+    "fallback": "Georgia, serif",
+    "web": "Self-host the reviewed cut and include its license.",
+    "accessibility": "Proof accents, 0/O and I/l/1 at 200% zoom. Check wrapping with real localized text.",
+    "partners": []
+  }
+}

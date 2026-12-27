@@ -1,0 +1,131 @@
+{
+  "id": "handjet",
+  "name": "Handjet",
+  "designer": "Rosetta, David Březina",
+  "foundry": "Rosetta Type Foundry",
+  "source": "UNCUT",
+  "discovery": "https://uncut.wtf/display/handjet/",
+  "website": "https://github.com/google/fonts/tree/main/ofl/handjet",
+  "repository": "https://github.com/googlefonts/handjet",
+  "download": "https://raw.githubusercontent.com/google/fonts/main/ofl/handjet/Handjet%5BELGR%2CELSH%2Cwght%5D.ttf",
+  "verified": "2026-12-27",
+  "license": {
+    "name": "OFL-1.1",
+    "status": "verified",
+    "url": "https://raw.githubusercontent.com/google/fonts/main/ofl/handjet/OFL.txt",
+    "sha256": "934a45d3b43276e1f857301e9cb07e00b829cca3d0c13e8e6f8c6790dd6c8a2c",
+    "personal": true,
+    "commercial": true,
+    "web": true,
+    "app": true,
+    "game": true,
+    "redistribution": true,
+    "modification": true,
+    "attribution": "Retain copyright and license with copies.",
+    "restrictions": "Keep font derivatives under OFL. Respect reserved names, avoid endorsement and never sell fonts by themselves."
+  },
+  "technical": {
+    "faces": [
+      {
+        "style": "Handjet[ELGR,ELSH,wght]",
+        "weight": 400,
+        "italic": false,
+        "axes": {
+          "wght": [
+            100.0,
+            400.0,
+            900.0
+          ],
+          "ELGR": [
+            1.0,
+            1.0,
+            2.0
+          ],
+          "ELSH": [
+            0.0,
+            2.0,
+            16.0
+          ]
+        },
+        "version": "Version 2.003",
+        "features": [
+          "aalt",
+          "case",
+          "ccmp",
+          "cpsp",
+          "dlig",
+          "dnom",
+          "fina",
+          "frac",
+          "init",
+          "kern",
+          "liga",
+          "locl",
+          "mark",
+          "medi",
+          "mkmk",
+          "numr",
+          "ordn",
+          "rlig",
+          "sinf",
+          "ss06",
+          "ss07",
+          "ss08",
+          "ss09",
+          "subs",
+          "sups"
+        ],
+        "missing": "",
+        "coverage": "0-0 d-d 20-7e a0-17e 18f-18f 192-192 1a0-1a1 1af-1b0 1c4-1ce 1e6-1e7 1ea-1eb 1f1-1f3 1fa-21b 22a-22d 230-233 237-237 259-259 2b9-2ba 2bc-2bc 2c6-2c7 2c9-2cb 2d8-2dd 300-304 306-30c 30f-30f 311-313 31b-31b 323-324 326-328 32e-32e 331-331 335-335 344-344 374-375 37e-37e 384-38a 38c-38c 38e-3a1 3a3-3cf 3d7-3d7 400-45f 462-463 46a-46b 472-475 490-49d 4a0-4a5 4aa-4ab 4ae-4b3 4b6-4bb 4c0-4c2 4cb-4cc 4cf-4d9 4dc-4df 4e2-4e9 4ee-4f9 51a-51d 531-556 559-55f 561-587 589-58a 58d-58f 5b0-5bc 5be-5c3 5c7-5c7 5d0-5ea 5f0-5f4 60c-60c 610-610 61b-61b 61f-61f 621-63a 640-656 658-658 660-671 679-679 67e-67e 686-686 688-688 691-691 698-698 6a1-6a1 6a4-6a4 6a9-6a9 6af-6af 6ba-6ba 6be-6be 6c0-6c3 6cc-6cc 6d2-6d4 6f0-6f9 760-760 1e80-1e85 1e9e-1e9e 1ea0-1ef9 2002-2003 2009-2009 200c-2011 2013-2014 2018-201a 201c-201e 2020-2022 2026-2026 202a-2030 2032-2033 2039-203a 2044-2044 204f-204f 2052-2052 2070-2070 2074-2079 2080-2089 20a1-20a1 20a3-20a4 20a6-20a7 20a9-20ad 20b1-20b2 20b4-20b5 20b8-20ba 20bc-20bd 2113-2113 2116-2116 2122-2122 2126-2126 212e-212e 2150-2151 2153-215e 2190-2193 2202-2202 2206-2206 220f-220f 2211-2212 2215-2215 2219-221a 221e-221e 222b-222b 2248-2248 2260-2260 2264-2265 22c5-22c5 25ca-25ca 25cc-25cc 2603-2603 2660-2660 2663-2663 2665-2666 2744-2744 2e41-2e41 3008-3009 fb13-fb15 fb17-fb17 fb1d-fb1d fb1f-fb1f fb2a-fb36 fb38-fb3c fb3e-fb3e fb40-fb41 fb43-fb44 fb46-fb4e fb51-fb51 fb57-fb59 fb67-fb69 fb6b-fb6d fb7b-fb7d fb89-fb89 fb8b-fb8b fb8d-fb8d fb8f-fb91 fb93-fb95 fb9f-fb9f fba5-fba5 fba7-fba9 fbab-fbad fbaf-fbaf fbb1-fbb6 fbb9-fbb9 fbc0-fbc0 fbfd-fbff fd3e-fd3f fdf2-fdf2 fdfc-fdfc fe82-fe82 fe84-fe84 fe86-fe86 fe88-fe88 fe8a-fe8c fe8e-fe8e fe90-fe92 fe94-fe94 fe96-fe98 fe9a-fe9c fe9e-fea0 fea2-fea4 fea6-fea8 feaa-feaa feac-feac feae-feae feb0-feb0 feb2-feb4 feb6-feb8 feba-febc febe-fec0 fec2-fec4 fec6-fec8 feca-fecc fece-fed0 fed2-fed4 fed6-fed8 feda-fedc fede-fee0 fee2-fee4 fee6-feec feee-feee fef0-fef0 fef2-fefc 1f407-1f408 1f415-1f415 1f989-1f989 1f98c-1f98c f0100-f0109 fc000-fc001",
+        "url": "https://raw.githubusercontent.com/google/fonts/main/ofl/handjet/Handjet%5BELGR%2CELSH%2Cwght%5D.ttf",
+        "sha256": "9262749e8bb0b73ebcae0e20428689c3c59576eebeb6c4e1020300d2d41bdf4d",
+        "path": "Handjet[ELGR,ELSH,wght].ttf"
+      }
+    ],
+    "formats": [
+      "ttf"
+    ],
+    "languages": null,
+    "ptBR": true,
+    "variable": true,
+    "italic": false,
+    "xToCap": 0.73,
+    "meanLowercaseEm": 0.373
+  },
+  "assessment": {
+    "classification": "Pixel",
+    "secondary": "modular",
+    "personality": [
+      "playful",
+      "distinctive"
+    ],
+    "aesthetic": [
+      "retro",
+      "gaming"
+    ],
+    "distinctive": "Changing dot shapes builds a scoreboard from discrete modules.",
+    "contrast": "low",
+    "construction": "geometric",
+    "similar": [
+      "borges"
+    ]
+  },
+  "recommendation": {
+    "roles": [
+      "display"
+    ],
+    "projects": [
+      "game",
+      "mobile"
+    ],
+    "avoid": "Check dot separation at device scale.",
+    "weight": 400,
+    "scale": "48/54 title · 72/78 hero",
+    "fallback": "system-ui, sans-serif",
+    "web": "Self-host the reviewed cut and include its license.",
+    "accessibility": "Proof accents, 0/O and I/l/1 at 200% zoom. Keep critical labels in a text face.",
+    "partners": [
+      "nunito"
+    ]
+  }
+}

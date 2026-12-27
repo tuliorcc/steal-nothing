@@ -1,0 +1,91 @@
+{
+  "source": [
+    "Collletttivo",
+    "Fontshare",
+    "Google Fonts",
+    "UNCUT",
+    "Velvetyne"
+  ],
+  "classification": [
+    "Decorative",
+    "Display serif",
+    "Editorial serif",
+    "Experimental",
+    "Geometric sans",
+    "Handwritten",
+    "Humanist sans",
+    "Monospace",
+    "Neo-grotesque",
+    "Pixel",
+    "Slab serif"
+  ],
+  "secondary": [
+    "brutalist",
+    "calligraphic",
+    "coding",
+    "contemporary sans",
+    "display",
+    "editorial",
+    "geometric",
+    "inscription",
+    "marker",
+    "modular",
+    "old-style",
+    "ornamental",
+    "rounded",
+    "script",
+    "stencil"
+  ],
+  "personality": [
+    "approachable",
+    "calm",
+    "confident",
+    "direct",
+    "distinctive",
+    "dramatic",
+    "literary",
+    "playful",
+    "precise",
+    "professional",
+    "refined",
+    "trustworthy",
+    "warm"
+  ],
+  "aesthetic": [
+    "brutalist",
+    "classic",
+    "clean",
+    "experimental",
+    "gaming",
+    "industrial",
+    "informal",
+    "luxury",
+    "minimal",
+    "retro",
+    "soft",
+    "technical",
+    "vintage"
+  ],
+  "projects": [
+    "brand",
+    "consumer",
+    "dashboard",
+    "developer",
+    "editorial",
+    "finance",
+    "game",
+    "landing",
+    "mobile",
+    "packaging",
+    "portfolio",
+    "saas"
+  ],
+  "roles": [
+    "body",
+    "code",
+    "display",
+    "heading",
+    "label",
+    "ui"
+  ]
+}

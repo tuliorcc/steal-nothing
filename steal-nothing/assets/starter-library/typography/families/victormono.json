@@ -1,0 +1,158 @@
+{
+  "id": "victormono",
+  "name": "Victor Mono",
+  "designer": "Rune Bjørnerås",
+  "foundry": null,
+  "source": "UNCUT",
+  "discovery": "https://uncut.wtf/monospace/victor-mono/",
+  "website": "https://github.com/google/fonts/tree/main/ofl/victormono",
+  "repository": "https://github.com/googlefonts/victor-mono-font",
+  "download": "https://raw.githubusercontent.com/google/fonts/main/ofl/victormono/VictorMono%5Bwght%5D.ttf",
+  "verified": "2026-12-27",
+  "license": {
+    "name": "OFL-1.1",
+    "status": "verified",
+    "url": "https://raw.githubusercontent.com/google/fonts/main/ofl/victormono/OFL.txt",
+    "sha256": "493589852331b4ea83f1d6b0cbdc157b002ffdb995cf2429acf0c9863bc8f3df",
+    "personal": true,
+    "commercial": true,
+    "web": true,
+    "app": true,
+    "game": true,
+    "redistribution": true,
+    "modification": true,
+    "attribution": "Retain copyright and license with copies.",
+    "restrictions": "Keep font derivatives under OFL. Respect reserved names, avoid endorsement and never sell fonts by themselves."
+  },
+  "technical": {
+    "faces": [
+      {
+        "style": "VictorMono[wght]",
+        "weight": 100,
+        "italic": false,
+        "axes": {
+          "wght": [
+            100.0,
+            100.0,
+            700.0
+          ]
+        },
+        "version": "Version 1.561;gftools[0.9.30]",
+        "features": [
+          "aalt",
+          "calt",
+          "case",
+          "ccmp",
+          "dnom",
+          "frac",
+          "locl",
+          "mark",
+          "mkmk",
+          "numr",
+          "ordn",
+          "salt",
+          "sinf",
+          "ss01",
+          "ss02",
+          "ss03",
+          "ss04",
+          "ss05",
+          "ss06",
+          "ss07",
+          "subs",
+          "sups"
+        ],
+        "missing": "",
+        "coverage": "20-7e a0-113 116-12b 12e-137 139-13e 141-148 14a-14d 150-17e 192-192 1a0-1a1 1af-1b0 1cd-1dc 218-21b 237-237 2bc-2bc 2c6-2c7 2d8-2dd 300-304 306-30c 312-312 31b-31b 323-323 326-328 374-375 37e-37e 384-38a 38c-38c 38e-3a1 3a3-3cf 3d7-3d7 400-45f 462-467 46a-46b 470-475 48e-4f9 4fc-4fd 500-501 510-513 51c-51d 524-527 1e80-1e85 1e9e-1e9e 1ea0-1ef9 2013-2015 2018-201a 201c-201e 2020-2022 2026-2026 2030-2030 2039-203a 203c-203c 2044-2044 2070-2071 2074-208e 2090-209c 20a3-20a4 20ac-20ac 2122-2122 2150-215f 2189-2189 2190-21b5 21b9-21ea 21f3-2200 2202-2203 2205-2205 2207-2209 220f-220f 2211-2212 221a-221a 221e-221e 2227-222b 2248-2248 2260-2261 2264-2265 2282-2287 2308-230b 2500-25ff 2640-2640 2642-2642 2716-2716 2756-2756 27e8-27e9 2b16-2b1a a65e-a65f e0a0-e0a2 e0b0-e0b3 ee00-ee0b",
+        "url": "https://raw.githubusercontent.com/google/fonts/main/ofl/victormono/VictorMono%5Bwght%5D.ttf",
+        "sha256": "6fab3abe37b456f56d180987e04a3a0c326bace2cb825bc638b6be1eb03edf8f",
+        "path": "VictorMono[wght].ttf"
+      },
+      {
+        "style": "VictorMono-Italic[wght]",
+        "weight": 100,
+        "italic": true,
+        "axes": {
+          "wght": [
+            100.0,
+            100.0,
+            700.0
+          ]
+        },
+        "version": "Version 1.561;gftools[0.9.30]",
+        "features": [
+          "aalt",
+          "calt",
+          "case",
+          "ccmp",
+          "dnom",
+          "frac",
+          "locl",
+          "mark",
+          "mkmk",
+          "numr",
+          "ordn",
+          "salt",
+          "sinf",
+          "ss01",
+          "ss02",
+          "ss03",
+          "ss04",
+          "ss05",
+          "ss06",
+          "ss07",
+          "subs",
+          "sups"
+        ],
+        "missing": "",
+        "coverage": "20-7e a0-113 116-12b 12e-137 139-13e 141-148 14a-14d 150-17e 192-192 1a0-1a1 1af-1b0 1cd-1dc 218-21b 237-237 2bc-2bc 2c6-2c7 2d8-2dd 300-304 306-30c 312-312 31b-31b 323-323 326-328 374-375 37e-37e 384-38a 38c-38c 38e-3a1 3a3-3cf 3d7-3d7 400-45f 462-467 46a-46b 470-475 48e-4f9 4fc-4fd 500-501 510-513 51c-51d 524-527 1e80-1e85 1e9e-1e9e 1ea0-1ef9 2013-2015 2018-201a 201c-201e 2020-2022 2026-2026 2030-2030 2039-203a 203c-203c 2044-2044 2070-2071 2074-208e 2090-209c 20a3-20a4 20ac-20ac 2122-2122 2150-215f 2189-2189 2190-21b5 21b9-21ea 21f3-2200 2202-2203 2205-2205 2207-2209 220f-220f 2211-2212 221a-221a 221e-221e 2227-222b 2248-2248 2260-2261 2264-2265 2282-2287 2308-230b 2500-25ff 2640-2640 2642-2642 2716-2716 2756-2756 27e8-27e9 2b16-2b1a a65e-a65f e0a0-e0a2 e0b0-e0b3 ee00-ee0b",
+        "url": "https://raw.githubusercontent.com/google/fonts/main/ofl/victormono/VictorMono-Italic%5Bwght%5D.ttf",
+        "sha256": "e393afee873d56e052c10bdfcbf67053c429895bd73a4f8e59100a09ffb9d8ec",
+        "path": "VictorMono-Italic[wght].ttf"
+      }
+    ],
+    "formats": [
+      "ttf"
+    ],
+    "languages": null,
+    "ptBR": true,
+    "variable": true,
+    "italic": true,
+    "xToCap": 0.77,
+    "meanLowercaseEm": 0.6
+  },
+  "assessment": {
+    "classification": "Monospace",
+    "secondary": "coding",
+    "personality": [
+      "distinctive"
+    ],
+    "aesthetic": [
+      "technical"
+    ],
+    "distinctive": "Sloped script variants give comments a different texture.",
+    "contrast": "low",
+    "construction": "mixed",
+    "similar": [
+      "geistmono",
+      "jetbrainsmono"
+    ]
+  },
+  "recommendation": {
+    "roles": [
+      "code",
+      "label"
+    ],
+    "projects": [
+      "developer",
+      "portfolio"
+    ],
+    "avoid": "Check italic readability before enabling it in code.",
+    "weight": 400,
+    "scale": "14/21 label · 20/26 heading",
+    "fallback": "ui-monospace, monospace",
+    "web": "Self-host the reviewed cut and include its license.",
+    "accessibility": "Proof accents, 0/O and I/l/1 at 200% zoom. Check wrapping with real localized text.",
+    "partners": []
+  }
+}

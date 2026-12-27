@@ -1,0 +1,148 @@
+{
+  "id": "coconat",
+  "name": "Coconat",
+  "designer": "Sara Lavazza",
+  "foundry": "Collletttivo",
+  "source": "Collletttivo",
+  "discovery": "https://www.collletttivo.it/typefaces/coconat",
+  "website": "https://github.com/collletttivo/coconat",
+  "repository": "https://github.com/collletttivo/coconat",
+  "download": "https://raw.githubusercontent.com/collletttivo/coconat/75f0bf21470de362ebee2f173e99505b7a7e977b/fonts/Coconat-Regular.otf",
+  "verified": "2026-12-27",
+  "license": {
+    "name": "OFL-1.1",
+    "status": "verified",
+    "url": "https://raw.githubusercontent.com/collletttivo/coconat/75f0bf21470de362ebee2f173e99505b7a7e977b/LICENSE.txt",
+    "sha256": "c6b0b6376b9aa4290f1d4841f3fb12fae229710b3834fc9a77207d3f5ed9381a",
+    "personal": true,
+    "commercial": true,
+    "web": true,
+    "app": true,
+    "game": true,
+    "redistribution": true,
+    "modification": true,
+    "attribution": "Retain copyright and license with copies. Credit designer and foundry in published work per collective guidance.",
+    "restrictions": "Keep font derivatives under OFL. Respect reserved names, avoid endorsement and never sell fonts by themselves."
+  },
+  "technical": {
+    "faces": [
+      {
+        "style": "Coconat-Regular",
+        "weight": 400,
+        "italic": false,
+        "axes": {},
+        "version": "Version 1.000;Glyphs 3.2 (3217)",
+        "features": [
+          "aalt",
+          "ccmp",
+          "frac",
+          "kern",
+          "liga",
+          "locl",
+          "mark",
+          "ordn",
+          "sups"
+        ],
+        "missing": "",
+        "coverage": "20-7e a0-ac ae-107 10a-113 116-11b 11e-123 126-127 12a-12b 12e-131 136-137 139-13e 141-148 14c-14d 150-15b 15e-165 16a-16b 16e-173 178-17e 18f-18f 192-192 218-21b 237-237 259-259 2c6-2c7 2d8-2dd 303-303 306-306 30b-30b 327-328 1ef3-1ef3 2013-2014 2018-201a 201c-201e 2020-2022 2026-2026 2030-2030 2039-203a 2044-2044 2070-2070 2074-2074 20ac-20ac 2122-2122 2212-2212 2248-2248 2260-2260 2264-2265 fb02-fb02",
+        "url": "https://raw.githubusercontent.com/collletttivo/coconat/75f0bf21470de362ebee2f173e99505b7a7e977b/fonts/Coconat-Regular.otf",
+        "sha256": "782e06a11fba0d6a07b4ebad6cd45ddc324dec62bb67cbc7bd57a233b2069221",
+        "path": "fonts/Coconat-Regular.otf"
+      },
+      {
+        "style": "Coconat-Demi",
+        "weight": 400,
+        "italic": false,
+        "axes": {},
+        "version": "Version 1.000;Glyphs 3.2 (3217)",
+        "features": [
+          "aalt",
+          "ccmp",
+          "frac",
+          "kern",
+          "liga",
+          "locl",
+          "mark",
+          "ordn",
+          "sups"
+        ],
+        "missing": "",
+        "coverage": "20-7e a0-ac ae-107 10a-113 116-11b 11e-123 126-127 12a-12b 12e-131 136-137 139-13e 141-148 14c-14d 150-15b 15e-165 16a-16b 16e-173 178-17e 18f-18f 192-192 218-21b 237-237 259-259 2c6-2c7 2d8-2dd 303-303 306-306 30b-30b 327-328 1ef3-1ef3 2013-2014 2018-201a 201c-201e 2020-2022 2026-2026 2030-2030 2039-203a 2044-2044 2070-2070 2074-2074 20ac-20ac 2122-2122 2212-2212 2248-2248 2260-2260 2264-2265 fb02-fb02",
+        "url": "https://raw.githubusercontent.com/collletttivo/coconat/75f0bf21470de362ebee2f173e99505b7a7e977b/fonts/Coconat-Demi.otf",
+        "sha256": "9ea657f7dc857d20f5b814b7d20eb611c41e7bdaae468fc9fc7f105872c4c119",
+        "path": "fonts/Coconat-Demi.otf"
+      },
+      {
+        "style": "Coconat-Bold",
+        "weight": 900,
+        "italic": false,
+        "axes": {},
+        "version": "Version 1.000;Glyphs 3.2 (3217)",
+        "features": [
+          "aalt",
+          "ccmp",
+          "frac",
+          "kern",
+          "liga",
+          "locl",
+          "mark",
+          "ordn",
+          "sups"
+        ],
+        "missing": "",
+        "coverage": "20-7e a0-ac ae-107 10a-113 116-11b 11e-123 126-127 12a-12b 12e-131 136-137 139-13e 141-148 14c-14d 150-15b 15e-165 16a-16b 16e-173 178-17e 18f-18f 192-192 218-21b 237-237 259-259 2c6-2c7 2d8-2dd 303-303 306-306 30b-30b 327-328 1ef3-1ef3 2013-2014 2018-201a 201c-201e 2020-2022 2026-2026 2030-2030 2039-203a 2044-2044 2070-2070 2074-2074 20ac-20ac 2122-2122 2212-2212 2248-2248 2260-2260 2264-2265 fb02-fb02",
+        "url": "https://raw.githubusercontent.com/collletttivo/coconat/75f0bf21470de362ebee2f173e99505b7a7e977b/fonts/Coconat-Bold.otf",
+        "sha256": "06c175a31e63b808474b6f7273c481b7d5faf104418193f5564997c6ec11a822",
+        "path": "fonts/Coconat-Bold.otf"
+      }
+    ],
+    "formats": [
+      "otf",
+      "woff",
+      "woff2"
+    ],
+    "languages": null,
+    "ptBR": true,
+    "variable": false,
+    "italic": false,
+    "xToCap": 0.73,
+    "meanLowercaseEm": 0.52
+  },
+  "assessment": {
+    "classification": "Display serif",
+    "secondary": "editorial",
+    "personality": [
+      "playful",
+      "warm"
+    ],
+    "aesthetic": [
+      "retro"
+    ],
+    "distinctive": "Soft swollen curves make short names feel tactile.",
+    "contrast": "moderate",
+    "construction": "organic",
+    "similar": [
+      "fraunces",
+      "youngserif"
+    ]
+  },
+  "recommendation": {
+    "roles": [
+      "heading",
+      "display"
+    ],
+    "projects": [
+      "consumer",
+      "packaging"
+    ],
+    "avoid": "Heavy cuts close small spaces quickly.",
+    "weight": 400,
+    "scale": "48/54 title · 72/78 hero",
+    "fallback": "Georgia, serif",
+    "web": "Self-host the reviewed cut and include its license.",
+    "accessibility": "Proof accents, 0/O and I/l/1 at 200% zoom. Keep critical labels in a text face.",
+    "partners": [
+      "nunito"
+    ]
+  }
+}

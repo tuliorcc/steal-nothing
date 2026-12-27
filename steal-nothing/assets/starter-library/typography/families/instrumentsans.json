@@ -1,0 +1,179 @@
+{
+  "id": "instrumentsans",
+  "name": "Instrument Sans",
+  "designer": "Rodrigo Fuenzalida, Jordan Egstad",
+  "foundry": "fragTYPE",
+  "source": "UNCUT",
+  "discovery": "https://uncut.wtf/sans-serif/instrument-sans/",
+  "website": "https://github.com/google/fonts/tree/main/ofl/instrumentsans",
+  "repository": "https://github.com/googlefonts/instrument-sans",
+  "download": "https://raw.githubusercontent.com/google/fonts/main/ofl/instrumentsans/InstrumentSans%5Bwdth%2Cwght%5D.ttf",
+  "verified": "2026-12-27",
+  "license": {
+    "name": "OFL-1.1",
+    "status": "verified",
+    "url": "https://raw.githubusercontent.com/google/fonts/main/ofl/instrumentsans/OFL.txt",
+    "sha256": "9e27a72ed30eb49a08678f6a5d6ed98ec7ba5368f541637ee0683ec9134ef966",
+    "personal": true,
+    "commercial": true,
+    "web": true,
+    "app": true,
+    "game": true,
+    "redistribution": true,
+    "modification": true,
+    "attribution": "Retain copyright and license with copies.",
+    "restrictions": "Keep font derivatives under OFL. Respect reserved names, avoid endorsement and never sell fonts by themselves."
+  },
+  "technical": {
+    "faces": [
+      {
+        "style": "InstrumentSans[wdth,wght]",
+        "weight": 400,
+        "italic": false,
+        "axes": {
+          "wdth": [
+            75.0,
+            100.0,
+            100.0
+          ],
+          "wght": [
+            400.0,
+            400.0,
+            700.0
+          ]
+        },
+        "version": "Version 1.000;gftools[0.9.28]",
+        "features": [
+          "aalt",
+          "case",
+          "ccmp",
+          "kern",
+          "liga",
+          "locl",
+          "mark",
+          "mkmk",
+          "ordn",
+          "pnum",
+          "ss01",
+          "ss02",
+          "ss03",
+          "ss04",
+          "ss05",
+          "ss06",
+          "ss07",
+          "ss08",
+          "ss09",
+          "ss10",
+          "ss11",
+          "ss12",
+          "tnum"
+        ],
+        "missing": "",
+        "coverage": "20-7e a0-a3 a5-a5 a7-ab ae-b0 b4-b4 b6-b8 ba-bb bf-107 10a-113 116-11b 11e-123 126-127 12a-12b 12e-133 136-137 139-13e 141-148 14a-14d 150-15b 15e-161 164-165 16a-17e 1cd-1ce 218-21b 237-237 2c6-2c7 2d8-2dd 300-304 306-308 30a-30c 312-312 326-328 1e80-1e85 1e9e-1e9e 1ef2-1ef3 2013-2014 2018-201a 201c-201e 2022-2022 2026-2026 2030-2030 2039-203a 20ac-20ac 2122-2122 2190-2199 2212-2212",
+        "url": "https://raw.githubusercontent.com/google/fonts/main/ofl/instrumentsans/InstrumentSans%5Bwdth%2Cwght%5D.ttf",
+        "sha256": "b24f1812584816958afcf22e22d08e44318c5e51651e25d2438efdde389b33b1",
+        "path": "InstrumentSans[wdth,wght].ttf"
+      },
+      {
+        "style": "InstrumentSans-Italic[wdth,wght]",
+        "weight": 400,
+        "italic": true,
+        "axes": {
+          "wdth": [
+            75.0,
+            100.0,
+            100.0
+          ],
+          "wght": [
+            400.0,
+            400.0,
+            700.0
+          ]
+        },
+        "version": "Version 1.000;gftools[0.9.28]",
+        "features": [
+          "aalt",
+          "case",
+          "ccmp",
+          "kern",
+          "liga",
+          "locl",
+          "mark",
+          "mkmk",
+          "ordn",
+          "pnum",
+          "ss01",
+          "ss02",
+          "ss03",
+          "ss04",
+          "ss05",
+          "ss06",
+          "ss07",
+          "ss08",
+          "ss09",
+          "ss10",
+          "ss11",
+          "ss12",
+          "tnum"
+        ],
+        "missing": "",
+        "coverage": "20-7e a0-a3 a5-a5 a7-ab ae-b0 b4-b4 b6-b8 ba-bb bf-107 10a-113 116-11b 11e-123 126-127 12a-12b 12e-133 136-137 139-13e 141-148 14a-14d 150-15b 15e-161 164-165 16a-17e 1cd-1ce 218-21b 237-237 2c6-2c7 2d8-2dd 300-304 306-308 30a-30c 312-312 326-328 1e80-1e85 1e9e-1e9e 1ef2-1ef3 2013-2014 2018-201a 201c-201e 2022-2022 2026-2026 2030-2030 2039-203a 20ac-20ac 2122-2122 2190-2199 2212-2212",
+        "url": "https://raw.githubusercontent.com/google/fonts/main/ofl/instrumentsans/InstrumentSans-Italic%5Bwdth%2Cwght%5D.ttf",
+        "sha256": "a74203cc5066a3b2f8de1a7b0887ef897773c2319dc86c911f8e85350cde0d07",
+        "path": "InstrumentSans-Italic[wdth,wght].ttf"
+      }
+    ],
+    "formats": [
+      "ttf"
+    ],
+    "languages": null,
+    "ptBR": true,
+    "variable": true,
+    "italic": true,
+    "xToCap": 0.71,
+    "meanLowercaseEm": 0.525
+  },
+  "assessment": {
+    "classification": "Neo-grotesque",
+    "secondary": "contemporary sans",
+    "personality": [
+      "professional",
+      "calm",
+      "distinctive"
+    ],
+    "aesthetic": [
+      "minimal"
+    ],
+    "distinctive": "Adjustable width preserves one voice between narrow cards and spacious navigation, an alternative to Inter when labels vary in length.",
+    "contrast": "low",
+    "construction": "mixed",
+    "similar": [
+      "archivo",
+      "geist",
+      "publicsans",
+      "Inter"
+    ]
+  },
+  "recommendation": {
+    "roles": [
+      "ui",
+      "body",
+      "heading"
+    ],
+    "projects": [
+      "saas",
+      "portfolio",
+      "finance"
+    ],
+    "avoid": "Test both width extremes with accented capitals.",
+    "weight": 400,
+    "scale": "16/24 body · 32/38 title",
+    "fallback": "system-ui, sans-serif",
+    "web": "Self-host the reviewed cut and include its license.",
+    "accessibility": "Proof accents, 0/O and I/l/1 at 200% zoom. Check wrapping with real localized text.",
+    "partners": [
+      "mourier",
+      "ortica"
+    ]
+  }
+}

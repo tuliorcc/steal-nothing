@@ -1,0 +1,162 @@
+{
+  "id": "epilogue",
+  "name": "Epilogue",
+  "designer": "Tyler Finck, ETC",
+  "foundry": "Etcetera Type Co",
+  "source": "Fontshare",
+  "discovery": "https://www.fontshare.com/fonts/epilogue",
+  "website": "https://github.com/google/fonts/tree/main/ofl/epilogue",
+  "repository": "https://github.com/googlefonts/Epilogue",
+  "download": "https://raw.githubusercontent.com/google/fonts/main/ofl/epilogue/Epilogue%5Bwght%5D.ttf",
+  "verified": "2026-12-27",
+  "license": {
+    "name": "OFL-1.1",
+    "status": "verified",
+    "url": "https://raw.githubusercontent.com/google/fonts/main/ofl/epilogue/OFL.txt",
+    "sha256": "95ebd6a2e4035b8398c83928fb85297b48441f27f405398c29b59aae899fc747",
+    "personal": true,
+    "commercial": true,
+    "web": true,
+    "app": true,
+    "game": true,
+    "redistribution": true,
+    "modification": true,
+    "attribution": "Retain copyright and license with copies.",
+    "restrictions": "Keep font derivatives under OFL. Respect reserved names, avoid endorsement and never sell fonts by themselves."
+  },
+  "technical": {
+    "faces": [
+      {
+        "style": "Epilogue[wght]",
+        "weight": 400,
+        "italic": false,
+        "axes": {
+          "wght": [
+            100.0,
+            400.0,
+            900.0
+          ]
+        },
+        "version": "Version 2.112",
+        "features": [
+          "aalt",
+          "c2sc",
+          "case",
+          "ccmp",
+          "cpsp",
+          "dnom",
+          "frac",
+          "kern",
+          "liga",
+          "locl",
+          "mark",
+          "mkmk",
+          "numr",
+          "ordn",
+          "pnum",
+          "salt",
+          "sinf",
+          "smcp",
+          "ss01",
+          "subs",
+          "sups",
+          "tnum",
+          "zero"
+        ],
+        "missing": "",
+        "coverage": "d-d 20-7e a0-131 134-148 14a-17e 18f-18f 192-192 19d-19d 1a0-1a1 1af-1b0 1b7-1b7 1c4-1dc 1de-1df 1e4-1eb 1ee-1ef 1fa-21b 228-22d 230-233 237-237 259-259 272-272 292-292 2bc-2bc 2c6-2c7 2c9-2c9 2d8-2dd 300-304 306-30c 30f-30f 311-312 31b-31b 323-324 326-328 32e-32e 331-331 335-338 1e08-1e09 1e0c-1e0f 1e14-1e17 1e1c-1e1d 1e20-1e21 1e24-1e25 1e2a-1e2b 1e2e-1e2f 1e36-1e37 1e3a-1e3b 1e42-1e49 1e4c-1e53 1e5a-1e5b 1e5e-1e69 1e6c-1e6f 1e78-1e7b 1e80-1e85 1e8f-1e8f 1e92-1e93 1e97-1e97 1e9e-1e9e 1ea0-1ef9 2007-200b 2013-2014 2018-201a 201c-201e 2020-2022 2026-2026 2030-2030 2039-203a 2044-2044 2070-2070 2074-2079 2080-2089 20a1-20a1 20a3-20a4 20a6-20a7 20a9-20a9 20ab-20ad 20b1-20b2 20b5-20b5 20b9-20ba 20bc-20bd 2116-2116 2122-2122 215b-215e 2190-2199 2212-2212 2215-2215 2219-2219 2248-2248 2260-2260 2264-2265 25ca-25ca fb01-fb02",
+        "url": "https://raw.githubusercontent.com/google/fonts/main/ofl/epilogue/Epilogue%5Bwght%5D.ttf",
+        "sha256": "012f651b45f47c10c7714cb7e3f2f7d9ccb7f235a2cc72c6b273ddc735705c67",
+        "path": "Epilogue[wght].ttf"
+      },
+      {
+        "style": "Epilogue-Italic[wght]",
+        "weight": 400,
+        "italic": true,
+        "axes": {
+          "wght": [
+            100.0,
+            400.0,
+            900.0
+          ]
+        },
+        "version": "Version 2.112",
+        "features": [
+          "aalt",
+          "c2sc",
+          "case",
+          "ccmp",
+          "cpsp",
+          "dnom",
+          "frac",
+          "kern",
+          "liga",
+          "locl",
+          "mark",
+          "mkmk",
+          "numr",
+          "ordn",
+          "pnum",
+          "salt",
+          "sinf",
+          "smcp",
+          "ss01",
+          "subs",
+          "sups",
+          "tnum",
+          "zero"
+        ],
+        "missing": "",
+        "coverage": "d-d 20-7e a0-131 134-148 14a-17e 18f-18f 192-192 19d-19d 1a0-1a1 1af-1b0 1b7-1b7 1c4-1dc 1de-1df 1e4-1eb 1ee-1ef 1fa-21b 228-22d 230-233 237-237 259-259 272-272 292-292 2bc-2bc 2c6-2c7 2c9-2c9 2d8-2dd 300-304 306-30c 30f-30f 311-312 31b-31b 323-324 326-328 32e-32e 331-331 335-338 1e08-1e09 1e0c-1e0f 1e14-1e17 1e1c-1e1d 1e20-1e21 1e24-1e25 1e2a-1e2b 1e2e-1e2f 1e36-1e37 1e3a-1e3b 1e42-1e49 1e4c-1e53 1e5a-1e5b 1e5e-1e69 1e6c-1e6f 1e78-1e7b 1e80-1e85 1e8f-1e8f 1e92-1e93 1e97-1e97 1e9e-1e9e 1ea0-1ef9 2007-200b 2013-2014 2018-201a 201c-201e 2020-2022 2026-2026 2030-2030 2039-203a 2044-2044 2070-2070 2074-2079 2080-2089 20a1-20a1 20a3-20a4 20a6-20a7 20a9-20a9 20ab-20ad 20b1-20b2 20b5-20b5 20b9-20ba 20bc-20bd 2116-2116 2122-2122 215b-215e 2190-2199 2212-2212 2215-2215 2219-2219 2248-2248 2260-2260 2264-2265 25ca-25ca fb01-fb02",
+        "url": "https://raw.githubusercontent.com/google/fonts/main/ofl/epilogue/Epilogue-Italic%5Bwght%5D.ttf",
+        "sha256": "7e5263bfe5b8ea9d46201fc3e3d59c354628de2220c3f3fe831fad946a1f7db2",
+        "path": "Epilogue-Italic[wght].ttf"
+      }
+    ],
+    "formats": [
+      "ttf"
+    ],
+    "languages": null,
+    "ptBR": true,
+    "variable": true,
+    "italic": true,
+    "xToCap": 0.72,
+    "meanLowercaseEm": 0.55
+  },
+  "assessment": {
+    "classification": "Neo-grotesque",
+    "secondary": "contemporary sans",
+    "personality": [
+      "direct",
+      "confident"
+    ],
+    "aesthetic": [
+      "minimal"
+    ],
+    "distinctive": "Large round counters stay prominent in short project names.",
+    "contrast": "low",
+    "construction": "mixed",
+    "similar": [
+      "apfel-grotezk",
+      "ronzino",
+      "sporting-grotesque"
+    ]
+  },
+  "recommendation": {
+    "roles": [
+      "heading",
+      "ui"
+    ],
+    "projects": [
+      "portfolio",
+      "saas"
+    ],
+    "avoid": "Test descenders before tightening the title line.",
+    "weight": 400,
+    "scale": "48/54 title · 72/78 hero",
+    "fallback": "system-ui, sans-serif",
+    "web": "Self-host the reviewed cut and include its license.",
+    "accessibility": "Proof accents, 0/O and I/l/1 at 200% zoom. Check wrapping with real localized text.",
+    "partners": []
+  }
+}

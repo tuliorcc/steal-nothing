@@ -1,0 +1,129 @@
+{
+  "id": "instrumentserif",
+  "name": "Instrument Serif",
+  "designer": "Rodrigo Fuenzalida, Jordan Egstad",
+  "foundry": "fragTYPE",
+  "source": "UNCUT",
+  "discovery": "https://uncut.wtf/serif/instrument-serif/",
+  "website": "https://github.com/google/fonts/tree/main/ofl/instrumentserif",
+  "repository": "https://github.com/googlefonts/instrument-serif",
+  "download": "https://raw.githubusercontent.com/google/fonts/main/ofl/instrumentserif/InstrumentSerif-Regular.ttf",
+  "verified": "2026-12-27",
+  "license": {
+    "name": "OFL-1.1",
+    "status": "verified",
+    "url": "https://raw.githubusercontent.com/google/fonts/main/ofl/instrumentserif/OFL.txt",
+    "sha256": "129ed7618959716959f2941fdd5b49e0ad6e6c1d78726761786a00253d865521",
+    "personal": true,
+    "commercial": true,
+    "web": true,
+    "app": true,
+    "game": true,
+    "redistribution": true,
+    "modification": true,
+    "attribution": "Retain copyright and license with copies.",
+    "restrictions": "Keep font derivatives under OFL. Respect reserved names, avoid endorsement and never sell fonts by themselves."
+  },
+  "technical": {
+    "faces": [
+      {
+        "style": "InstrumentSerif-Regular",
+        "weight": 400,
+        "italic": false,
+        "axes": {},
+        "version": "Version 1.000; ttfautohint (v1.8.4.7-5d5b);gftools[0.9.27]",
+        "features": [
+          "aalt",
+          "case",
+          "ccmp",
+          "dlig",
+          "kern",
+          "liga",
+          "locl",
+          "mark",
+          "mkmk",
+          "ordn",
+          "ss01"
+        ],
+        "missing": "",
+        "coverage": "20-7e a0-a3 a5-a5 a7-ab ae-b0 b4-b4 b6-b8 ba-bb bf-107 10a-113 116-11b 11e-123 126-127 12a-12b 12e-133 136-137 139-13e 141-148 14a-14d 150-15b 15e-161 164-165 16a-17e 1cd-1ce 218-21b 237-237 2c6-2c7 2d8-2dd 300-304 306-308 30a-30c 312-312 326-328 1e80-1e85 1e9e-1e9e 1ef2-1ef3 2013-2014 2018-201a 201c-201e 2022-2022 2026-2026 2030-2030 2039-203a 20ac-20ac 2122-2122 2212-2212",
+        "url": "https://raw.githubusercontent.com/google/fonts/main/ofl/instrumentserif/InstrumentSerif-Regular.ttf",
+        "sha256": "498efd461f6ddfcb7a111bf9a565709d2085d48201d501ead960d93e84ffbb88",
+        "path": "InstrumentSerif-Regular.ttf"
+      },
+      {
+        "style": "InstrumentSerif-Italic",
+        "weight": 400,
+        "italic": true,
+        "axes": {},
+        "version": "Version 1.000; ttfautohint (v1.8.4.7-5d5b);gftools[0.9.27]",
+        "features": [
+          "aalt",
+          "case",
+          "ccmp",
+          "dlig",
+          "kern",
+          "liga",
+          "locl",
+          "mark",
+          "mkmk",
+          "ordn",
+          "ss01"
+        ],
+        "missing": "",
+        "coverage": "20-7e a0-a3 a5-a5 a7-ab ae-b0 b4-b4 b6-b8 ba-bb bf-107 10a-113 116-11b 11e-123 126-127 12a-12b 12e-133 136-137 139-13e 141-148 14a-14d 150-15b 15e-161 164-165 16a-17e 1cd-1ce 218-21b 237-237 2c6-2c7 2d8-2dd 300-304 306-308 30a-30c 312-312 326-328 1e80-1e85 1e9e-1e9e 1ef2-1ef3 2013-2014 2018-201a 201c-201e 2022-2022 2026-2026 2030-2030 2039-203a 20ac-20ac 2122-2122 2212-2212",
+        "url": "https://raw.githubusercontent.com/google/fonts/main/ofl/instrumentserif/InstrumentSerif-Italic.ttf",
+        "sha256": "08939b8bdf534afec24ae0ef5e03f948940cd9a8fe08e7fecbad040e62327385",
+        "path": "InstrumentSerif-Italic.ttf"
+      }
+    ],
+    "formats": [
+      "ttf"
+    ],
+    "languages": null,
+    "ptBR": true,
+    "variable": false,
+    "italic": true,
+    "xToCap": 0.71,
+    "meanLowercaseEm": 0.392
+  },
+  "assessment": {
+    "classification": "Display serif",
+    "secondary": "editorial",
+    "personality": [
+      "refined",
+      "dramatic"
+    ],
+    "aesthetic": [
+      "vintage"
+    ],
+    "distinctive": "Narrow forms and thin hairlines fit long names on a cover.",
+    "contrast": "high",
+    "construction": "organic",
+    "similar": [
+      "gloock",
+      "mazius-display",
+      "sprat"
+    ]
+  },
+  "recommendation": {
+    "roles": [
+      "display",
+      "heading"
+    ],
+    "projects": [
+      "brand",
+      "portfolio",
+      "editorial"
+    ],
+    "avoid": "Light crossbars can vanish on textured images.",
+    "weight": 400,
+    "scale": "48/54 title · 72/78 hero",
+    "fallback": "Georgia, serif",
+    "web": "Self-host the reviewed cut and include its license.",
+    "accessibility": "Proof accents, 0/O and I/l/1 at 200% zoom. Keep critical labels in a text face.",
+    "partners": [
+      "manrope"
+    ]
+  }
+}

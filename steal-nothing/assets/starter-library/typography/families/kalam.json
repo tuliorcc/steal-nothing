@@ -1,0 +1,160 @@
+{
+  "id": "kalam",
+  "name": "Kalam",
+  "designer": "Indian Type Foundry",
+  "foundry": "Indian Type Foundry",
+  "source": "Fontshare",
+  "discovery": "https://www.fontshare.com/fonts/kalam",
+  "website": "https://github.com/google/fonts/tree/main/ofl/kalam",
+  "repository": "https://github.com/googlefonts/kalam",
+  "download": "https://raw.githubusercontent.com/google/fonts/main/ofl/kalam/Kalam-Regular.ttf",
+  "verified": "2026-12-27",
+  "license": {
+    "name": "OFL-1.1",
+    "status": "verified",
+    "url": "https://raw.githubusercontent.com/google/fonts/main/ofl/kalam/OFL.txt",
+    "sha256": "f62ef357d3a1c3d27edd35a6e1ba350e8a8d13499797964eeadefbf0b3b15d1f",
+    "personal": true,
+    "commercial": true,
+    "web": true,
+    "app": true,
+    "game": true,
+    "redistribution": true,
+    "modification": true,
+    "attribution": "Retain copyright and license with copies.",
+    "restrictions": "Keep font derivatives under OFL. Respect reserved names, avoid endorsement and never sell fonts by themselves."
+  },
+  "technical": {
+    "faces": [
+      {
+        "style": "Kalam-Regular",
+        "weight": 400,
+        "italic": false,
+        "axes": {},
+        "version": "Version 2.001;PS 1.0;hotconv 1.0.79;makeotf.lib2.5.61930; ttfautohint (v1.3)",
+        "features": [
+          "abvm",
+          "abvs",
+          "akhn",
+          "blwf",
+          "blwm",
+          "blws",
+          "half",
+          "haln",
+          "liga",
+          "nukt",
+          "pres",
+          "psts",
+          "rkrf",
+          "rphf",
+          "vatu"
+        ],
+        "missing": "",
+        "coverage": "0-0 d-d 20-7e a0-107 10c-113 116-11b 11e-11f 122-123 12a-12b 12e-131 136-137 139-13e 141-148 14c-14d 150-15b 15e-165 16a-16b 16e-173 178-17e 192-192 218-21b 2bc-2bc 2c6-2c7 2c9-2c9 2d8-2dd 3c0-3c0 901-903 905-90d 90f-911 913-928 92a-933 935-939 93c-945 947-949 94b-94d 950-950 958-95e 960-970 972-972 200b-200d 2013-2014 2018-201a 201c-201e 2020-2022 2026-2026 2030-2030 2039-203a 2044-2044 20a8-20a8 20ac-20ac 20b9-20ba 20bd-20bd 2113-2113 2122-2122 2126-2126 212e-212e 2202-2202 2206-2206 220f-220f 2211-2212 2215-2215 2219-221a 221e-221e 222b-222b 2248-2248 2260-2260 2264-2265 25ca-25ca 25cc-25cc fb01-fb02 f0001-f0002 f01b5-f0402",
+        "url": "https://raw.githubusercontent.com/google/fonts/main/ofl/kalam/Kalam-Regular.ttf",
+        "sha256": "57cecb63d4608019371954274ae1d8c397764debd5b19d4a33c1efa4dc923c0b",
+        "path": "Kalam-Regular.ttf"
+      },
+      {
+        "style": "Kalam-Light",
+        "weight": 300,
+        "italic": false,
+        "axes": {},
+        "version": "Version 2.001;PS 1.0;hotconv 1.0.79;makeotf.lib2.5.61930; ttfautohint (v1.3)",
+        "features": [
+          "abvm",
+          "abvs",
+          "akhn",
+          "blwf",
+          "blwm",
+          "blws",
+          "half",
+          "haln",
+          "liga",
+          "nukt",
+          "pres",
+          "psts",
+          "rkrf",
+          "rphf",
+          "vatu"
+        ],
+        "missing": "",
+        "coverage": "0-0 d-d 20-7e a0-107 10c-113 116-11b 11e-11f 122-123 12a-12b 12e-131 136-137 139-13e 141-148 14c-14d 150-15b 15e-165 16a-16b 16e-173 178-17e 192-192 218-21b 2bc-2bc 2c6-2c7 2c9-2c9 2d8-2dd 3c0-3c0 901-903 905-90d 90f-911 913-928 92a-933 935-939 93c-945 947-949 94b-94d 950-950 958-95e 960-970 972-972 200b-200d 2013-2014 2018-201a 201c-201e 2020-2022 2026-2026 2030-2030 2039-203a 2044-2044 20a8-20a8 20ac-20ac 20b9-20ba 20bd-20bd 2113-2113 2122-2122 2126-2126 212e-212e 2202-2202 2206-2206 220f-220f 2211-2212 2215-2215 2219-221a 221e-221e 222b-222b 2248-2248 2260-2260 2264-2265 25ca-25ca 25cc-25cc fb01-fb02 f0001-f0002 f01b5-f0402",
+        "url": "https://raw.githubusercontent.com/google/fonts/main/ofl/kalam/Kalam-Light.ttf",
+        "sha256": "2b8f2c0208d397a1823688783da3317d6af18ea007a9a1b56ddb17e27820507e",
+        "path": "Kalam-Light.ttf"
+      },
+      {
+        "style": "Kalam-Bold",
+        "weight": 700,
+        "italic": false,
+        "axes": {},
+        "version": "Version 2.001;PS 1.0;hotconv 1.0.79;makeotf.lib2.5.61930; ttfautohint (v1.3)",
+        "features": [
+          "abvm",
+          "abvs",
+          "akhn",
+          "blwf",
+          "blwm",
+          "blws",
+          "half",
+          "haln",
+          "liga",
+          "nukt",
+          "pres",
+          "psts",
+          "rkrf",
+          "rphf",
+          "vatu"
+        ],
+        "missing": "",
+        "coverage": "0-0 d-d 20-7e a0-107 10c-113 116-11b 11e-11f 122-123 12a-12b 12e-131 136-137 139-13e 141-148 14c-14d 150-15b 15e-165 16a-16b 16e-173 178-17e 192-192 218-21b 2bc-2bc 2c6-2c7 2c9-2c9 2d8-2dd 3c0-3c0 901-903 905-90d 90f-911 913-928 92a-933 935-939 93c-945 947-949 94b-94d 950-950 958-95e 960-970 972-972 200b-200d 2013-2014 2018-201a 201c-201e 2020-2022 2026-2026 2030-2030 2039-203a 2044-2044 20a8-20a8 20ac-20ac 20b9-20ba 20bd-20bd 2113-2113 2122-2122 2126-2126 212e-212e 2202-2202 2206-2206 220f-220f 2211-2212 2215-2215 2219-221a 221e-221e 222b-222b 2248-2248 2260-2260 2264-2265 25ca-25ca 25cc-25cc fb01-fb02 f0001-f0002 f01b5-f0402",
+        "url": "https://raw.githubusercontent.com/google/fonts/main/ofl/kalam/Kalam-Bold.ttf",
+        "sha256": "2f6576601db015d4f6c08678120277fc8510b98c06e932ce7a6a9cbff4cbdded",
+        "path": "Kalam-Bold.ttf"
+      }
+    ],
+    "formats": [
+      "ttf"
+    ],
+    "languages": null,
+    "ptBR": true,
+    "variable": false,
+    "italic": false,
+    "xToCap": 0.71,
+    "meanLowercaseEm": 0.453
+  },
+  "assessment": {
+    "classification": "Handwritten",
+    "secondary": "marker",
+    "personality": [
+      "playful",
+      "warm"
+    ],
+    "aesthetic": [
+      "informal"
+    ],
+    "distinctive": "The quick right lean works as an annotation on a game card.",
+    "contrast": "moderate",
+    "construction": "organic",
+    "similar": [
+      "dancingscript"
+    ]
+  },
+  "recommendation": {
+    "roles": [
+      "display"
+    ],
+    "projects": [
+      "game",
+      "packaging"
+    ],
+    "avoid": "Avoid timers and legal text.",
+    "weight": 400,
+    "scale": "48/54 title · 72/78 hero",
+    "fallback": "system-ui, sans-serif",
+    "web": "Self-host the reviewed cut and include its license.",
+    "accessibility": "Proof accents, 0/O and I/l/1 at 200% zoom. Keep critical labels in a text face.",
+    "partners": []
+  }
+}

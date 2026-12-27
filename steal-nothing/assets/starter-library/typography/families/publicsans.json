@@ -1,0 +1,164 @@
+{
+  "id": "publicsans",
+  "name": "Public Sans",
+  "designer": "USWDS, Dan Williams, Pablo Impallari, Rodrigo Fuenzalida",
+  "foundry": null,
+  "source": "Fontshare",
+  "discovery": "https://www.fontshare.com/fonts/public-sans",
+  "website": "https://github.com/google/fonts/tree/main/ofl/publicsans",
+  "repository": "https://github.com/googlefonts/public-sans",
+  "download": "https://raw.githubusercontent.com/google/fonts/main/ofl/publicsans/PublicSans%5Bwght%5D.ttf",
+  "verified": "2026-12-27",
+  "license": {
+    "name": "OFL-1.1",
+    "status": "verified",
+    "url": "https://raw.githubusercontent.com/google/fonts/main/ofl/publicsans/OFL.txt",
+    "sha256": "157a9e77f7580246e97c769490e2e977ae94399f9d30f4556015c41fe8c28bac",
+    "personal": true,
+    "commercial": true,
+    "web": true,
+    "app": true,
+    "game": true,
+    "redistribution": true,
+    "modification": true,
+    "attribution": "Retain copyright and license with copies.",
+    "restrictions": "Keep font derivatives under OFL. Respect reserved names, avoid endorsement and never sell fonts by themselves."
+  },
+  "technical": {
+    "faces": [
+      {
+        "style": "PublicSans[wght]",
+        "weight": 100,
+        "italic": false,
+        "axes": {
+          "wght": [
+            100.0,
+            100.0,
+            900.0
+          ]
+        },
+        "version": "Version 2.001",
+        "features": [
+          "aalt",
+          "calt",
+          "ccmp",
+          "dnom",
+          "frac",
+          "kern",
+          "liga",
+          "lnum",
+          "locl",
+          "mark",
+          "mkmk",
+          "numr",
+          "onum",
+          "ordn",
+          "pnum",
+          "salt",
+          "sinf",
+          "ss01",
+          "subs",
+          "sups",
+          "tnum"
+        ],
+        "missing": "",
+        "coverage": "0-0 d-d 20-7e a0-131 134-148 14a-17e 18f-18f 192-192 1a0-1a1 1af-1b0 1d4-1d4 1ea-1eb 1fa-21b 237-237 259-259 2bb-2bc 2c6-2c7 2d8-2dd 300-304 306-30c 30f-30f 311-312 31b-31b 323-323 326-328 3c0-3c0 1e0c-1e0d 1e24-1e25 1e44-1e45 1e5a-1e5b 1e62-1e63 1e6c-1e6d 1e80-1e85 1e92-1e93 1ea0-1ef9 2013-2014 2018-201a 201c-201e 2020-2022 2026-2026 2030-2030 2039-203a 2044-2044 2070-2070 2074-2079 20a1-20a1 20a3-20a4 20a6-20a6 20a9-20a9 20ab-20ac 20b9-20ba 2113-2113 2116-2117 2120-2120 2122-2122 2126-2126 2153-2154 215b-215e 2202-2202 2205-2206 220f-220f 2211-2212 2215-2215 2219-221a 221e-221e 222b-222b 2248-2248 2260-2260 2264-2265 25ca-25ca fb01-fb02",
+        "url": "https://raw.githubusercontent.com/google/fonts/main/ofl/publicsans/PublicSans%5Bwght%5D.ttf",
+        "sha256": "d75a7dc1a27eb9e336d5b33f55489d2ecb5621bf694d5c43b2415bce2ca830a8",
+        "path": "PublicSans[wght].ttf"
+      },
+      {
+        "style": "PublicSans-Italic[wght]",
+        "weight": 100,
+        "italic": true,
+        "axes": {
+          "wght": [
+            100.0,
+            100.0,
+            900.0
+          ]
+        },
+        "version": "Version 2.001",
+        "features": [
+          "aalt",
+          "calt",
+          "ccmp",
+          "dnom",
+          "frac",
+          "kern",
+          "liga",
+          "lnum",
+          "locl",
+          "mark",
+          "mkmk",
+          "numr",
+          "onum",
+          "ordn",
+          "pnum",
+          "salt",
+          "sinf",
+          "ss01",
+          "subs",
+          "sups",
+          "tnum"
+        ],
+        "missing": "",
+        "coverage": "0-0 d-d 20-7e a0-131 134-148 14a-17e 18f-18f 192-192 1a0-1a1 1af-1b0 1d4-1d4 1ea-1eb 1fa-21b 237-237 259-259 2bb-2bc 2c6-2c7 2d8-2dd 300-304 306-30c 30f-30f 311-312 31b-31b 323-323 326-328 3c0-3c0 1e0c-1e0d 1e24-1e25 1e44-1e45 1e5a-1e5b 1e62-1e63 1e6c-1e6d 1e80-1e85 1e92-1e93 1ea0-1ef9 2013-2014 2018-201a 201c-201e 2020-2022 2026-2026 2030-2030 2039-203a 2044-2044 2070-2070 2074-2079 20a1-20a1 20a3-20a4 20a6-20a6 20a9-20a9 20ab-20ac 20b9-20ba 2113-2113 2116-2117 2120-2120 2122-2122 2126-2126 2153-2154 215b-215e 2202-2202 2205-2206 220f-220f 2211-2212 2215-2215 2219-221a 221e-221e 222b-222b 2248-2248 2260-2260 2264-2265 25ca-25ca fb01-fb02",
+        "url": "https://raw.githubusercontent.com/google/fonts/main/ofl/publicsans/PublicSans-Italic%5Bwght%5D.ttf",
+        "sha256": "6ce292b05aa8c66bc644bedff834b4d0ddee9af75c55f98dcb28faa32a81056f",
+        "path": "PublicSans-Italic[wght].ttf"
+      }
+    ],
+    "formats": [
+      "ttf"
+    ],
+    "languages": null,
+    "ptBR": true,
+    "variable": true,
+    "italic": true,
+    "xToCap": 0.72,
+    "meanLowercaseEm": 0.513
+  },
+  "assessment": {
+    "classification": "Neo-grotesque",
+    "secondary": "contemporary sans",
+    "personality": [
+      "trustworthy",
+      "professional"
+    ],
+    "aesthetic": [
+      "minimal"
+    ],
+    "distinctive": "Plain terminals and restrained proportions put figures ahead of branding.",
+    "contrast": "low",
+    "construction": "mixed",
+    "similar": [
+      "geist",
+      "instrumentsans",
+      "Inter"
+    ]
+  },
+  "recommendation": {
+    "roles": [
+      "ui",
+      "body"
+    ],
+    "projects": [
+      "finance",
+      "dashboard",
+      "saas"
+    ],
+    "avoid": "Test I, l and 1 in real account codes.",
+    "weight": 400,
+    "scale": "16/24 body · 32/38 title",
+    "fallback": "system-ui, sans-serif",
+    "web": "Self-host the reviewed cut and include its license.",
+    "accessibility": "Proof accents, 0/O and I/l/1 at 200% zoom. Check wrapping with real localized text.",
+    "partners": [
+      "absans",
+      "geistmono",
+      "manrope",
+      "sora"
+    ]
+  }
+}

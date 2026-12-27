@@ -1,0 +1,158 @@
+{
+  "id": "fraunces",
+  "name": "Fraunces",
+  "designer": "Undercase Type, Phaedra Charles, Flavia Zimbardi",
+  "foundry": null,
+  "source": "UNCUT",
+  "discovery": "https://uncut.wtf/serif/fraunces/",
+  "website": "https://github.com/google/fonts/tree/main/ofl/fraunces",
+  "repository": "https://github.com/undercasetype/Fraunces",
+  "download": "https://raw.githubusercontent.com/google/fonts/main/ofl/fraunces/Fraunces%5BSOFT%2CWONK%2Copsz%2Cwght%5D.ttf",
+  "verified": "2026-12-27",
+  "license": {
+    "name": "OFL-1.1",
+    "status": "verified",
+    "url": "https://raw.githubusercontent.com/google/fonts/main/ofl/fraunces/OFL.txt",
+    "sha256": "bdf4c22802eaf804f998195871c6b8938aac2ac14b2d78a8bd66a6f1eced833b",
+    "personal": true,
+    "commercial": true,
+    "web": true,
+    "app": true,
+    "game": true,
+    "redistribution": true,
+    "modification": true,
+    "attribution": "Retain copyright and license with copies.",
+    "restrictions": "Keep font derivatives under OFL. Respect reserved names, avoid endorsement and never sell fonts by themselves."
+  },
+  "technical": {
+    "faces": [
+      {
+        "style": "Fraunces[SOFT,WONK,opsz,wght]",
+        "weight": 900,
+        "italic": false,
+        "axes": {
+          "opsz": [
+            9.0,
+            9.0,
+            144.0
+          ],
+          "wght": [
+            100.0,
+            900.0,
+            900.0
+          ],
+          "SOFT": [
+            0.0,
+            0.0,
+            100.0
+          ],
+          "WONK": [
+            0.0,
+            1.0,
+            1.0
+          ]
+        },
+        "version": "Version 1.000;[b76b70a41]",
+        "features": [
+          "case",
+          "kern",
+          "liga",
+          "rvrn",
+          "ss01"
+        ],
+        "missing": "",
+        "coverage": "20-7e a0-148 14a-17e 18f-18f 192-192 1a0-1a1 1af-1b0 1c4-1cc 1d9-1da 1e6-1e7 1ea-1eb 1fa-21b 22a-22d 230-233 237-237 259-259 2b9-2ba 2bc-2bc 2c6-2c7 2d8-2dd 300-304 306-308 30b-30c 30f-30f 311-312 315-315 31b-31b 324-324 326-328 32e-32e 331-331 1e08-1e09 1e0c-1e0f 1e14-1e17 1e1c-1e1d 1e20-1e21 1e24-1e25 1e2a-1e2b 1e2e-1e2f 1e36-1e37 1e3a-1e3b 1e42-1e43 1e46-1e49 1e4c-1e53 1e5a-1e5b 1e5e-1e5f 1e62-1e65 1e6c-1e6f 1e78-1e7b 1e80-1e85 1e92-1e93 1e97-1e97 1e9e-1e9e 1ea0-1ef9 2010-2010 2013-2014 2018-201a 201c-201e 2020-2022 2026-2026 2030-2030 2032-2033 2039-203a 2044-2044 2052-2052 2070-2070 2074-2074 20a1-20a1 20a3-20a4 20a6-20a7 20a9-20a9 20ab-20ad 20b1-20b2 20b5-20b5 20b9-20ba 20bc-20bd 2116-2116 2122-2122 2212-2212 2215-2215 2219-2219 2248-2248 2260-2260 2264-2265 27e8-27e9 e132-e133 fb00-fb04",
+        "url": "https://raw.githubusercontent.com/google/fonts/main/ofl/fraunces/Fraunces%5BSOFT%2CWONK%2Copsz%2Cwght%5D.ttf",
+        "sha256": "177ff6c0f14e5550a3c624247cd1189611d4eb65d000b14944c63d967958abbb",
+        "path": "Fraunces[SOFT,WONK,opsz,wght].ttf"
+      },
+      {
+        "style": "Fraunces-Italic[SOFT,WONK,opsz,wght]",
+        "weight": 900,
+        "italic": true,
+        "axes": {
+          "opsz": [
+            9.0,
+            9.0,
+            144.0
+          ],
+          "wght": [
+            100.0,
+            900.0,
+            900.0
+          ],
+          "SOFT": [
+            0.0,
+            0.0,
+            100.0
+          ],
+          "WONK": [
+            0.0,
+            1.0,
+            1.0
+          ]
+        },
+        "version": "Version 1.000;[b76b70a41]",
+        "features": [
+          "case",
+          "kern",
+          "liga",
+          "rvrn",
+          "ss01"
+        ],
+        "missing": "",
+        "coverage": "20-7e a0-148 14a-17e 18f-18f 192-192 1a0-1a1 1af-1b0 1c4-1cc 1d9-1da 1e6-1e7 1ea-1eb 1fa-21b 22a-22d 230-233 237-237 259-259 2b9-2ba 2bc-2bc 2c6-2c7 2d8-2dd 300-304 306-308 30b-30c 30f-30f 311-312 315-315 31b-31b 323-324 326-328 32e-32e 331-331 1e08-1e09 1e0c-1e0f 1e14-1e17 1e1c-1e1d 1e20-1e21 1e24-1e25 1e2a-1e2b 1e2e-1e2f 1e36-1e37 1e3a-1e3b 1e42-1e43 1e46-1e49 1e4c-1e53 1e5a-1e5b 1e5e-1e5f 1e62-1e65 1e6c-1e6f 1e78-1e7b 1e80-1e85 1e92-1e93 1e97-1e97 1e9e-1e9e 1ea0-1ef9 2013-2014 2018-201a 201c-201e 2020-2022 2026-2026 2030-2030 2032-2033 2039-203a 2044-2044 2052-2052 2070-2070 2074-2074 20a1-20a1 20a3-20a4 20a6-20a7 20a9-20a9 20ab-20ad 20b1-20b2 20b5-20b5 20b9-20ba 20bc-20bd 2116-2116 2122-2122 2212-2212 2215-2215 2219-2219 2248-2248 2260-2260 2264-2265 27e8-27e9 e132-e133 fb00-fb04",
+        "url": "https://raw.githubusercontent.com/google/fonts/main/ofl/fraunces/Fraunces-Italic%5BSOFT%2CWONK%2Copsz%2Cwght%5D.ttf",
+        "sha256": "b24448c43702fac4ee856781d461a0dfba8d8e594b6e8e190234b75fed2c0e01",
+        "path": "Fraunces-Italic[SOFT,WONK,opsz,wght].ttf"
+      }
+    ],
+    "formats": [
+      "ttf"
+    ],
+    "languages": null,
+    "ptBR": true,
+    "variable": true,
+    "italic": true,
+    "xToCap": 0.69,
+    "meanLowercaseEm": 0.598
+  },
+  "assessment": {
+    "classification": "Display serif",
+    "secondary": "editorial",
+    "personality": [
+      "playful",
+      "refined"
+    ],
+    "aesthetic": [
+      "vintage"
+    ],
+    "distinctive": "Soft terminals and asymmetric details make headlines feel drawn.",
+    "contrast": "moderate",
+    "construction": "organic",
+    "similar": [
+      "coconat",
+      "youngserif"
+    ]
+  },
+  "recommendation": {
+    "roles": [
+      "heading",
+      "display"
+    ],
+    "projects": [
+      "brand",
+      "editorial",
+      "portfolio"
+    ],
+    "avoid": "Tune expressive axes down for longer lines.",
+    "weight": 900,
+    "scale": "48/54 title · 72/78 hero",
+    "fallback": "Georgia, serif",
+    "web": "Self-host the reviewed cut and include its license.",
+    "accessibility": "Proof accents, 0/O and I/l/1 at 200% zoom. Keep critical labels in a text face.",
+    "partners": [
+      "bevietnampro"
+    ]
+  }
+}

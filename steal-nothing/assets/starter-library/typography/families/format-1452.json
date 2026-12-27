@@ -1,0 +1,88 @@
+{
+  "id": "format-1452",
+  "name": "Format 1452",
+  "designer": null,
+  "foundry": "Velvetyne",
+  "source": "Velvetyne",
+  "discovery": "https://github.com/velvetyne/Format_1452",
+  "website": "https://github.com/velvetyne/Format_1452",
+  "repository": "https://github.com/velvetyne/Format_1452",
+  "download": "https://raw.githubusercontent.com/velvetyne/Format_1452/2ec54c3e070225266956ed1406e5e089d3c49fe8/fonts/format_1452_Desktop_OTF/Format_1452.otf",
+  "verified": "2026-12-27",
+  "license": {
+    "name": "OFL-1.1",
+    "status": "verified",
+    "url": "https://raw.githubusercontent.com/velvetyne/Format_1452/2ec54c3e070225266956ed1406e5e089d3c49fe8/LICENSE.txt",
+    "sha256": "ee63cdef0af5eb1899d67b5662534cfbce5712536e9bddd9ae6b2619da2b332c",
+    "personal": true,
+    "commercial": true,
+    "web": true,
+    "app": true,
+    "game": true,
+    "redistribution": true,
+    "modification": true,
+    "attribution": "Retain copyright and license with copies.",
+    "restrictions": "Keep font derivatives under OFL. Respect reserved names, avoid endorsement and never sell fonts by themselves."
+  },
+  "technical": {
+    "faces": [
+      {
+        "style": "Format_1452",
+        "weight": 500,
+        "italic": false,
+        "axes": {},
+        "version": "Version 001.000 ",
+        "features": [],
+        "missing": "",
+        "coverage": "20-2ad 2019-2019",
+        "url": "https://raw.githubusercontent.com/velvetyne/Format_1452/2ec54c3e070225266956ed1406e5e089d3c49fe8/fonts/format_1452_Desktop_OTF/Format_1452.otf",
+        "sha256": "2dc54152c44374ad933c4cbfbb40ae46ce46e5f33ba587de9456ea8a8a34622b",
+        "path": "fonts/format_1452_Desktop_OTF/Format_1452.otf"
+      }
+    ],
+    "formats": [
+      "otf",
+      "ttf",
+      "woff"
+    ],
+    "languages": null,
+    "ptBR": true,
+    "variable": false,
+    "italic": false,
+    "xToCap": 0.67,
+    "meanLowercaseEm": 0.479
+  },
+  "assessment": {
+    "classification": "Experimental",
+    "secondary": "modular",
+    "personality": [
+      "precise"
+    ],
+    "aesthetic": [
+      "industrial"
+    ],
+    "distinctive": "Modular strokes repeat like a stencil across short codes.",
+    "contrast": "low",
+    "construction": "geometric",
+    "similar": [
+      "commune-nuit-debout"
+    ]
+  },
+  "recommendation": {
+    "roles": [
+      "display",
+      "label"
+    ],
+    "projects": [
+      "developer",
+      "game"
+    ],
+    "avoid": "Rigid spacing needs optical adjustment at large sizes.",
+    "weight": 500,
+    "scale": "48/54 title · 72/78 hero",
+    "fallback": "system-ui, sans-serif",
+    "web": "Self-host the reviewed cut and include its license.",
+    "accessibility": "Proof accents, 0/O and I/l/1 at 200% zoom. Keep critical labels in a text face.",
+    "partners": []
+  }
+}

@@ -1,0 +1,138 @@
+{
+  "id": "fragmentmono",
+  "name": "Fragment Mono",
+  "designer": "Wei Huang, URW Design Studio",
+  "foundry": "Wei Huang",
+  "source": "UNCUT",
+  "discovery": "https://uncut.wtf/monospace/fragment-mono/",
+  "website": "https://github.com/google/fonts/tree/main/ofl/fragmentmono",
+  "repository": "https://github.com/googlefonts/fragment-mono",
+  "download": "https://raw.githubusercontent.com/google/fonts/main/ofl/fragmentmono/FragmentMono-Regular.ttf",
+  "verified": "2026-12-27",
+  "license": {
+    "name": "OFL-1.1",
+    "status": "verified",
+    "url": "https://raw.githubusercontent.com/google/fonts/main/ofl/fragmentmono/OFL.txt",
+    "sha256": "ef14426248ca0404eae1ae65e61802b1627b5ec33aab117fb36edf401a81636e",
+    "personal": true,
+    "commercial": true,
+    "web": true,
+    "app": true,
+    "game": true,
+    "redistribution": true,
+    "modification": true,
+    "attribution": "Retain copyright and license with copies.",
+    "restrictions": "Keep font derivatives under OFL. Respect reserved names, avoid endorsement and never sell fonts by themselves."
+  },
+  "technical": {
+    "faces": [
+      {
+        "style": "FragmentMono-Regular",
+        "weight": 400,
+        "italic": false,
+        "axes": {},
+        "version": "Version 1.011; ttfautohint (v1.8.4.7-5d5b)",
+        "features": [
+          "aalt",
+          "c2sc",
+          "calt",
+          "case",
+          "ccmp",
+          "frac",
+          "locl",
+          "mark",
+          "mkmk",
+          "ordn",
+          "rlig",
+          "sinf",
+          "smcp",
+          "ss01",
+          "ss02",
+          "subs",
+          "sups",
+          "zero"
+        ],
+        "missing": "",
+        "coverage": "20-7e a0-ac ae-107 10a-113 116-11b 11e-123 126-127 12a-12b 12e-133 136-137 139-13e 141-148 14a-14d 150-15b 15e-161 164-165 16a-17e 192-192 1cd-1ce 218-21b 237-237 2c6-2c7 2d8-2dd 300-304 306-308 30a-30c 312-312 326-328 39e-39e 3a9-3a9 3c0-3c0 e3f-e3f 1e80-1e85 1e9e-1e9e 1ef2-1ef3 2011-2011 2013-201e 2020-2022 2026-2026 2030-2030 2032-2033 2039-203a 203c-203c 203e-203e 2044-2044 2070-2070 2074-2079 2080-2089 20a1-20a1 20a3-20a4 20a6-20ae 20b1-20b5 20b8-20ba 20bc-20bf 2113-2113 2116-2117 2122-2122 2126-2126 212e-212e 2153-2154 215b-215e 2190-2199 21a9-21aa 21b0-21b3 21ba-21bb 21c6-21c6 2202-2202 2205-2206 220f-220f 2211-2212 2215-2215 2219-221a 221e-221e 222b-222b 2248-2248 2260-2260 2264-2265 2329-232a 2398-2398 25a0-25a1 25aa-25ab 25b2-25b9 25bc-25c3 25c6-25c7 25ca-25cb 25ce-25cf 25e6-25e6 2630-2630 2713-2713 2717-2717 27e8-27e9 301a-301b e000-e001 f8ff-f8ff 1f4c4-1f4c4 1f517-1f517",
+        "url": "https://raw.githubusercontent.com/google/fonts/main/ofl/fragmentmono/FragmentMono-Regular.ttf",
+        "sha256": "0fe011f425873c2e0fc73a189e394e340ad48d2b9a99a576bdeec75cee000460",
+        "path": "FragmentMono-Regular.ttf"
+      },
+      {
+        "style": "FragmentMono-Italic",
+        "weight": 400,
+        "italic": true,
+        "axes": {},
+        "version": "Version 1.011; ttfautohint (v1.8.4.7-5d5b)",
+        "features": [
+          "aalt",
+          "c2sc",
+          "calt",
+          "case",
+          "ccmp",
+          "frac",
+          "locl",
+          "mark",
+          "mkmk",
+          "ordn",
+          "rlig",
+          "sinf",
+          "smcp",
+          "ss01",
+          "ss02",
+          "subs",
+          "sups",
+          "zero"
+        ],
+        "missing": "",
+        "coverage": "20-7e a0-ac ae-107 10a-113 116-11b 11e-123 126-127 12a-12b 12e-133 136-137 139-13e 141-148 14a-14d 150-15b 15e-161 164-165 16a-17e 192-192 1cd-1ce 218-21b 237-237 2c6-2c7 2d8-2dd 300-304 306-308 30a-30c 312-312 326-328 39e-39e 3a9-3a9 3c0-3c0 e3f-e3f 1e80-1e85 1e9e-1e9e 1ef2-1ef3 2011-2011 2013-201e 2020-2022 2026-2026 2030-2030 2032-2033 2039-203a 203c-203c 203e-203e 2044-2044 2070-2070 2074-2079 2080-2089 20a1-20a1 20a3-20a4 20a6-20ae 20b1-20b5 20b8-20ba 20bc-20bf 2113-2113 2116-2117 2122-2122 2126-2126 212e-212e 2153-2154 215b-215e 2190-2199 21a9-21aa 21b0-21b3 21ba-21bb 21c6-21c6 2202-2202 2205-2206 220f-220f 2211-2212 2215-2215 2219-221a 221e-221e 222b-222b 2248-2248 2260-2260 2264-2265 2329-232a 2398-2398 25a0-25a1 25aa-25ab 25b2-25b9 25bc-25c3 25c6-25c7 25ca-25cb 25ce-25cf 25e6-25e6 2630-2630 2713-2713 2717-2717 27e8-27e9 301a-301b e000-e001 f8ff-f8ff 1f4c4-1f4c4 1f517-1f517",
+        "url": "https://raw.githubusercontent.com/google/fonts/main/ofl/fragmentmono/FragmentMono-Italic.ttf",
+        "sha256": "c9dd3c7b24c11ba05ab1a6ec3a659c823f0e14fb26c14df0e93e82ebb60f3a25",
+        "path": "FragmentMono-Italic.ttf"
+      }
+    ],
+    "formats": [
+      "ttf"
+    ],
+    "languages": null,
+    "ptBR": true,
+    "variable": false,
+    "italic": true,
+    "xToCap": 0.75,
+    "meanLowercaseEm": 0.618
+  },
+  "assessment": {
+    "classification": "Monospace",
+    "secondary": "coding",
+    "personality": [
+      "direct"
+    ],
+    "aesthetic": [
+      "technical"
+    ],
+    "distinctive": "Square punctuation and steady cells suit build metadata.",
+    "contrast": "low",
+    "construction": "mixed",
+    "similar": [
+      "geistmono",
+      "necto-mono"
+    ]
+  },
+  "recommendation": {
+    "roles": [
+      "code",
+      "label"
+    ],
+    "projects": [
+      "developer",
+      "portfolio"
+    ],
+    "avoid": "A single regular weight limits emphasis.",
+    "weight": 400,
+    "scale": "14/21 label · 20/26 heading",
+    "fallback": "ui-monospace, monospace",
+    "web": "Self-host the reviewed cut and include its license.",
+    "accessibility": "Proof accents, 0/O and I/l/1 at 200% zoom. Check wrapping with real localized text.",
+    "partners": []
+  }
+}

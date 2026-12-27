@@ -1,0 +1,107 @@
+{
+  "id": "dancingscript",
+  "name": "Dancing Script",
+  "designer": "Impallari Type",
+  "foundry": "Pablo Impallari",
+  "source": "Fontshare",
+  "discovery": "https://www.fontshare.com/fonts/dancing-script",
+  "website": "https://github.com/google/fonts/tree/main/ofl/dancingscript",
+  "repository": "https://github.com/googlefonts/DancingScript",
+  "download": "https://raw.githubusercontent.com/google/fonts/main/ofl/dancingscript/DancingScript%5Bwght%5D.ttf",
+  "verified": "2026-12-27",
+  "license": {
+    "name": "OFL-1.1",
+    "status": "verified",
+    "url": "https://raw.githubusercontent.com/google/fonts/main/ofl/dancingscript/OFL.txt",
+    "sha256": "6f090277c00af96651ce6dbcc38ff1591047a3bffef486e80b6a32e8276a8201",
+    "personal": true,
+    "commercial": true,
+    "web": true,
+    "app": true,
+    "game": true,
+    "redistribution": true,
+    "modification": true,
+    "attribution": "Retain copyright and license with copies.",
+    "restrictions": "Keep font derivatives under OFL. Respect reserved names, avoid endorsement and never sell fonts by themselves."
+  },
+  "technical": {
+    "faces": [
+      {
+        "style": "DancingScript[wght]",
+        "weight": 400,
+        "italic": false,
+        "axes": {
+          "wght": [
+            400.0,
+            400.0,
+            700.0
+          ]
+        },
+        "version": "Version 2.001",
+        "features": [
+          "aalt",
+          "case",
+          "ccmp",
+          "dlig",
+          "fina",
+          "frac",
+          "init",
+          "kern",
+          "liga",
+          "locl",
+          "mark",
+          "ordn",
+          "salt",
+          "sups"
+        ],
+        "missing": "",
+        "coverage": "0-0 d-d 20-7e a0-17e 18f-18f 192-192 1a0-1a1 1af-1b0 1c4-1cc 1e6-1e7 1ea-1eb 1fa-21b 22a-22d 230-233 237-237 259-259 2bc-2bc 2c6-2c7 2c9-2c9 2d8-2dd 300-304 306-30c 30f-30f 311-312 31b-31b 323-324 326-328 32e-32e 331-331 335-335 1e80-1e85 1e9e-1e9e 1ea0-1ef9 2013-2014 2018-201a 201c-201e 2020-2022 2026-2026 2030-2030 2039-203a 2044-2044 2074-2074 20a1-20a1 20a3-20a4 20a6-20a7 20a9-20a9 20ab-20ad 20b1-20b2 20b5-20b5 20b9-20ba 20bc-20bd 2116-2116 2122-2122 2205-2205 2212-2212 2215-2215 2219-2219 2248-2248 2260-2260 2264-2265 fb01-fb02",
+        "url": "https://raw.githubusercontent.com/google/fonts/main/ofl/dancingscript/DancingScript%5Bwght%5D.ttf",
+        "sha256": "21808625578fe8d8cd10cb684be546dca077b27cd03a53a2f1ec11dc743c924c",
+        "path": "DancingScript[wght].ttf"
+      }
+    ],
+    "formats": [
+      "ttf"
+    ],
+    "languages": null,
+    "ptBR": true,
+    "variable": true,
+    "italic": false,
+    "xToCap": 0.46,
+    "meanLowercaseEm": 0.389
+  },
+  "assessment": {
+    "classification": "Handwritten",
+    "secondary": "script",
+    "personality": [
+      "warm",
+      "playful"
+    ],
+    "aesthetic": [
+      "vintage"
+    ],
+    "distinctive": "Use the bouncing baseline like a short handwritten signature.",
+    "contrast": "moderate",
+    "construction": "organic",
+    "similar": [
+      "kalam"
+    ]
+  },
+  "recommendation": {
+    "roles": [
+      "display"
+    ],
+    "projects": [
+      "brand",
+      "packaging"
+    ],
+    "avoid": "Joining strokes break down in widely tracked caps.",
+    "weight": 400,
+    "scale": "48/54 title · 72/78 hero",
+    "fallback": "system-ui, sans-serif",
+    "web": "Self-host the reviewed cut and include its license.",
+    "accessibility": "Proof accents, 0/O and I/l/1 at 200% zoom. Keep critical labels in a text face.",
+    "partners": []
+  }
+}

@@ -1,0 +1,235 @@
+<style>
+#type{padding-bottom:72px;overflow-wrap:anywhere}
+#type .bar,#type .row{display:flex;align-items:center;flex-wrap:wrap;gap:10px 20px}
+#type .bar{margin-bottom:24px}
+#type input[type=search],#type input[type=text]{border-bottom:2px solid;padding:9px 0;flex:1;min-width:min(260px,100%)}
+#type select{appearance:auto;padding:0;max-width:100%}
+#type button{text-decoration:underline;text-underline-offset:4px;min-height:40px}
+#type button[aria-pressed=true]{background:#111;color:white;padding:0 10px}
+#type .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,335px),1fr));gap:36px 32px}
+#type article{min-width:0;border-top:2px solid;padding-top:12px}
+#type img{display:block;width:100%;max-width:1000px;height:auto}
+#type .tile{width:100%;text-align:left;text-decoration:none}
+#type .tile img{aspect-ratio:6/1;object-fit:cover;object-position:top}
+#type .row{justify-content:space-between}
+#type p{margin:10px 0;white-space:normal;max-width:68ch}
+#type small{font-size:14px;color:#494949}
+#type details{margin:12px 0}
+#type summary{cursor:pointer;font-weight:600}
+#type .sample{white-space:pre-wrap;line-height:1.25;font-synthesis:none}
+#type .pair{padding:18px 0;border-top:2px solid}
+#type .pairs{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,490px),1fr));gap:12px 40px}
+#type .pair img{margin:14px 0}
+#type button:disabled{color:#777;cursor:default}
+#type .pair small{display:block}
+#type input[type=range]{width:110px}
+#type .bar:first-child{border-bottom:1px solid;padding-bottom:12px}
+@media(max-width:480px){nav{gap:16px;font-size:18px}#type .bar{gap:4px 12px}}
+</style>
+<section id="type" hidden aria-label="Typography">
+<div class="bar"><button data-mode="browse">Families</button><button data-mode="pairs">Pairings</button><button data-mode="compare">Compare</button><button id="clearType">Reset</button></div>
+<div class="bar" id="facets"><input type="search" placeholder="Search type, mood or use" aria-label="Search typography"></div>
+<div class="bar" id="custom" hidden><input type="text" placeholder="Try your own text" aria-label="Custom specimen" maxlength="240"><label>Size <input type="range" min="12" max="112" value="48"> <span>48px</span></label><button>Clear selection</button></div>
+<div id="faces"></div>
+</section>
+<script>
+const typography=(()=>{
+  const {rows,families,pairs,proof,vocabulary,language}=/*TYPE_DATA*/
+  const root=document.querySelector('#type'), facets=root.querySelector('#facets'), grid=root.querySelector('#faces')
+  const custom=root.querySelector('#custom'), [phrase,size]=custom.querySelectorAll('input')
+  const query=facets.querySelector('input'), chosen=new Set(), loaded=new Map(), fields={}
+  let mode='browse'
+  const node=(tag,parent,copy,cls)=>{
+    const element=document.createElement(tag)
+    if(copy!=null)element.textContent=copy
+    if(cls)element.className=cls
+    parent.append(element)
+    return element
+  }
+  function button(parent,label,action){
+    const b=node('button',parent,label)
+    b.onclick=action
+    return b
+  }
+  function filter(id,title,options){
+    const select=fields[id]=node('select',facets)
+    select.setAttribute('aria-label',title)
+    select.add(new Option(title,''))
+    for(const option of options)select.add(new Option(option,option))
+  }
+  filter('kind','Classification',vocabulary.classification)
+  for(const key of ['roles','projects','personality','aesthetic','source'])filter(key,key[0].toUpperCase()+key.slice(1),vocabulary[key])
+  filter('rights','Permissions',['commercial','web','app','game','redistribution','modification'])
+  filter('license','License',[...new Set(rows.map(r=>r.license))])
+  filter('pt','Portuguese',['Covered','Gaps'])
+  filter('variable','Format',['Variable','Static'])
+  const weight=node('input',facets)
+  weight.type='number';weight.placeholder='Weight';weight.min=1;weight.max=1000;weight.style.width='88px';weight.setAttribute('aria-label','Weight')
+  function searchTerms(text){
+    const {skip,aliases}=language
+    return text.toLowerCase().replace(/open[ -]source/g,'ofl-1.1').replace(/[?,!]|\.$/g,'').split(/\s+/)
+      .filter(t=>!skip.includes(t)).map(t=>aliases[t]||t)
+  }
+  function matches(row){
+    const v=Object.fromEntries(Object.entries(fields).map(([k,e])=>[k,e.value]))
+    const terms=[row.name,row.id,row.kind,row.source,row.license,...row.tags,...(/alternativ/i.test(query.value)?row.similar:[]),...row.rights,row.pt?'portuguese pt-br':'',row.variable?'variable':''].join(' ').toLowerCase()
+    return (!weight.value||row.weights.includes(+weight.value)||row.ranges.some(([l,h])=>l<=+weight.value&&+weight.value<=h))&&
+      Object.entries(v).every(([k,s])=>!s||(k==='pt'?row.pt===(s==='Covered'):k==='variable'?row.variable===(s==='Variable'):
+        k==='rights'?row.rights.includes(s):row[k]===s||row.tags.includes(s)))&&
+      searchTerms(query.value).every(t=>t==='game'&&!/embedding/i.test(query.value)?row.tags.includes(t):terms.includes(t))
+  }
+  function image(parent,d,full=false){
+    const img=node('img',parent)
+    img.loading='lazy';img.alt=d.name+' · '+d.technical.faces[0].style
+    img.onerror=()=>img.replaceWith('Specimen unavailable')
+    img.src='typography/specimens/'+d.id+'.png'
+    if(full)img.alt+=' · '+proof.join(' ')
+  }
+  function describe(parent,title,lines){
+    const box=node('details',parent)
+    node('summary',box,title)
+    for(const line of lines)node('p',box,line)
+  }
+  function details(parent,d){
+    const a=d.assessment,r=d.recommendation,t=d.technical,l=d.license
+    describe(parent,'Design notes',[a.distinctive,a.classification+' · '+[...a.personality,...a.aesthetic].join(' · '),
+      r.roles.join(' / ')+' · '+r.projects.join(' / '),r.avoid,r.accessibility,'Start at '+r.weight+' · '+r.scale,'Fallback · '+r.fallback])
+    describe(parent,'Files and rights',[d.designer||'Designer unknown',d.source+' · checked '+d.verified,
+      t.formats.join(', ')+' · '+t.faces.map(f=>f.style).join(', '),l.status+' · '+l.name,l.attribution,l.restrictions])
+    const links=node('div',parent,null,'bar')
+    for(const [title,url] of [['Source',d.discovery],['Files',d.website],['License',l.url],['Record','typography/families/'+d.id+'.json']]){
+      const a=node('a',links,title)
+      a.href=url;a.target='_blank';a.rel='noopener noreferrer'
+    }
+  }
+  // Use the exact reviewed bytes. Reject missing characters before asking the browser to shape text.
+  async function load(face){
+    if(loaded.has(face.sha256))return loaded.get(face.sha256)
+    const response=await fetch(face.url,{credentials:'omit',referrerPolicy:'no-referrer'})
+    if(!response.ok)throw Error()
+    const bytes=await response.arrayBuffer()
+    const digest=await crypto.subtle.digest('SHA-256',bytes)
+    if(Array.from(new Uint8Array(digest),b=>b.toString(16).padStart(2,'0')).join('')!==face.sha256)throw Error()
+    const font=await new FontFace('sn'+face.sha256,bytes).load()
+    document.fonts.add(font)
+    loaded.set(face.sha256,font)
+    return font
+  }
+  function live(parent,d,preset){
+    const faces=d.technical.faces
+    const select=node('select',parent)
+    select.setAttribute('aria-label',d.name+' style')
+    for(const f of faces)select.add(new Option(f.style+' · '+f.weight,select.length))
+    const wanted=preset||+weight.value||d.recommendation.weight
+    const idx=faces.findIndex(f=>!f.italic&&(f.weight===wanted||(f.axes.wght&&f.axes.wght[0]<=wanted&&wanted<=f.axes.wght[2])))
+    select.selectedIndex=Math.max(0,idx)
+    const sliders=node('div',parent,null,'bar')
+    const sample=node('div',parent,null,'sample')
+    const status=node('p',parent,'Offline proof below. Live text loads this cut from GitHub.')
+    status.setAttribute('role','status')
+    let face,axes
+    function update(){
+      sample.replaceChildren()
+      const font=loaded.get(face.sha256)
+      if(!font)return
+      const text=phrase.value||proof[2]
+      const ranges=face.coverage.split(' ').map(r=>r.split('-').map(n=>parseInt(n,16)))
+      const missing=[...new Set([...text].filter(c=>!ranges.some(([lo,hi])=>lo<=c.codePointAt(0)&&hi>=c.codePointAt(0))))]
+      if(missing.length){status.textContent='Missing glyphs · '+missing.join(' ');return}
+      status.textContent='Live · '+face.style
+      sample.style.fontFamily=font.family
+      sample.style.fontSize=size.value+'px'
+      sample.style.fontVariationSettings=Object.entries(axes).map(([k,v])=>'"'+k+'" '+v).join(',')||'normal'
+      sample.textContent=text
+    }
+    parent.refresh=update
+    function style(){
+      face=faces[select.selectedIndex];axes={}
+      sliders.replaceChildren()
+      status.textContent='Offline proof below. Live text loads this cut from GitHub.'
+      for(const [tag,[min,value,max]] of Object.entries(face.axes)){
+        const label=node('label',sliders,tag)
+        const input=node('input',label),valueText=node('span',label)
+        Object.assign(input,{type:'range',min,max,step:'any',value:tag==='wght'&&min<=wanted&&wanted<=max?wanted:value})
+        input.oninput=()=>{valueText.textContent=axes[tag]=+Number(input.value).toFixed(2);update()}
+        input.oninput()
+      }
+      button(sliders,'Load live text',async()=>{
+        const requested=face
+        status.textContent='Loading…'
+        try{await load(requested);update()}catch{if(face===requested)status.textContent='Live text unavailable or file changed. Use the offline proof.'}
+      })
+      update()
+    }
+    select.onchange=style
+    style()
+    node('small',parent,'Proof · '+faces[0].style+(faces[0].missing?' · missing '+faces[0].missing:''))
+    image(parent,d,true)
+  }
+  let presets={}
+  function render(){
+    root.hidden=false
+    facets.hidden=mode!=='browse';custom.hidden=mode!=='compare'
+    for(const b of root.querySelectorAll('[data-mode]')){
+      b.setAttribute('aria-pressed',b.dataset.mode===mode)
+      b.onclick=()=>{mode=b.dataset.mode;render()}
+    }
+    root.querySelector('[data-mode=compare]').textContent='Compare ('+chosen.size+')'
+    grid.replaceChildren()
+    grid.className=mode==='pairs'?'pairs':'grid'
+    const list=mode==='pairs'?pairs:mode==='browse'?rows.filter(matches):[...chosen].map(id=>rows.find(r=>r.id===id))
+    document.querySelector('output').textContent='('+list.length+')'
+    if(!list.length)node('p',grid,mode==='compare'?'Choose up to three families or open a pairing.':'No matches. Try fewer filters.')
+    for(const row of list){
+      const card=node('article',grid)
+      if(mode==='pairs'){
+        card.className="pair"
+        const parts=[row.heading,row.body,row.ui].filter(Boolean)
+        node('h2',card,row.project)
+        const proofImage=node('img',card)
+        proofImage.loading='lazy';proofImage.alt=row.project+' · Ponto de partida'
+        proofImage.onerror=()=>proofImage.replaceWith('Pair proof unavailable')
+        proofImage.src='typography/specimens/'+row.proof+'.png'
+        node('p',card,parts.map(p=>families[p.id].name+' '+p.weight).join(' / '))
+        node('p',card,row.why+' '+row.drawback)
+        node('small',card,row.license)
+        button(card,'Compare pairing',()=>{
+          chosen.clear();presets={}
+          for(const p of parts){chosen.add(p.id);presets[p.id]=p.weight}
+          mode='compare';render();root.scrollIntoView()
+        })
+        continue
+      }
+      const d=families[row.id],bar=node('div',card,null,'row')
+      node('b',bar,d.name)
+      if(row.status!=='verified'){node('p',card,'Manual review required');details(card,d);continue}
+      const selected=chosen.has(row.id)
+      const toggle=button(bar,selected?'Remove':'+ Compare',()=>{
+        if(selected){chosen.delete(row.id);delete presets[row.id]}else chosen.add(row.id)
+        render()
+      })
+      toggle.disabled=!selected&&chosen.size>=3
+      node('small',card,row.kind+' · '+row.source+' · '+(row.pt?'PT-BR':'PT gaps')+(row.variable?' · Variable':''))
+      if(mode==='compare')live(card,d,presets[row.id])
+      else{
+        const tile=button(card,'',()=>{chosen.clear();presets={};chosen.add(row.id);mode='compare';render();root.scrollIntoView()})
+        tile.className='tile';tile.setAttribute('aria-label','Inspect '+d.name)
+        image(tile,d)
+      }
+      details(card,d)
+    }
+  }
+  facets.oninput=render
+  phrase.oninput=size.oninput=()=>{
+    custom.querySelector('span').textContent=size.value+'px'
+    for(const card of grid.children)card.refresh?.()
+  }
+  custom.querySelector('button').onclick=()=>{chosen.clear();presets={};mode='browse';render()}
+  root.querySelector('#clearType').onclick=()=>{
+    for(const e of facets.children)e.value=''
+    phrase.value='';size.value=48;custom.querySelector('span').textContent='48px'
+    custom.querySelector('button').click()
+  }
+  return render
+})()
+</script>

@@ -2,6 +2,7 @@
 
 import json
 import os
+import runpy
 from pathlib import Path
 from urllib.parse import urlsplit
 
@@ -55,7 +56,12 @@ def build():
     prefix, rest = template.split("/*RECORDS*/")
     middle, suffix = rest.split("/*SOURCES*/")
     directory = json.dumps(sources, ensure_ascii=False).replace("<", r"\u003c")
-    page = prefix + data + middle + directory + suffix
+    # Run by path so isolated setup (-I) needs no package imports.
+    folder = ROOT / "typography"
+    catalog = runpy.run_path(str(folder / "catalog.py"))["compile_catalog"]()
+    payload = json.dumps(catalog, ensure_ascii=False, separators=(",", ":")).replace("<", r"\u003c")
+    view = (folder / "view.html").read_text(encoding="utf-8").replace("/*TYPE_DATA*/", payload)
+    page = prefix.replace("<!--TYPE-->", view) + data + middle + directory + suffix
     temp = ROOT / "index.tmp"
     temp.write_text(page, encoding="utf-8")
     os.replace(temp, ROOT / "index.html")

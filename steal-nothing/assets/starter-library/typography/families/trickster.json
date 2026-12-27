@@ -1,0 +1,102 @@
+{
+  "id": "trickster",
+  "name": "Trickster",
+  "designer": "Jean-Baptiste Morizot",
+  "foundry": "Velvetyne",
+  "source": "Velvetyne",
+  "discovery": "https://github.com/velvetyne/Trickster",
+  "website": "https://github.com/velvetyne/Trickster",
+  "repository": "https://github.com/velvetyne/Trickster",
+  "download": "https://raw.githubusercontent.com/velvetyne/Trickster/751b1fa5fd5293614d0eb4df4962ec195fa243ab/fonts/Trickster-Reg.otf",
+  "verified": "2026-12-27",
+  "license": {
+    "name": "OFL-1.1",
+    "status": "verified",
+    "url": "https://raw.githubusercontent.com/velvetyne/Trickster/751b1fa5fd5293614d0eb4df4962ec195fa243ab/LICENSE.txt",
+    "sha256": "ee63cdef0af5eb1899d67b5662534cfbce5712536e9bddd9ae6b2619da2b332c",
+    "personal": true,
+    "commercial": true,
+    "web": true,
+    "app": true,
+    "game": true,
+    "redistribution": true,
+    "modification": true,
+    "attribution": "Retain copyright and license with copies.",
+    "restrictions": "Keep font derivatives under OFL. Respect reserved names, avoid endorsement and never sell fonts by themselves."
+  },
+  "technical": {
+    "faces": [
+      {
+        "style": "Trickster-Reg",
+        "weight": 400,
+        "italic": false,
+        "axes": {},
+        "version": "Version 2.000;PS 2.0;hotconv 1.0.88;makeotf.lib2.5.647800",
+        "features": [
+          "calt",
+          "kern",
+          "liga",
+          "locl",
+          "onum",
+          "ss01",
+          "ss02",
+          "ss03",
+          "ss04",
+          "ss05",
+          "ss06",
+          "swsh"
+        ],
+        "missing": "",
+        "coverage": "0-0 d-d 20-7e a0-b1 b4-b8 ba-bb bf-137 139-148 14c-17e 192-192 218-21b 237-237 2c6-2c7 2d8-2dd 394-394 3a9-3a9 3c0-3c0 1e80-1e85 1ef2-1ef3 2013-2014 2018-201a 201c-201e 2020-2022 2026-2026 2030-2030 2039-203a 2044-2044 20ac-20ac 2113-2113 2122-2122 2126-2126 212e-212e 2202-2202 2206-2206 220f-220f 2211-2212 221a-221a 221e-221e 222b-222b 2248-2248 2260-2260 2264-2265 25ca-25ca f6c3-f6c3 fb01-fb02 1f4a3-1f4a3",
+        "url": "https://raw.githubusercontent.com/velvetyne/Trickster/751b1fa5fd5293614d0eb4df4962ec195fa243ab/fonts/Trickster-Reg.otf",
+        "sha256": "c28b8fbf3b5fa2d587526be3ac20899ee404de51544d1cd58c8986f7d2f75a7b",
+        "path": "fonts/Trickster-Reg.otf"
+      }
+    ],
+    "formats": [
+      "otf",
+      "ttf",
+      "woff",
+      "woff2"
+    ],
+    "languages": null,
+    "ptBR": true,
+    "variable": false,
+    "italic": false,
+    "xToCap": 0.87,
+    "meanLowercaseEm": 0.5
+  },
+  "assessment": {
+    "classification": "Decorative",
+    "secondary": "calligraphic",
+    "personality": [
+      "playful",
+      "dramatic"
+    ],
+    "aesthetic": [
+      "experimental"
+    ],
+    "distinctive": "Spiky pen turns form a lively title silhouette.",
+    "contrast": "moderate",
+    "construction": "organic",
+    "similar": [
+      "sinistre"
+    ]
+  },
+  "recommendation": {
+    "roles": [
+      "display"
+    ],
+    "projects": [
+      "game",
+      "editorial"
+    ],
+    "avoid": "Avoid multi-line instructions.",
+    "weight": 400,
+    "scale": "48/54 title · 72/78 hero",
+    "fallback": "system-ui, sans-serif",
+    "web": "Self-host the reviewed cut and include its license.",
+    "accessibility": "Proof accents, 0/O and I/l/1 at 200% zoom. Keep critical labels in a text face.",
+    "partners": []
+  }
+}

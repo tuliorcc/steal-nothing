@@ -54,6 +54,7 @@ def setup(destination):
             (root / folder).mkdir()
         for name in FILES:
             shutil.copyfile(STARTER / name, root / name)
+        shutil.copytree(STARTER / "typography", root / "typography")
         (root / ".gitignore").write_text("*\n", encoding="utf-8")
         (root / "practice/feedback.md").write_text("# Critique journal\n", encoding="utf-8")
         subprocess.run([sys.executable, str(root / "build.py")], check=True)

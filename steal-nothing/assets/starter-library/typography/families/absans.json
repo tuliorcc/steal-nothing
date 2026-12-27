@@ -1,0 +1,113 @@
+{
+  "id": "absans",
+  "name": "Absans",
+  "designer": "Valerio Monopoli",
+  "foundry": "Collletttivo",
+  "source": "Collletttivo",
+  "discovery": "https://www.collletttivo.it/typefaces/absans",
+  "website": "https://github.com/collletttivo/absans",
+  "repository": "https://github.com/collletttivo/absans",
+  "download": "https://raw.githubusercontent.com/collletttivo/absans/e1ba5d9a2359934df024b4ebef4c1be76e0db263/fonts/Absans-Regular.otf",
+  "verified": "2026-12-27",
+  "license": {
+    "name": "OFL-1.1",
+    "status": "verified",
+    "url": "https://raw.githubusercontent.com/collletttivo/absans/e1ba5d9a2359934df024b4ebef4c1be76e0db263/LICENSE.txt",
+    "sha256": "c6b0b6376b9aa4290f1d4841f3fb12fae229710b3834fc9a77207d3f5ed9381a",
+    "personal": true,
+    "commercial": true,
+    "web": true,
+    "app": true,
+    "game": true,
+    "redistribution": true,
+    "modification": true,
+    "attribution": "Retain copyright and license with copies. Credit designer and foundry in published work per collective guidance.",
+    "restrictions": "Keep font derivatives under OFL. Respect reserved names, avoid endorsement and never sell fonts by themselves."
+  },
+  "technical": {
+    "faces": [
+      {
+        "style": "Absans-Regular",
+        "weight": 400,
+        "italic": false,
+        "axes": {},
+        "version": "Version 1.200;Glyphs 3.2 (3217)",
+        "features": [
+          "aalt",
+          "case",
+          "ccmp",
+          "dlig",
+          "dnom",
+          "frac",
+          "kern",
+          "liga",
+          "lnum",
+          "locl",
+          "mark",
+          "mkmk",
+          "numr",
+          "onum",
+          "ordn",
+          "sinf",
+          "ss01",
+          "ss02",
+          "ss03",
+          "ss04",
+          "subs",
+          "sups"
+        ],
+        "missing": "",
+        "coverage": "20-7e a0-ac ae-17e 18f-18f 192-192 197-197 19d-19d 1e6-1e7 1fe-1ff 218-21b 237-237 244-244 259-259 268-268 272-272 289-289 2c6-2c7 2d8-2dd 300-304 306-308 30a-30c 312-312 323-323 326-328 3a9-3a9 3c0-3c0 e3f-e3f 1e10-1e11 1e20-1e21 1e24-1e25 1e36-1e37 1e62-1e63 1e80-1e85 1e9e-1e9e 1eb8-1eb9 1ebc-1ebd 1ecc-1ecd 1ef2-1ef3 1ef8-1ef9 2013-2014 2018-201a 201c-201e 2020-2022 2026-2026 2030-2030 2032-2033 2039-203a 203c-203d 2042-2042 2044-2044 2070-2070 2074-2079 207d-207e 2080-2089 208d-208e 20aa-20aa 20ac-20ac 20b2-20b2 20b4-20b4 20b9-20ba 20bd-20bd 2117-2117 2122-2122 215b-215e 2190-2199 2202-2202 2206-2206 220f-220f 2211-2212 221a-221a 221e-221e 222b-222b 2248-2248 2260-2260 2264-2265 2460-2468 24ea-24ea 24ff-24ff 25a0-25a1 25ca-25cc 25cf-25cf 263a-263a 2776-277e a78b-a78c f8ff-f8ff fb01-fb02 fd3e-fd3f",
+        "url": "https://raw.githubusercontent.com/collletttivo/absans/e1ba5d9a2359934df024b4ebef4c1be76e0db263/fonts/Absans-Regular.otf",
+        "sha256": "8917f3a359cbae5874439b8e0e792c65c138bff266308320119b06e501c1db06",
+        "path": "fonts/Absans-Regular.otf"
+      }
+    ],
+    "formats": [
+      "otf",
+      "woff",
+      "woff2"
+    ],
+    "languages": null,
+    "ptBR": true,
+    "variable": false,
+    "italic": false,
+    "xToCap": 0.71,
+    "meanLowercaseEm": 0.532
+  },
+  "assessment": {
+    "classification": "Humanist sans",
+    "secondary": "contemporary sans",
+    "personality": [
+      "distinctive"
+    ],
+    "aesthetic": [
+      "clean"
+    ],
+    "distinctive": "Uneven curves add a small surprise to otherwise simple words.",
+    "contrast": "low",
+    "construction": "organic",
+    "similar": [
+      "bevietnampro",
+      "inclusivesans"
+    ]
+  },
+  "recommendation": {
+    "roles": [
+      "heading"
+    ],
+    "projects": [
+      "portfolio",
+      "brand"
+    ],
+    "avoid": "Check narrow counters in tiny captions.",
+    "weight": 400,
+    "scale": "48/54 title · 72/78 hero",
+    "fallback": "system-ui, sans-serif",
+    "web": "Self-host the reviewed cut and include its license.",
+    "accessibility": "Proof accents, 0/O and I/l/1 at 200% zoom. Check wrapping with real localized text.",
+    "partners": [
+      "publicsans"
+    ]
+  }
+}

@@ -1,0 +1,286 @@
+[
+  {
+    "project": "Modern SaaS",
+    "heading": {
+      "id": "sora",
+      "weight": 600
+    },
+    "body": {
+      "id": "publicsans",
+      "weight": 400
+    },
+    "ui": null,
+    "personality": "calm",
+    "why": "Square shoulders mark feature names above narrower paragraphs of similar lowercase height.",
+    "drawback": "Wide headings need a mobile wrap test.",
+    "license": "OFL-1.1 · Include each font’s copyright and license. Check reserved names before modifying.",
+    "proof": "pair-sora-publicsans"
+  },
+  {
+    "project": "Enterprise dashboard",
+    "heading": {
+      "id": "archivo",
+      "weight": 600
+    },
+    "body": {
+      "id": "geist",
+      "weight": 400
+    },
+    "ui": {
+      "id": "geistmono",
+      "weight": 400
+    },
+    "personality": "precise",
+    "why": "Similar vertical proportions keep rows steady while the heavier heading anchors each group.",
+    "drawback": "Use alignment and space to reinforce the modest contrast.",
+    "license": "OFL-1.1 · Include each font’s copyright and license. Check reserved names before modifying.",
+    "proof": "pair-archivo-geist"
+  },
+  {
+    "project": "Creative portfolio",
+    "heading": {
+      "id": "ortica",
+      "weight": 700
+    },
+    "body": {
+      "id": "instrumentsans",
+      "weight": 400
+    },
+    "ui": null,
+    "personality": "distinctive",
+    "why": "Sharp serif edges contrast with clean captions while similar lowercase proportions tie the two together.",
+    "drawback": "Complex titles can compete with thumbnails.",
+    "license": "OFL-1.1 · Include each font’s copyright and license. Check reserved names before modifying. Credit Collletttivo and designer.",
+    "proof": "pair-ortica-instrumentsans"
+  },
+  {
+    "project": "Editorial website",
+    "heading": {
+      "id": "gloock",
+      "weight": 400
+    },
+    "body": {
+      "id": "literata",
+      "weight": 400
+    },
+    "ui": null,
+    "personality": "literary",
+    "why": "Dark verticals identify headlines above sturdier text serifs with a similar lowercase height.",
+    "drawback": "Separate scales decisively to avoid a near match.",
+    "license": "OFL-1.1 · Include each font’s copyright and license. Check reserved names before modifying.",
+    "proof": "pair-gloock-literata"
+  },
+  {
+    "project": "Mobile card game",
+    "heading": {
+      "id": "mattone",
+      "weight": 700
+    },
+    "body": {
+      "id": "inclusivesans",
+      "weight": 400
+    },
+    "ui": null,
+    "personality": "playful",
+    "why": "Big geometric rounds give short deck names energy. Open lowercase shapes keep instructions approachable.",
+    "drawback": "Wide card titles may need a second line.",
+    "license": "OFL-1.1 · Include each font’s copyright and license. Check reserved names before modifying. Credit Collletttivo and designer.",
+    "proof": "pair-mattone-inclusivesans"
+  },
+  {
+    "project": "Developer tools",
+    "heading": {
+      "id": "spacegrotesk",
+      "weight": 600
+    },
+    "body": {
+      "id": "geist",
+      "weight": 400
+    },
+    "ui": {
+      "id": "jetbrainsmono",
+      "weight": 400
+    },
+    "personality": "technical",
+    "why": "Squared details echo code while the quieter text face carries descriptions with a similar x-height.",
+    "drawback": "Too much mono in controls slows scanning.",
+    "license": "OFL-1.1 · Include each font’s copyright and license. Check reserved names before modifying.",
+    "proof": "pair-spacegrotesk-geist"
+  },
+  {
+    "project": "Premium brand",
+    "heading": {
+      "id": "instrumentserif",
+      "weight": 400
+    },
+    "body": {
+      "id": "manrope",
+      "weight": 500
+    },
+    "ui": null,
+    "personality": "refined",
+    "why": "Tall slim headlines set off broad geometric descriptions. The larger sans lowercase keeps small details visible.",
+    "drawback": "Proof the fine strokes over photography.",
+    "license": "OFL-1.1 · Include each font’s copyright and license. Check reserved names before modifying.",
+    "proof": "pair-instrumentserif-manrope"
+  },
+  {
+    "project": "Playful consumer app",
+    "heading": {
+      "id": "coconat",
+      "weight": 900
+    },
+    "body": {
+      "id": "nunito",
+      "weight": 500
+    },
+    "ui": null,
+    "personality": "playful",
+    "why": "The two families share rounded forms. Thick serif ends distinguish rewards from everyday actions.",
+    "drawback": "Keep the heavy face out of controls.",
+    "license": "OFL-1.1 · Include each font’s copyright and license. Check reserved names before modifying. Credit Collletttivo and designer.",
+    "proof": "pair-coconat-nunito"
+  },
+  {
+    "project": "Minimal website",
+    "heading": {
+      "id": "absans",
+      "weight": 400
+    },
+    "body": {
+      "id": "publicsans",
+      "weight": 400
+    },
+    "ui": null,
+    "personality": "calm",
+    "why": "Subtle curves enliven names above plain text with closely matched lowercase scale.",
+    "drawback": "Requires a strong size jump at equal weights.",
+    "license": "OFL-1.1 · Include each font’s copyright and license. Check reserved names before modifying. Credit Collletttivo and designer.",
+    "proof": "pair-absans-publicsans"
+  },
+  {
+    "project": "Experimental landing page",
+    "heading": {
+      "id": "mourier",
+      "weight": 500
+    },
+    "body": {
+      "id": "instrumentsans",
+      "weight": 400
+    },
+    "ui": null,
+    "personality": "dramatic",
+    "why": "Modular capitals make one word a graphic while normal mixed case explains the offer.",
+    "drawback": "Repeat the title in readable text.",
+    "license": "OFL-1.1 · Include each font’s copyright and license. Check reserved names before modifying.",
+    "proof": "pair-mourier-instrumentsans"
+  },
+  {
+    "project": "Brazilian finance",
+    "heading": {
+      "id": "manrope",
+      "weight": 700
+    },
+    "body": {
+      "id": "publicsans",
+      "weight": 400
+    },
+    "ui": {
+      "id": "geistmono",
+      "weight": 400
+    },
+    "personality": "trustworthy",
+    "why": "Circular totals contrast with compact labels at a similar x-height. Reserve fixed cells for columns.",
+    "drawback": "Verify decimal alignment and currency wrapping.",
+    "license": "OFL-1.1 · Include each font’s copyright and license. Check reserved names before modifying.",
+    "proof": "pair-manrope-publicsans"
+  },
+  {
+    "project": "Technical library",
+    "heading": {
+      "id": "apfel-grotezk",
+      "weight": 700
+    },
+    "body": {
+      "id": "geist",
+      "weight": 400
+    },
+    "ui": {
+      "id": "necto-mono",
+      "weight": 400
+    },
+    "personality": "confident",
+    "why": "Blunt heavy section names frame dense neutral descriptions with compatible vertical proportions.",
+    "drawback": "Do not let headings dominate preview images.",
+    "license": "OFL-1.1 · Include each font’s copyright and license. Check reserved names before modifying. Credit Collletttivo and designer.",
+    "proof": "pair-apfel-grotezk-geist"
+  },
+  {
+    "project": "Portfolio case study",
+    "heading": {
+      "id": "fraunces",
+      "weight": 600
+    },
+    "body": {
+      "id": "bevietnampro",
+      "weight": 400
+    },
+    "ui": null,
+    "personality": "warm",
+    "why": "Soft serifs mark the story beats. Open sans counters keep detailed process notes light.",
+    "drawback": "Check diacritics when tightening titles.",
+    "license": "OFL-1.1 · Include each font’s copyright and license. Check reserved names before modifying.",
+    "proof": "pair-fraunces-bevietnampro"
+  },
+  {
+    "project": "Retro game",
+    "heading": {
+      "id": "handjet",
+      "weight": 600
+    },
+    "body": {
+      "id": "nunito",
+      "weight": 500
+    },
+    "ui": null,
+    "personality": "playful",
+    "why": "Pixel clusters set the title apart while rounded text echoes the individual dots at reading size.",
+    "drawback": "Use plain text for essential scores.",
+    "license": "OFL-1.1 · Include each font’s copyright and license. Check reserved names before modifying.",
+    "proof": "pair-handjet-nunito"
+  },
+  {
+    "project": "Long-form journal",
+    "heading": {
+      "id": "mazius-display",
+      "weight": 400
+    },
+    "body": {
+      "id": "crimsonpro",
+      "weight": 400
+    },
+    "ui": null,
+    "personality": "literary",
+    "why": "Calligraphic display forms lead into a bookish text texture. Modest lowercase proportions keep the transition soft.",
+    "drawback": "Increase body size on phones.",
+    "license": "OFL-1.1 · Include each font’s copyright and license. Check reserved names before modifying. Credit Collletttivo and designer.",
+    "proof": "pair-mazius-display-crimsonpro"
+  },
+  {
+    "project": "Technical essays",
+    "heading": {
+      "id": "zillaslab",
+      "weight": 600
+    },
+    "body": {
+      "id": "inclusivesans",
+      "weight": 400
+    },
+    "ui": null,
+    "personality": "approachable",
+    "why": "Sturdy slab feet break up the page while open curved text shapes soften dense explanations.",
+    "drawback": "Avoid using slab and mono together at the same size.",
+    "license": "OFL-1.1 · Include each font’s copyright and license. Check reserved names before modifying.",
+    "proof": "pair-zillaslab-inclusivesans"
+  }
+]

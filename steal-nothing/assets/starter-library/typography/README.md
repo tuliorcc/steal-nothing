@@ -1,0 +1,32 @@
+# Typography
+
+Open the local index and choose Typography. Families shows the real default cut from each reviewed release. Select the sample for the complete proof, or choose up to three families and open Compare. Pairings shows a shared Portuguese layout at the recommended weights. Open a pairing to try other text. The family proof always shows the first cut at its own defaults, even when the live controls select another weight.
+
+All printed proofs are local PNGs. The optional **Load live text** button requests only the selected file from raw.githubusercontent.com. The text stays in the browser. Use a modern browser with Web Crypto and FontFace. A blocked connection, changed file or rejected font leaves the static proof available. Missing code points suppress the live sample. Verify shaping, ligatures and readability on your target device. Custom previews are temporary. No binary ships with the library.
+
+Use the filters together or try “playful geometric display fonts for a mobile card game”. Search uses words, a short alias list and intersecting filters. It cannot interpret negation. Use the Permissions filter for actual rights. A game tag describes a proposed use. Rights are a separate check. For a published project, confirm the precise upstream release before integrating it.
+
+## Data and provenance
+
+Each families/ JSON file owns a stable lowercase ID matching its filename. Use catalog.py for the executable schema and vocabulary.json for allowed tags. The viewer and index.jsonl are generated. Agents can run the following from the library folder.
+
+```sh
+python3 typography/catalog.py professional finance ui pt-br variable --weight 600
+python3 typography/catalog.py retro game commercial
+python3 typography/catalog.py "distinctive alternatives to Inter with Portuguese support"
+```
+
+- Identity lists the discovery page, distribution directory, upstream repository where known, exact default download, designer and foundry or embedded manufacturer credit. A missing value stays null. Fontshare and UNCUT are discovery channels. Their selected families use the Google Fonts OFL distribution for reproducible inspection. Velvetyne and Collletttivo use official repository snapshots. Zilla Slab adds a text slab from Google Fonts.
+- Technical metadata describes the inspected desktop cuts. Formats include other formats observed in the distribution. Styles use filenames. Weight is OS/2 weight class. Variable ranges are minimum, default and maximum in axis order. Feature tags are the union of GSUB and GPOS per cut. Language lists remain unknown without reliable evidence. PT-BR checks the Latin alphabet, digits and the requested precomposed accents in every inspected cut. Missing characters may appear as missing-glyph boxes on a printed proof. This test says nothing about regional typography, clear case distinctions or readability.
+- xToCap is the first cut’s x top divided by H top. meanLowercaseEm is the mean advance of a–z in em. Assessment and recommendation are editorial judgments. Similar entries are comparison leads. Scale uses pixel size/line height. Pairing weights are checked against actual styles and axes. Partner IDs refer to curated combinations. Empty lists indicate no curated partner yet.
+- Verified licensing applies to the identified bytes. See the exact license URL on each record and the [SIL FAQ](https://openfontlicense.org/ofl-faq/). OFL 1.1 allows personal, commercial, desktop, web, app and game use. Retain the exact copyright and license with redistributed copies, including inside offline bundles. Keep derivatives under OFL, honor Reserved Font Names, avoid implied endorsement and never sell the font alone. Follow [Collletttivo credit guidance](https://www.collletttivo.it/licensing). The project MIT license covers its own code. It does not relicense fonts. Rendered artwork is distinct from font software.
+- Review status suppresses automatic recommendations. Only verified OFL 1.1 releases are supported for live previews. Escalate uncertain terms for review and leave unknown permissions null. Never infer rights from a catalog listing.
+
+## Contributing and maintenance
+
+1. Check normalized names, existing IDs and the source first. Add a new source to vocabulary.json and the library sources.jsonl when it also belongs in Discover. Check access terms, robots, attribution and rate limits before any request. Record only public URLs. Never include personal notes.
+2. Copy a similar JSON record, change every field and supply the exact release and license URLs, verification date and SHA-256 values. Read the license in the release. Use the verified state only after manual review. Keep unfinished research outside the catalog. For another license extend the validator and permission tests before permitting recommendations.
+3. Keep release files and licenses outside the repository. Optional maintainers can install fonttools and Pillow in an isolated environment. Run `python3 typography/proof.py /path/to/file.ttf` for coverage, axes, features, version and checksum. Check style names, italic flags, metrics and credits against the original. Place the reviewed cuts under an external folder arranged as FAMILY_ID/path from the face records. Run `python3 typography/proof.py /external/folder --family ID` to recheck and rasterize. Only the PNG goes into specimens/.
+4. Add combinations to pairs.json with distinct heading and body, optional UI, weights, purpose, tradeoff and license notes. Update reciprocal partners. Use a unique proof ID. Run `python3 typography/proof.py /external/folder --pairs` with all paired releases available. Inspect line breaks, vertical proportions, visual hierarchy and Portuguese accents.
+5. Run `python3 build.py` and inspect all three views, including at phone width. Run `python3 typography/check_links.py` when a manual network audit is appropriate. It checks exact release and license files sequentially and reports changed bytes or failed requests. Manually open the discovery, website and repository links. Respect access policies. Re-review changed releases, update hashes, proofs and date together. Remove affected pairs and proofs if a release moves to review.
+6. Maintain the shared catalog in the skill starter first. For existing libraries review local changes before syncing typography/, build.py and template.html. Preserve local records and settings. Rebuild locally. No background updates are performed.

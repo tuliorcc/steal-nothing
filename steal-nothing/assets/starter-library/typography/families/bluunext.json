@@ -1,0 +1,157 @@
+{
+  "id": "bluunext",
+  "name": "Bluu Next",
+  "designer": "Jean-Baptiste Morizot, Julien Imbert (Titling)",
+  "foundry": "Velvetyne",
+  "source": "Velvetyne",
+  "discovery": "https://github.com/velvetyne/BluuNext",
+  "website": "https://github.com/velvetyne/BluuNext",
+  "repository": "https://github.com/velvetyne/BluuNext",
+  "download": "https://raw.githubusercontent.com/velvetyne/BluuNext/a1d39f03faef4288ed99dca9f9a757b30e0b2627/Fonts/BluuNext-Titling.otf",
+  "verified": "2026-12-27",
+  "license": {
+    "name": "OFL-1.1",
+    "status": "verified",
+    "url": "https://raw.githubusercontent.com/velvetyne/BluuNext/a1d39f03faef4288ed99dca9f9a757b30e0b2627/OFL_BluuNext.txt",
+    "sha256": "8fe83859eb724952fde6687b8f05189a04890f03e7a4880d69a121634628aac3",
+    "personal": true,
+    "commercial": true,
+    "web": true,
+    "app": true,
+    "game": true,
+    "redistribution": true,
+    "modification": true,
+    "attribution": "Retain copyright and license with copies.",
+    "restrictions": "Keep font derivatives under OFL. Respect reserved names, avoid endorsement and never sell fonts by themselves."
+  },
+  "technical": {
+    "faces": [
+      {
+        "style": "BluuNext-Titling",
+        "weight": 600,
+        "italic": false,
+        "axes": {},
+        "version": "Version 1.004;hotconv 1.0.109;makeotfexe 2.5.65596",
+        "features": [
+          "aalt",
+          "case",
+          "dlig",
+          "kern",
+          "liga",
+          "locl",
+          "mark",
+          "mkmk",
+          "salt",
+          "ss01"
+        ],
+        "missing": "",
+        "coverage": "d-d 20-5f 61-7e a0-a7 a9-a9 ab-ae b0-b1 b6-b7 bb-bb bf-ff 106-106 108-108 117-117 131-133 13f-142 144-144 152-155 16e-16f 174-178 192-192 300-303 307-308 30a-30a 327-327 39b-39b 3bc-3bc 3c0-3c0 1e80-1e85 1ef2-1ef3 2009-2009 2013-2014 2018-201a 201c-201e 2020-2022 2026-2026 2030-2030 2039-203a 20ac-20ac 2122-2122 2202-2202 2205-2205 220f-220f 2211-2212 221a-221a 221e-221e 222b-222b 2248-2248 2260-2260 2264-2265 25ca-25ca fb02-fb02",
+        "url": "https://raw.githubusercontent.com/velvetyne/BluuNext/a1d39f03faef4288ed99dca9f9a757b30e0b2627/Fonts/BluuNext-Titling.otf",
+        "sha256": "14e4823adc20b1330546f312d1ecb29332ce2f8dc800322c9797b4c539400db9",
+        "path": "Fonts/BluuNext-Titling.otf"
+      },
+      {
+        "style": "BluuNext-Bold",
+        "weight": 700,
+        "italic": false,
+        "axes": {},
+        "version": "Version 1.004;PS 001.004;hotconv 1.0.70;makeotf.lib2.5.58329",
+        "features": [
+          "aalt",
+          "case",
+          "cpsp",
+          "dnom",
+          "frac",
+          "kern",
+          "liga",
+          "lnum",
+          "locl",
+          "numr",
+          "onum",
+          "salt",
+          "ss01",
+          "sups",
+          "zero"
+        ],
+        "missing": "",
+        "coverage": "d-d 20-7e a0-a9 ab-b4 b6-b9 bb-ff 106-109 10b-10f 116-117 11a-11b 131-133 139-13a 13d-144 147-148 152-155 158-15b 160-161 164-165 16e-16f 174-17e 192-192 2c6-2c7 2d9-2da 2dc-2dc 39b-39b 3bc-3bc 3c0-3c0 1e80-1e85 1ef2-1ef3 2009-2009 2013-2014 2018-201a 201c-201e 2020-2022 2026-2026 2030-2030 2039-203a 2044-2044 2070-2070 2074-2079 20ac-20ac 2122-2122 215b-215e 2202-2202 2205-2205 220f-220f 2211-2212 221a-221a 221e-221e 222b-222b 2248-2248 2260-2260 2264-2265 25ca-25ca 2607-2607 261d-261d 2620-2620 2661-2661 2665-2665 fb02-fb02",
+        "url": "https://raw.githubusercontent.com/velvetyne/BluuNext/a1d39f03faef4288ed99dca9f9a757b30e0b2627/Fonts/BluuNext-Bold.otf",
+        "sha256": "43f02dd67aa13a6eaceba7fb9aac0081a4bca72cabe3c1a9428b9afd1987148b",
+        "path": "Fonts/BluuNext-Bold.otf"
+      },
+      {
+        "style": "BluuNext-Bolditalic",
+        "weight": 700,
+        "italic": true,
+        "axes": {},
+        "version": "Version 1.000;PS 001.000;hotconv 1.0.70;makeotf.lib2.5.58329",
+        "features": [
+          "aalt",
+          "case",
+          "frac",
+          "kern",
+          "liga",
+          "lnum",
+          "onum",
+          "salt",
+          "ss01",
+          "sups",
+          "zero"
+        ],
+        "missing": "",
+        "coverage": "d-d 20-7e a0-a2 a4-a4 a8-a8 ab-ab ad-ad af-af b2-b4 b6-b9 bb-f6 f8-ff 106-109 10b-10f 116-117 11a-11b 131-133 139-139 13d-13d 13f-141 143-143 147-147 152-155 158-15b 160-161 164-164 16e-16f 174-17e 2c6-2c7 2d9-2da 2dc-2dc 1e80-1e85 1ef2-1ef3 2009-2009 2013-2014 2018-201a 201c-201e 2020-2022 2026-2026 2039-203a 2044-2044 2070-2070 2074-2079 215b-215e 2665-2665 fb00-fb00",
+        "url": "https://raw.githubusercontent.com/velvetyne/BluuNext/a1d39f03faef4288ed99dca9f9a757b30e0b2627/Fonts/BluuNext-Bolditalic.otf",
+        "sha256": "c532be4f52719bbc13d81d9b3120acc41b6f16a6946363fab56435e3078fce52",
+        "path": "Fonts/BluuNext-Bolditalic.otf"
+      }
+    ],
+    "formats": [
+      "otf",
+      "ttf",
+      "woff",
+      "woff2"
+    ],
+    "languages": null,
+    "ptBR": true,
+    "variable": false,
+    "italic": true,
+    "xToCap": 0.72,
+    "meanLowercaseEm": 0.497
+  },
+  "assessment": {
+    "classification": "Display serif",
+    "secondary": "editorial",
+    "personality": [
+      "dramatic",
+      "distinctive"
+    ],
+    "aesthetic": [
+      "experimental"
+    ],
+    "distinctive": "Faceted curves and sharp feet turn a project name into a mark.",
+    "contrast": "high",
+    "construction": "organic",
+    "similar": [
+      "ortica",
+      "sinistre"
+    ]
+  },
+  "recommendation": {
+    "roles": [
+      "heading",
+      "display"
+    ],
+    "projects": [
+      "editorial",
+      "portfolio",
+      "developer"
+    ],
+    "avoid": "Keep spurs clear of neighboring letters.",
+    "weight": 600,
+    "scale": "48/54 title · 72/78 hero",
+    "fallback": "Georgia, serif",
+    "web": "Self-host the reviewed cut and include its license.",
+    "accessibility": "Proof accents, 0/O and I/l/1 at 200% zoom. Keep critical labels in a text face.",
+    "partners": []
+  }
+}

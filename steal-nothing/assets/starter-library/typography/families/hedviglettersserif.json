@@ -1,0 +1,113 @@
+{
+  "id": "hedviglettersserif",
+  "name": "Hedvig Letters Serif",
+  "designer": "Kanon Foundry, Alexander Örn, Tor Weibull, Hedvig",
+  "foundry": "Kanon Foundry",
+  "source": "UNCUT",
+  "discovery": "https://uncut.wtf/serif/hedvig-letters-serif/",
+  "website": "https://github.com/google/fonts/tree/main/ofl/hedviglettersserif",
+  "repository": "https://github.com/KanonFoundry/HedvigLetters",
+  "download": "https://raw.githubusercontent.com/google/fonts/main/ofl/hedviglettersserif/HedvigLettersSerif%5Bopsz%5D.ttf",
+  "verified": "2026-12-27",
+  "license": {
+    "name": "OFL-1.1",
+    "status": "verified",
+    "url": "https://raw.githubusercontent.com/google/fonts/main/ofl/hedviglettersserif/OFL.txt",
+    "sha256": "c0de2f095d2e43a90ddd7e18705b41e49e3536669cd2b7ed57bfeac5a2a988a9",
+    "personal": true,
+    "commercial": true,
+    "web": true,
+    "app": true,
+    "game": true,
+    "redistribution": true,
+    "modification": true,
+    "attribution": "Retain copyright and license with copies.",
+    "restrictions": "Keep font derivatives under OFL. Respect reserved names, avoid endorsement and never sell fonts by themselves."
+  },
+  "technical": {
+    "faces": [
+      {
+        "style": "HedvigLettersSerif[opsz]",
+        "weight": 400,
+        "italic": false,
+        "axes": {
+          "opsz": [
+            12.0,
+            24.0,
+            24.0
+          ]
+        },
+        "version": "Version 1.001",
+        "features": [
+          "aalt",
+          "calt",
+          "case",
+          "ccmp",
+          "dnom",
+          "frac",
+          "kern",
+          "liga",
+          "locl",
+          "mark",
+          "mkmk",
+          "numr",
+          "ordn",
+          "sinf",
+          "ss01",
+          "subs",
+          "sups"
+        ],
+        "missing": "",
+        "coverage": "20-7e a0-ac ae-b4 b6-113 116-12b 12e-137 139-13e 141-148 14a-14d 150-165 168-17e 192-192 218-21b 237-237 2c6-2c7 2d8-2dd 300-304 306-308 30a-30c 312-312 326-328 1e20-1e21 1e80-1e85 1e9e-1e9e 1ef2-1ef3 1ef8-1ef9 2013-2014 2018-201a 201c-201e 2020-2022 2026-2026 2028-2029 2030-2030 2039-203a 2044-2044 2070-2070 2074-2079 2080-2089 20ac-20ac 2122-2122 2153-215e 2190-2193 2196-2199 2202-2202 220f-220f 2211-2212 221a-221a 221e-221e 222b-222b 2248-2248 2260-2260 2264-2265 24bd-24bd 25f0-25f0",
+        "url": "https://raw.githubusercontent.com/google/fonts/main/ofl/hedviglettersserif/HedvigLettersSerif%5Bopsz%5D.ttf",
+        "sha256": "10eb164574c5858855e2708bb12a628a385e021be5dd9ff2f586c4ff73b8ce5c",
+        "path": "HedvigLettersSerif[opsz].ttf"
+      }
+    ],
+    "formats": [
+      "ttf"
+    ],
+    "languages": null,
+    "ptBR": true,
+    "variable": true,
+    "italic": false,
+    "xToCap": 0.74,
+    "meanLowercaseEm": 0.534
+  },
+  "assessment": {
+    "classification": "Editorial serif",
+    "secondary": "display",
+    "personality": [
+      "refined",
+      "calm"
+    ],
+    "aesthetic": [
+      "classic"
+    ],
+    "distinctive": "Fine transitions give large pull quotes a light texture.",
+    "contrast": "moderate",
+    "construction": "organic",
+    "similar": [
+      "crimsonpro",
+      "literata",
+      "lora"
+    ]
+  },
+  "recommendation": {
+    "roles": [
+      "heading",
+      "body"
+    ],
+    "projects": [
+      "editorial",
+      "brand"
+    ],
+    "avoid": "Test contrast on pale backgrounds.",
+    "weight": 400,
+    "scale": "16/24 body · 32/38 title",
+    "fallback": "Georgia, serif",
+    "web": "Self-host the reviewed cut and include its license.",
+    "accessibility": "Proof accents, 0/O and I/l/1 at 200% zoom. Check wrapping with real localized text.",
+    "partners": []
+  }
+}

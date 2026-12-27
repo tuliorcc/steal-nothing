@@ -1,0 +1,116 @@
+{
+  "id": "manrope",
+  "name": "Manrope",
+  "designer": "Mikhail Sharanda",
+  "foundry": "Mikhail Sharanda",
+  "source": "Fontshare",
+  "discovery": "https://www.fontshare.com/fonts/manrope",
+  "website": "https://github.com/google/fonts/tree/main/ofl/manrope",
+  "repository": "https://github.com/googlefonts/manrope",
+  "download": "https://raw.githubusercontent.com/google/fonts/main/ofl/manrope/Manrope%5Bwght%5D.ttf",
+  "verified": "2026-12-27",
+  "license": {
+    "name": "OFL-1.1",
+    "status": "verified",
+    "url": "https://raw.githubusercontent.com/google/fonts/main/ofl/manrope/OFL.txt",
+    "sha256": "58172e0c0fac2cda8a37b348164bb55e44b0e69051e557e92b1d3f6910141f7b",
+    "personal": true,
+    "commercial": true,
+    "web": true,
+    "app": true,
+    "game": true,
+    "redistribution": true,
+    "modification": true,
+    "attribution": "Retain copyright and license with copies.",
+    "restrictions": "Keep font derivatives under OFL. Respect reserved names, avoid endorsement and never sell fonts by themselves."
+  },
+  "technical": {
+    "faces": [
+      {
+        "style": "Manrope[wght]",
+        "weight": 200,
+        "italic": false,
+        "axes": {
+          "wght": [
+            200.0,
+            200.0,
+            800.0
+          ]
+        },
+        "version": "Version 4.505",
+        "features": [
+          "aalt",
+          "calt",
+          "case",
+          "dnom",
+          "frac",
+          "kern",
+          "liga",
+          "locl",
+          "numr",
+          "ordn",
+          "pnum",
+          "sinf",
+          "subs",
+          "sups",
+          "tnum"
+        ],
+        "missing": "",
+        "coverage": "d-d 20-7e a0-113 116-12b 12e-131 134-137 139-13e 141-148 14a-14d 150-17e 192-192 1a0-1a1 1af-1b0 218-21b 259-259 2c6-2c7 2d8-2dd 374-375 37e-37e 384-38a 38c-38c 38e-3a1 3a3-3ce 400-45f 490-491 4ae-4af 4ba-4bb 4e8-4e9 1e80-1e85 1e9e-1e9e 1ea0-1ef9 2011-2011 2013-2014 2018-201a 201c-2022 2026-2026 2030-2030 2039-203a 2044-2044 2060-2060 2070-2070 2074-2079 2080-2089 20a3-20a3 20a9-20ac 20ae-20ae 20b1-20b1 20b4-20b4 20b9-20ba 20bd-20bd 20bf-20bf 2116-2116 2122-2122 2190-2193 21b5-21b5 2202-2202 2205-2205 220f-220f 2211-2212 2215-2215 221a-221a 221e-221e 222b-222b 2248-2248 2260-2260 2264-2265 25ca-25ca e001-e003 e007-e009 fb01-fb02",
+        "url": "https://raw.githubusercontent.com/google/fonts/main/ofl/manrope/Manrope%5Bwght%5D.ttf",
+        "sha256": "3ae11c49db0455a3cc33e37d380f20fdb8c7f8b41dc07625c177e3d87a9d6ae6",
+        "path": "Manrope[wght].ttf"
+      }
+    ],
+    "formats": [
+      "ttf"
+    ],
+    "languages": null,
+    "ptBR": true,
+    "variable": true,
+    "italic": false,
+    "xToCap": 0.75,
+    "meanLowercaseEm": 0.503
+  },
+  "assessment": {
+    "classification": "Geometric sans",
+    "secondary": "contemporary sans",
+    "personality": [
+      "calm",
+      "professional"
+    ],
+    "aesthetic": [
+      "technical"
+    ],
+    "distinctive": "Circular bowls and flat cuts give totals a measured rhythm.",
+    "contrast": "low",
+    "construction": "geometric",
+    "similar": [
+      "sora",
+      "spacegrotesk"
+    ]
+  },
+  "recommendation": {
+    "roles": [
+      "ui",
+      "heading",
+      "body"
+    ],
+    "projects": [
+      "saas",
+      "finance",
+      "dashboard"
+    ],
+    "avoid": "The wide rounds can push prices onto a second line.",
+    "weight": 400,
+    "scale": "16/24 body · 32/38 title",
+    "fallback": "system-ui, sans-serif",
+    "web": "Self-host the reviewed cut and include its license.",
+    "accessibility": "Proof accents, 0/O and I/l/1 at 200% zoom. Check wrapping with real localized text.",
+    "partners": [
+      "geistmono",
+      "instrumentserif",
+      "publicsans"
+    ]
+  }
+}

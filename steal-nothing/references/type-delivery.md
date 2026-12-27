@@ -1,0 +1,9 @@
+# Delivering type
+
+Confirm target rights first. Match the exact release, retain notices and check reserved names before conversion, subsetting or editing. Prefer an approved original WOFF2 for web when available. Verify any alternate build and its coverage separately. Keep licensed assets in the destination project with its owner’s approval. A specimen URL is for review only.
+
+- HTML/CSS and React — Self-host the needed faces. Use @font-face with the real URL, format, style and supported weight or range. Set font-display to swap for prompt text with a metric-compatible fallback, or optional for nonessential display work. Preload only a critical cut with matching crossorigin. Measure layout shift before adjusting fallback metrics. Load italics separately and disable synthesis when testing.
+- Next.js — Use next/font/local for approved local files. Map the returned class or CSS variable at the layout boundary. Tailwind — reference the same variable in the project’s theme. Avoid duplicate imports.
+- Tokens — Define body, heading, label and numeric roles. Start body at 1rem/1.5 and headings near clamp(2rem, 4vw, 4rem)/1.1. Keep text tracking normal initially. Tighten only large titles after checking accents. Set font-weight and font-stretch on standard axes and limit custom font-variation-settings to verified ranges. Test tabular-nums only on a cut with tnum.
+- Figma — Install the approved desktop release locally, check version and available axes, then create matching role styles. Preserve live text and check export against the target renderer.
+- Godot — Import approved TTF or OTF files as FontFile, set Theme roles, configure FontVariation only for supported axes and include license notices in the export. Test glyph fallback and scaling offline on a phone. Mobile apps — bundle permitted files and notices, register actual face names, honor dynamic text scaling, test cold start and avoid network dependencies during play.
